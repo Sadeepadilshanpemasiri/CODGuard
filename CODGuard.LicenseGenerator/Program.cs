@@ -12,6 +12,14 @@ try
     {
         OwnerKeys.Initialize();Console.WriteLine(OwnerKeys.PublicPath);
     }
+    else if(args is ["portal-keygen",var directory] && OperatingSystem.IsWindows())
+    {
+        PortalKeys.Initialize(directory);
+    }
+    else if(args is ["portal-copy",var kind] && OperatingSystem.IsWindows() && kind is "private" or "password")
+    {
+        PortalKeys.CopyToClipboard(kind);
+    }
     else if(args is [var command,var customer,var id,var destination] && command is "owner-issue" or "owner-trial" && OperatingSystem.IsWindows())
     {
         if(!Guid.TryParse(id,out var device)||device==Guid.Empty||string.IsNullOrWhiteSpace(customer)||customer.Length>200)
@@ -42,6 +50,7 @@ try
     else if (args is ["keygen", var privatePath, var publicPath])
     {
         Console.Error.WriteLine("owner-init | owner-issue <business> <device-id> <license.codguard> | owner-manifest <version> <installer> <url> <manifest.json> [notes] | owner-export <recovery.cgkey>");
+        Console.Error.WriteLine("portal-keygen <local-directory> | portal-copy <private|password>");
         var keyFile=Path.GetFullPath(privatePath);
         if(Path.GetExtension(keyFile)!=".cgkey" || Path.GetFullPath(publicPath).Equals(keyFile,StringComparison.OrdinalIgnoreCase))
             throw new ArgumentException("Use a distinct .cgkey for encrypted private key storage.");
