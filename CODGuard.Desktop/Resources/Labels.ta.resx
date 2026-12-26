@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Dashboard" xml:space="preserve"><value>மேலோட்டம்</value></data>
+  <data name="Orders" xml:space="preserve"><value>ஆர்டர்கள்</value></data>
+  <data name="Customers" xml:space="preserve"><value>வாடிக்கையாளர்கள்</value></data>
+  <data name="Products" xml:space="preserve"><value>பொருட்கள்</value></data>
+  <data name="Inventory" xml:space="preserve"><value>சரக்கு</value></data>
+  <data name="Couriers" xml:space="preserve"><value>கூரியர் சேவைகள்</value></data>
+  <data name="Reconciliation" xml:space="preserve"><value>COD சரிபார்ப்பு</value></data>
+  <data name="Returns" xml:space="preserve"><value>திருப்பங்கள்</value></data>
+  <data name="Expenses" xml:space="preserve"><value>செலவுகள்</value></data>
+  <data name="Profit" xml:space="preserve"><value>லாப பகுப்பாய்வு</value></data>
+  <data name="Reports" xml:space="preserve"><value>அறிக்கைகள்</value></data>
+  <data name="Backup" xml:space="preserve"><value>காப்பு மற்றும் மீட்பு</value></data>
+  <data name="Settings" xml:space="preserve"><value>அமைப்புகள்</value></data>
+  <data name="About" xml:space="preserve"><value>உரிமம் மற்றும் விவரம்</value></data>
+  <data name="Tagline" xml:space="preserve"><value>உங்கள் லாபத்தை அறியுங்கள். உங்கள் பணத்தை மீட்டெடுங்கள்.</value></data>
+  <data name="Workspace" xml:space="preserve"><value>உங்கள் பணியிடம்</value></data>
+  <data name="Offline" xml:space="preserve"><value>இணைப்பில்லா பணியிடம் · LKR</value></data>
+  <data name="Setup" xml:space="preserve"><value>பணியிடத்தை அமைக்கவும்</value></data>
+  <data name="SetupIntro" xml:space="preserve"><value>தொடங்க உங்கள் வணிக விவரங்களை உள்ளிடவும்.</value></data>
+  <data name="BusinessName" xml:space="preserve"><value>வணிகப் பெயர் *</value></data>
+  <data name="Owner" xml:space="preserve"><value>உரிமையாளர் பெயர் *</value></data>
+  <data name="Phone" xml:space="preserve"><value>தொலைபேசி</value></data>
+  <data name="Email" xml:space="preserve"><value>மின்னஞ்சல்</value></data>
+  <data name="Language" xml:space="preserve"><value>மொழி</value></data>
+  <data name="Theme" xml:space="preserve"><value>தோற்றம்</value></data>
+  <data name="Light" xml:space="preserve"><value>ஒளி</value></data>
+  <data name="Dark" xml:space="preserve"><value>இருள்</value></data>
+  <data name="Currency" xml:space="preserve"><value>நாணயம்</value></data>
+  <data name="Timezone" xml:space="preserve"><value>நேர மண்டலம்</value></data>
+  <data name="BackupLocation" xml:space="preserve"><value>காப்பு இடம்</value></data>
+  <data name="Browse" xml:space="preserve"><value>உலாவு…</value></data>
+  <data name="CourierName" xml:space="preserve"><value>முதல் கூரியர் (விருப்பம்)</value></data>
+  <data name="Next" xml:space="preserve"><value>தொடரவும்</value></data>
+  <data name="Back" xml:space="preserve"><value>பின்</value></data>
+  <data name="Finish" xml:space="preserve"><value>பணியிடத்தை உருவாக்கு</value></data>
+  <data name="Step1" xml:space="preserve"><value>1 / 2 · வணிக விவரங்கள்</value></data>
+  <data name="Step2" xml:space="preserve"><value>2 / 2 · பணியிட விருப்பங்கள்</value></data>
+  <data name="ChooseDemo" xml:space="preserve"><value>தனி மாதிரி பணியிடத்தில் தரவை ஏற்றவும்</value></data>
+  <data name="DemoWarning" xml:space="preserve"><value>மாதிரி தரவு உண்மையான வணிக தரவுத்தளத்திலிருந்து தனியே சேமிக்கப்படும்.</value></data>
+  <data name="DemoMode" xml:space="preserve"><value>மாதிரி பணியிடம்</value></data>
+  <data name="ExitDemo" xml:space="preserve"><value>மாதிரியிலிருந்து வெளியேறு</value></data>
+  <data name="Save" xml:space="preserve"><value>அமைப்புகளை சேமி</value></data>
+  <data name="Saved" xml:space="preserve"><value>அமைப்புகள் சேமிக்கப்பட்டன.</value></data>
+  <data name="Welcome" xml:space="preserve"><value>வணிக மேலோட்டம்</value></data>
+  <data name="OverviewIntro" xml:space="preserve"><value>உங்கள் உள்ளூர் பதிவுகளின் சுருக்கம்.</value></data>
+  <data name="Shipments" xml:space="preserve"><value>அனுப்பல்கள்</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>உங்கள் பணியிடம் தயாராக உள்ளது</value></data>
+  <data name="EmptyMessage" xml:space="preserve"><value>வாடிக்கையாளர்கள், பொருட்கள் மற்றும் ஆர்டர்களை உருவாக்கி சரக்கு மற்றும் அனுப்பல்களை நிர்வகிக்கவும்.</value></data>
+  <data name="DemoTitle" xml:space="preserve"><value>மாதிரி பதிவுகள் ஏற்றப்பட்டன</value></data>
+  <data name="DemoMessage" xml:space="preserve"><value>எண்ணிக்கைகள் தனி மாதிரி தரவுத்தளத்திலிருந்து பெறப்படுகின்றன.</value></data>
+  <data name="EditProfile" xml:space="preserve"><value>வணிக சுயவிவரத்தை திருத்து</value></data>
+  <data name="Financial" xml:space="preserve"><value>நிதி நுண்ணறிவு</value></data>
+  <data name="FinancialMessage" xml:space="preserve"><value>கூரியர் அறிவித்த பணம், வங்கியில் உறுதிப்படுத்தப்பட்ட வரவுகள் மற்றும் நிலுவைகளை மதிப்பாய்வு செய்யவும்.</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>கிடைக்கவில்லை · கட்டம் {0}</value></data>
+  <data name="FutureMessage" xml:space="preserve"><value>உரிய மேம்பாட்டு கட்டம் முடிந்ததும் இந்தப் பகுதி செயல்படும்.</value></data>
+  <data name="ProfileDetails" xml:space="preserve"><value>வணிக விவரங்கள்</value></data>
+  <data name="Preferences" xml:space="preserve"><value>விருப்பங்கள்</value></data>
+  <data name="BackupNote" xml:space="preserve"><value>இடம் இப்போது சேமிக்கப்படும். காப்பு மற்றும் மீட்பு கட்டம் 5 இல் வரும்.</value></data>
+  <data name="AboutText" xml:space="preserve"><value>பதிப்பு 1.0.0 · COD பணச் சரிபார்ப்பு
+உள்ளூர் Windows பயன்பாடு. வணிக உரிமம் கட்டம் 5 இல் திட்டமிடப்பட்டுள்ளது.</value></data>
+  <data name="RequiredNames" xml:space="preserve"><value>வணிகப் பெயர் மற்றும் உரிமையாளர் பெயரை உள்ளிடவும்.</value></data>
+  <data name="FieldTooLong" xml:space="preserve"><value>ஒன்று அல்லது மேற்பட்ட புலங்கள் மிக நீளமாக உள்ளன.</value></data>
+  <data name="InvalidPreferences" xml:space="preserve"><value>சரியான மொழி மற்றும் தோற்றத்தைத் தேர்வுசெய்யவும்.</value></data>
+  <data name="InvalidBackup" xml:space="preserve"><value>முழு காப்புக் கோப்புறை பாதையைத் தேர்ந்தெடுக்கவும்.</value></data>
+  <data name="Error" xml:space="preserve"><value>செயல்பாட்டை முடிக்க முடியவில்லை. மீண்டும் முயலவும்.</value></data>
+  <data name="DataLocation" xml:space="preserve"><value>உள்ளூர் தரவுத்தளம்</value></data>
+  <data name="SetupPhase" xml:space="preserve"><value>வணிக லாப பகுப்பாய்வு · கட்டம் 4</value></data>
+  <data name="BusinessReady" xml:space="preserve"><value>வணிகப் பணியிடம் தயாராக உள்ளது</value></data>
+  <data name="DraftCount" xml:space="preserve"><value>ஆர்டர் வரைவுகள்</value></data>
+  <data name="PendingDispatchCount" xml:space="preserve"><value>அனுப்பல் நிலுவை</value></data>
+  <data name="DeliveredCount" xml:space="preserve"><value>விநியோகிக்கப்பட்ட ஆர்டர்கள்</value></data>
+  <data name="LowStockCount" xml:space="preserve"><value>குறைந்த சரக்கு பொருட்கள்</value></data>
+  <data name="Recovery" xml:space="preserve"><value>பண மீட்பு</value></data>
+</root>

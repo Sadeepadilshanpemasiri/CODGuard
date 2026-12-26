@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="CODGuard.Core/CODGuard.Core.csproj" />
+  <Project Path="CODGuard.Application/CODGuard.Application.csproj" />
+  <Project Path="CODGuard.Infrastructure/CODGuard.Infrastructure.csproj" />
+  <Project Path="CODGuard.Desktop/CODGuard.Desktop.csproj" />
+  <Project Path="CODGuard.Tests/CODGuard.Tests.csproj" />
+  <Project Path="CODGuard.LicenseGenerator/CODGuard.LicenseGenerator.csproj" />
+  <Project Path="CODGuard.OwnerPortal/CODGuard.OwnerPortal.csproj" />
+</Solution>

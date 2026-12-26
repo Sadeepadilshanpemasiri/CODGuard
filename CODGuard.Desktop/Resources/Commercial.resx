@@ -1,0 +1,1752 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Text_D12A364979AF12BEA07D" xml:space="preserve">
+    <value>15–30 days</value>
+  </data>
+  <data name="Text_F6D9A29A96551236EADE" xml:space="preserve">
+    <value>1–7 days</value>
+  </data>
+  <data name="Text_D19DB89639820891D9E6" xml:space="preserve">
+    <value>30-day trial · LKR 2,990 for a perpetual version 1 license.</value>
+  </data>
+  <data name="Text_89DD96B1945851DBDB48" xml:space="preserve">
+    <value>8–14 days</value>
+  </data>
+  <data name="Text_A00FB0C50741F81BB51D" xml:space="preserve">
+    <value>Accepted</value>
+  </data>
+  <data name="Text_4DA30BAD54FB2B8A146E" xml:space="preserve">
+    <value>Activating the software</value>
+  </data>
+  <data name="Text_92340695899BD2D86223" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Text_7746396070C309D9EBC6" xml:space="preserve">
+    <value>Active product</value>
+  </data>
+  <data name="Text_F0CC52FB7D31C57FD111" xml:space="preserve">
+    <value>Actual refund paid (LKR)</value>
+  </data>
+  <data name="Text_BC16CFD2E00C5C075B3D" xml:space="preserve">
+    <value>Add allocation</value>
+  </data>
+  <data name="Text_61C2739652DED96551EF" xml:space="preserve">
+    <value>Add product</value>
+  </data>
+  <data name="Text_D681D31043890A2CA79C" xml:space="preserve">
+    <value>Adding products</value>
+  </data>
+  <data name="Text_3AA3306FDD8191ECE50D" xml:space="preserve">
+    <value>Additional delivery addresses</value>
+  </data>
+  <data name="Text_56EF8F20955F256423D3" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="Text_C416069B7F61A4A678EC" xml:space="preserve">
+    <value>Adjustment</value>
+  </data>
+  <data name="Text_3CA3F66E365AEB78E2A4" xml:space="preserve">
+    <value>Adjustment (LKR)</value>
+  </data>
+  <data name="Text_B5EEC8BF3B32D534E70E" xml:space="preserve">
+    <value>Adjustment reason / notes</value>
+  </data>
+  <data name="Text_775988890D65203232EF" xml:space="preserve">
+    <value>Advance</value>
+  </data>
+  <data name="Text_62446DAECBAAAED05468" xml:space="preserve">
+    <value>Advance payment confirmation</value>
+  </data>
+  <data name="Text_7B68FE5510851DA3D891" xml:space="preserve">
+    <value>After</value>
+  </data>
+  <data name="Text_19E3B9AA5AA61EE85F0B" xml:space="preserve">
+    <value>All amounts in LKR. Outstanding is calculated per shipment from expected net and confirmed allocations. Reported remittance is shown separately.</value>
+  </data>
+  <data name="Text_6BF6737BAD40B88070A1" xml:space="preserve">
+    <value>All couriers</value>
+  </data>
+  <data name="Text_27A40824534D73A216D0" xml:space="preserve">
+    <value>All underlying transactions</value>
+  </data>
+  <data name="Text_278B7DABF1B18560097E" xml:space="preserve">
+    <value>Allocate amount</value>
+  </data>
+  <data name="Text_52D26F44D33FAFA37786" xml:space="preserve">
+    <value>Allocated</value>
+  </data>
+  <data name="Text_73B3C8FFBF78B188A771" xml:space="preserve">
+    <value>Allocated UTC</value>
+  </data>
+  <data name="Text_38E57B671E6A52C8DA34" xml:space="preserve">
+    <value>Allocation reason / excess note</value>
+  </data>
+  <data name="Text_70A8B6912F2EF82FD38F" xml:space="preserve">
+    <value>Ambiguous</value>
+  </data>
+  <data name="Text_49E96D7CDF58069CC793" xml:space="preserve">
+    <value>Amount</value>
+  </data>
+  <data name="Text_134AF4D4157CFD87A88C" xml:space="preserve">
+    <value>Amount (LKR)</value>
+  </data>
+  <data name="Text_F789828598310819EBE6" xml:space="preserve">
+    <value>Application lock</value>
+  </data>
+  <data name="Text_A1C03B70A3373F0259BA" xml:space="preserve">
+    <value>Application password</value>
+  </data>
+  <data name="Text_5217B8FC0747D9B48F90" xml:space="preserve">
+    <value>Apply date range</value>
+  </data>
+  <data name="Text_DCDBBF1C58738A1521B0" xml:space="preserve">
+    <value>Apply expected adjustment</value>
+  </data>
+  <data name="Text_D80AB19B7EDB8272D101" xml:space="preserve">
+    <value>Apply filters</value>
+  </data>
+  <data name="Text_2FBCC8364F7F49C352F4" xml:space="preserve">
+    <value>Apply saved profile</value>
+  </data>
+  <data name="Text_02975704E3E7CECD7871" xml:space="preserve">
+    <value>Apply status</value>
+  </data>
+  <data name="Text_B28D5CF91F7C356091C0" xml:space="preserve">
+    <value>Approve a proposed or manually selected match only after reviewing the courier and identifiers. Approval records the reported amount; receipt confirmation is separate.</value>
+  </data>
+  <data name="Text_A08D543B8BD7CA05CD8E" xml:space="preserve">
+    <value>Approve review-free batch</value>
+  </data>
+  <data name="Text_7363945A89A6E6C703A7" xml:space="preserve">
+    <value>Approve selected match</value>
+  </data>
+  <data name="Text_87B42E40C2A290E01D87" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="Text_11EB07CF456B77DEA67A" xml:space="preserve">
+    <value>Attach evidence</value>
+  </data>
+  <data name="Text_BCF61BA1E9276E624162" xml:space="preserve">
+    <value>Audit history</value>
+  </data>
+  <data name="Text_AD6C0CC67AB036180311" xml:space="preserve">
+    <value>Audit reason</value>
+  </data>
+  <data name="Text_81D77FF65F3002350978" xml:space="preserve">
+    <value>Audit reason (required for saves and reversals)</value>
+  </data>
+  <data name="Text_8E555A6C15C8395DC246" xml:space="preserve">
+    <value>Automatic copies to keep</value>
+  </data>
+  <data name="Text_1C11F72F72800AE1794A" xml:space="preserve">
+    <value>Automatic interval in hours (0 = off)</value>
+  </data>
+  <data name="Text_E674447337E83C1346F6" xml:space="preserve">
+    <value>Available</value>
+  </data>
+  <data name="Text_0D04167BC59D0FCC378F" xml:space="preserve">
+    <value>Avg delivery days</value>
+  </data>
+  <data name="Text_266406CFB09956D57BC8" xml:space="preserve">
+    <value>Avg settlement days</value>
+  </data>
+  <data name="Text_3D7084229F3C6D285827" xml:space="preserve">
+    <value>Awaiting Settlement</value>
+  </data>
+  <data name="Text_02A2840B598B6B1C12D1" xml:space="preserve">
+    <value>Back up now</value>
+  </data>
+  <data name="Text_04E9259A5B81A24C5863" xml:space="preserve">
+    <value>Backup and restore</value>
+  </data>
+  <data name="Text_734DD02DC28D23F24115" xml:space="preserve">
+    <value>Backup directory</value>
+  </data>
+  <data name="Text_3E39703B6E87031E2E3F" xml:space="preserve">
+    <value>Backup password</value>
+  </data>
+  <data name="Text_44312BC49B582589C0FC" xml:space="preserve">
+    <value>Backup saved.</value>
+  </data>
+  <data name="Text_EE82AE2801CF9097CA2A" xml:space="preserve">
+    <value>Bank Transfer</value>
+  </data>
+  <data name="Text_3CAC15A73DEDD50CEDE5" xml:space="preserve">
+    <value>Bank evidence / note</value>
+  </data>
+  <data name="Text_D93295631C474BFE7CF9" xml:space="preserve">
+    <value>Bank receipts</value>
+  </data>
+  <data name="Text_A524F54CFFFB47328963" xml:space="preserve">
+    <value>Bank receipts · courier scope</value>
+  </data>
+  <data name="Text_C3458BEE4D1827CBFEF2" xml:space="preserve">
+    <value>Bank reference</value>
+  </data>
+  <data name="Text_0632861AA741D39C4E5D" xml:space="preserve">
+    <value>Bank transaction reference</value>
+  </data>
+  <data name="Text_72E0A95646B02FD6D6DB" xml:space="preserve">
+    <value>Bank-confirmed allocated</value>
+  </data>
+  <data name="Text_9BB725005055412C75A8" xml:space="preserve">
+    <value>Before</value>
+  </data>
+  <data name="Text_3227AA9666253F7A7365" xml:space="preserve">
+    <value>Browse</value>
+  </data>
+  <data name="Text_2B0EA73625FD0F00ADCB" xml:space="preserve">
+    <value>Business alerts</value>
+  </data>
+  <data name="Text_BFC1F21932CA598EBF21" xml:space="preserve">
+    <value>Business logo selected</value>
+  </data>
+  <data name="Text_68A8C44BE69998427E96" xml:space="preserve">
+    <value>Buy (LKR)</value>
+  </data>
+  <data name="Text_19B3A1EB709D86CFE336" xml:space="preserve">
+    <value>COD fee</value>
+  </data>
+  <data name="Text_B0B75156752F1A1CEA17" xml:space="preserve">
+    <value>COD handling fee (LKR)</value>
+  </data>
+  <data name="Text_6C34C66B137968509433" xml:space="preserve">
+    <value>COD outstanding</value>
+  </data>
+  <data name="Text_EAABB50BF71C70F07F89" xml:space="preserve">
+    <value>COD shipment balances</value>
+  </data>
+  <data name="Text_39C201CBA64828735EDF" xml:space="preserve">
+    <value>CSV date format</value>
+  </data>
+  <data name="Text_2121CC15AFB6BA5350DE" xml:space="preserve">
+    <value>Calculate</value>
+  </data>
+  <data name="Text_C73F2C7108E968A59667" xml:space="preserve">
+    <value>Calculate return loss</value>
+  </data>
+  <data name="Text_C88852E9EFEFB2CAFCAE" xml:space="preserve">
+    <value>Calculating profit</value>
+  </data>
+  <data name="Text_BD5DB1F3250ACB00DBF5" xml:space="preserve">
+    <value>Cancel draft</value>
+  </data>
+  <data name="Text_D353A99EB4556847CEEB" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="Text_E2DA108F63008E441619" xml:space="preserve">
+    <value>Cash</value>
+  </data>
+  <data name="Text_EDC71BCAB2CFFC37CB2F" xml:space="preserve">
+    <value>Cash in</value>
+  </data>
+  <data name="Text_77EDF1CDA7872CA00668" xml:space="preserve">
+    <value>Cash out</value>
+  </data>
+  <data name="Text_0C8C1EB08F4F72D651FB" xml:space="preserve">
+    <value>Cash received</value>
+  </data>
+  <data name="Text_292C06F0045A45D044BE" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="Text_CE4683E7013A18CDF3D2" xml:space="preserve">
+    <value>Channel</value>
+  </data>
+  <data name="Text_EC45E5063C3166ED37A4" xml:space="preserve">
+    <value>Check dates, filters and mappings. Review the diagnostic summary before sharing it.</value>
+  </data>
+  <data name="Text_728B9924768C6469BADB" xml:space="preserve">
+    <value>Choose CSV / Excel</value>
+  </data>
+  <data name="Text_D827DBFC6DAF9DD42230" xml:space="preserve">
+    <value>Choose XLSX / CSV</value>
+  </data>
+  <data name="Text_8F73E6466EA1159C8CA6" xml:space="preserve">
+    <value>Choose a backup directory and interval. Select encrypted backup for a password-protected copy.</value>
+  </data>
+  <data name="Text_4F620AA2357A43846F8D" xml:space="preserve">
+    <value>Choose a courier or use All couriers to see all imports. Each file retains its fingerprint, mapping and original row metadata.</value>
+  </data>
+  <data name="Text_4205C9E38773CCDB1885" xml:space="preserve">
+    <value>Choose a real statement or download a generic column template. Imported values are reported by the courier; bank confirmation is a separate step.</value>
+  </data>
+  <data name="Text_8A0932ABD8EAF60744DC" xml:space="preserve">
+    <value>Choose backup directory</value>
+  </data>
+  <data name="Text_F7E6F67FB7B5137F5865" xml:space="preserve">
+    <value>Choose image</value>
+  </data>
+  <data name="Text_36741155A7E3814D7668" xml:space="preserve">
+    <value>Choose logo</value>
+  </data>
+  <data name="Text_AA285B0AA6061A28BC78" xml:space="preserve">
+    <value>Choose printer and print</value>
+  </data>
+  <data name="Text_FC33F73246F48295702F" xml:space="preserve">
+    <value>City</value>
+  </data>
+  <data name="Text_83B12C2216EFB4FDC924" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="Text_7179EA0035FCA783EC62" xml:space="preserve">
+    <value>Clear filters</value>
+  </data>
+  <data name="Text_227E83A05B670094FC94" xml:space="preserve">
+    <value>Clear logo</value>
+  </data>
+  <data name="Text_47FF1D8D9EF68E3006B5" xml:space="preserve">
+    <value>Column mapping</value>
+  </data>
+  <data name="Text_DCE047ED3C7D06312309" xml:space="preserve">
+    <value>Commit allocations</value>
+  </data>
+  <data name="Text_6CC8FB8C2372DE5CF36D" xml:space="preserve">
+    <value>Comparison tolerance (LKR)</value>
+  </data>
+  <data name="Text_22A970D2E5B1CC233E46" xml:space="preserve">
+    <value>Completed</value>
+  </data>
+  <data name="Text_F9A57951B5035D5A5251" xml:space="preserve">
+    <value>Completed sales</value>
+  </data>
+  <data name="Text_2843DEF267EE122790EC" xml:space="preserve">
+    <value>Confirm an actual bank receipt</value>
+  </data>
+  <data name="Text_77E323B7362F679116E7" xml:space="preserve">
+    <value>Confirm backup password</value>
+  </data>
+  <data name="Text_54D183E0DBA2B65F0685" xml:space="preserve">
+    <value>Confirm bank receipt</value>
+  </data>
+  <data name="Text_FE00B67B6DD1143F3835" xml:space="preserve">
+    <value>Confirmed</value>
+  </data>
+  <data name="Text_FB82D30FFDA33A0C83BE" xml:space="preserve">
+    <value>Confirmed UTC</value>
+  </data>
+  <data name="Text_31FBEF162594DE01BAB0" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="Text_126E55B257AC9C816D23" xml:space="preserve">
+    <value>Contribution</value>
+  </data>
+  <data name="Text_5322896CDBCBA73C2856" xml:space="preserve">
+    <value>Copy installation ID</value>
+  </data>
+  <data name="Text_457EFE538B254DFB9578" xml:space="preserve">
+    <value>Copy message</value>
+  </data>
+  <data name="Text_36C8EF00B72408F260FD" xml:space="preserve">
+    <value>Correct selected shipment terms</value>
+  </data>
+  <data name="Text_47FCEE94B5C12298F795" xml:space="preserve">
+    <value>Correction / dispute reason</value>
+  </data>
+  <data name="Text_443B744E50F5454B1DFD" xml:space="preserve">
+    <value>Corrections</value>
+  </data>
+  <data name="Text_3EEC32A954D779DB4783" xml:space="preserve">
+    <value>Cost snapshot (LKR)</value>
+  </data>
+  <data name="Text_BBC5DF524D41B1E3BF11" xml:space="preserve">
+    <value>Courier</value>
+  </data>
+  <data name="Text_7D8FE02DA91D27F726D0" xml:space="preserve">
+    <value>Courier charges paid separately</value>
+  </data>
+  <data name="Text_1368233B7A6FB9DAE850" xml:space="preserve">
+    <value>Courier costs</value>
+  </data>
+  <data name="Text_953BEAB33325B68C50FD" xml:space="preserve">
+    <value>Courier filter</value>
+  </data>
+  <data name="Text_FA936BF1A0AFE1770A7C" xml:space="preserve">
+    <value>Courier money recovery</value>
+  </data>
+  <data name="Text_0F56E639767C3557016B" xml:space="preserve">
+    <value>Courier payment inquiry</value>
+  </data>
+  <data name="Text_1765AE7B61BC9D148B5C" xml:space="preserve">
+    <value>Courier performance · dispatched cohort and recorded costs</value>
+  </data>
+  <data name="Text_4FFDCB91015A6E8F4D5F" xml:space="preserve">
+    <value>Courier profile</value>
+  </data>
+  <data name="Text_165F39607C15734AF5E0" xml:space="preserve">
+    <value>Courier reported</value>
+  </data>
+  <data name="Text_7164EF9AE80297D271B3" xml:space="preserve">
+    <value>Courier settlement defaults</value>
+  </data>
+  <data name="Text_A5626CFB31349C57BD2C" xml:space="preserve">
+    <value>Courier settlement statement</value>
+  </data>
+  <data name="Text_1050D322470B51F3E73F" xml:space="preserve">
+    <value>Courier statement import</value>
+  </data>
+  <data name="Text_E3BDD39CA06187F99C63" xml:space="preserve">
+    <value>Courier totals · filtered shipments</value>
+  </data>
+  <data name="Text_1EF3434210A80AB6579F" xml:space="preserve">
+    <value>Create a draft, add lines, reserve stock and dispatch the saved shipment.</value>
+  </data>
+  <data name="Text_7EDE74BD9FB1192FEA2B" xml:space="preserve">
+    <value>Create support package</value>
+  </data>
+  <data name="Text_94486E9BAFE91095D418" xml:space="preserve">
+    <value>Create synthetic example (demo only)</value>
+  </data>
+  <data name="Text_2BA053012AFA79401D00" xml:space="preserve">
+    <value>Creating backups</value>
+  </data>
+  <data name="Text_E2B4BA6BF1E16D016A74" xml:space="preserve">
+    <value>Creating orders</value>
+  </data>
+  <data name="Text_FB1875D0A5E85F29F239" xml:space="preserve">
+    <value>Credit</value>
+  </data>
+  <data name="Text_E0D1B68224BF0B31EF16" xml:space="preserve">
+    <value>Current</value>
+  </data>
+  <data name="Text_BF3763383AAF43069885" xml:space="preserve">
+    <value>Customer</value>
+  </data>
+  <data name="Text_1ECB7C739422C03C8986" xml:space="preserve">
+    <value>Customer history</value>
+  </data>
+  <data name="Text_994F0D65880C5DEDCC11" xml:space="preserve">
+    <value>Customer order history</value>
+  </data>
+  <data name="Text_71BC48DD14A2BE24E263" xml:space="preserve">
+    <value>Customer profile</value>
+  </data>
+  <data name="Text_ECC2E97823EADD0A5563" xml:space="preserve">
+    <value>Customer refund</value>
+  </data>
+  <data name="Text_20FAEE97B67A2DC82CD1" xml:space="preserve">
+    <value>Daily sales</value>
+  </data>
+  <data name="Text_3604E21D02F0867ABC6C" xml:space="preserve">
+    <value>Damaged</value>
+  </data>
+  <data name="Text_99C40AB405926CB5AD1D" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Text_43123F5CCAA8E956AB32" xml:space="preserve">
+    <value>Date format</value>
+  </data>
+  <data name="Text_8F2364E11B8BE3FF008F" xml:space="preserve">
+    <value>Day</value>
+  </data>
+  <data name="Text_E08C0AA8F558F39FA990" xml:space="preserve">
+    <value>Days</value>
+  </data>
+  <data name="Text_1F7E69254092D239D37B" xml:space="preserve">
+    <value>Days overdue</value>
+  </data>
+  <data name="Text_324BFE26EF6A789FF4E7" xml:space="preserve">
+    <value>Decision audit history</value>
+  </data>
+  <data name="Text_0CCD5598A02A1829C991" xml:space="preserve">
+    <value>Decision reason (required)</value>
+  </data>
+  <data name="Text_EB6BB355A452B463162E" xml:space="preserve">
+    <value>Deduct COD fee</value>
+  </data>
+  <data name="Text_B7BD32E531F5C02AFB81" xml:space="preserve">
+    <value>Deduct delivery fee</value>
+  </data>
+  <data name="Text_25C43F62145C9E87F777" xml:space="preserve">
+    <value>Deduct return fee</value>
+  </data>
+  <data name="Text_A536396B86FC1D2FD1AC" xml:space="preserve">
+    <value>Deduction defaults apply to new or pending shipment snapshots. An unchecked charge is paid separately. Tolerance affects comparisons only, never the stored money balance.</value>
+  </data>
+  <data name="Text_F63F0A6C978EE89ABD13" xml:space="preserve">
+    <value>Default courier</value>
+  </data>
+  <data name="Text_55F033DBCB29D6087685" xml:space="preserve">
+    <value>Delete workspace</value>
+  </data>
+  <data name="Text_906115657390F3675639" xml:space="preserve">
+    <value>Delivered</value>
+  </data>
+  <data name="Text_D0142891A98C167A2076" xml:space="preserve">
+    <value>Delivered from</value>
+  </data>
+  <data name="Text_D2B095CB5E0064D882F2" xml:space="preserve">
+    <value>Delivered to</value>
+  </data>
+  <data name="Text_68891F9C5A17B9E4326A" xml:space="preserve">
+    <value>Delivered: </value>
+  </data>
+  <data name="Text_52BFE584A5FC450539E2" xml:space="preserve">
+    <value>Delivery</value>
+  </data>
+  <data name="Text_09BAE5AFD9DBC7DFA2A2" xml:space="preserve">
+    <value>Delivery (LKR)</value>
+  </data>
+  <data name="Text_42DA8A8CFF4152158B33" xml:space="preserve">
+    <value>Delivery / collection</value>
+  </data>
+  <data name="Text_994C1B3DCE4E64EF0D36" xml:space="preserve">
+    <value>Delivery Failed</value>
+  </data>
+  <data name="Text_EB4C6F56408609651B53" xml:space="preserve">
+    <value>Delivery address</value>
+  </data>
+  <data name="Text_26105BFF14749CDDC85F" xml:space="preserve">
+    <value>Delivery charge (LKR)</value>
+  </data>
+  <data name="Text_B4574CED19DFB3F17E7F" xml:space="preserve">
+    <value>Delivery follow-up</value>
+  </data>
+  <data name="Text_CB72EC985B5F3D754E23" xml:space="preserve">
+    <value>Discount</value>
+  </data>
+  <data name="Text_61FD23AEB3642182E591" xml:space="preserve">
+    <value>Dispatch manifest</value>
+  </data>
+  <data name="Text_013956330A0980652F87" xml:space="preserve">
+    <value>Dispatch selected</value>
+  </data>
+  <data name="Text_915AA23CBBBA2BFB21F6" xml:space="preserve">
+    <value>Dispatch update</value>
+  </data>
+  <data name="Text_A43DCCADEB619E3EF8CF" xml:space="preserve">
+    <value>Dispatched</value>
+  </data>
+  <data name="Text_04DD44AA17177B13D178" xml:space="preserve">
+    <value>Dispute notes</value>
+  </data>
+  <data name="Text_B3B310CA1276B3BB29B5" xml:space="preserve">
+    <value>Disputed</value>
+  </data>
+  <data name="Text_50F1878D24FE66E518F9" xml:space="preserve">
+    <value>District</value>
+  </data>
+  <data name="Text_332B74013FFEB0D2E768" xml:space="preserve">
+    <value>Download template</value>
+  </data>
+  <data name="Text_EBF12EF47CF575B3BA9A" xml:space="preserve">
+    <value>Draft</value>
+  </data>
+  <data name="Text_5B43FA1FB8586F36A14A" xml:space="preserve">
+    <value>Draft shipment</value>
+  </data>
+  <data name="Text_A85054007E68989A924A" xml:space="preserve">
+    <value>Drill-down</value>
+  </data>
+  <data name="Text_9071738F145962A67CA1" xml:space="preserve">
+    <value>Due</value>
+  </data>
+  <data name="Text_02CDAABFCA805D6AB75D" xml:space="preserve">
+    <value>Duplicate</value>
+  </data>
+  <data name="Text_0E6B09C31F1EFA2E5CDC" xml:space="preserve">
+    <value>Encrypted backup</value>
+  </data>
+  <data name="Text_16D66EAA38A1163BC743" xml:space="preserve">
+    <value>Enter a valid Sri Lankan phone number.</value>
+  </data>
+  <data name="Text_08FB789933C0EA4EC04F" xml:space="preserve">
+    <value>Enter a valid amount using a decimal point.</value>
+  </data>
+  <data name="Text_B0A800D6AB5E582DDFF3" xml:space="preserve">
+    <value>Enter a whole number.</value>
+  </data>
+  <data name="Text_A76F73E9F340FEE38797" xml:space="preserve">
+    <value>Enter quantities for each disposition. Only inspected sellable units are returned to available stock. Pending units can be inspected later.</value>
+  </data>
+  <data name="Text_88C14C73D2B88BEBF035" xml:space="preserve">
+    <value>Enter sellable quantities after inspecting every returned line. The remaining quantities are recorded as damaged.</value>
+  </data>
+  <data name="Text_03867AEA70ACAF4C5DCE" xml:space="preserve">
+    <value>Evidence</value>
+  </data>
+  <data name="Text_9484C0A03391DA39AD5F" xml:space="preserve">
+    <value>Exact tracking</value>
+  </data>
+  <data name="Text_B941D2696CE7958DDD98" xml:space="preserve">
+    <value>Existing customer</value>
+  </data>
+  <data name="Text_CA99B7F1B14EE2C04F7A" xml:space="preserve">
+    <value>Expected</value>
+  </data>
+  <data name="Text_B95FA3B38544B9EC0E4D" xml:space="preserve">
+    <value>Expected net</value>
+  </data>
+  <data name="Text_57C86031679DD1A560E1" xml:space="preserve">
+    <value>Expected settlement corrections</value>
+  </data>
+  <data name="Text_A0417BA8010E87282999" xml:space="preserve">
+    <value>Expense</value>
+  </data>
+  <data name="Text_4C8A266B5AE77CECBCB4" xml:space="preserve">
+    <value>Expense date</value>
+  </data>
+  <data name="Text_D7B7E4A3A3B10F14971A" xml:space="preserve">
+    <value>Expense date range</value>
+  </data>
+  <data name="Text_DEC446918D6141EDB0A1" xml:space="preserve">
+    <value>Expense details</value>
+  </data>
+  <data name="Text_6668AAAFDDA127CEAD6E" xml:space="preserve">
+    <value>Expense notes</value>
+  </data>
+  <data name="Text_28620C5DCFA08A4B103A" xml:space="preserve">
+    <value>Expense report</value>
+  </data>
+  <data name="Text_2B4CC2C3345BE213F3F5" xml:space="preserve">
+    <value>Export Excel</value>
+  </data>
+  <data name="Text_7AAD9D490352B6A7B827" xml:space="preserve">
+    <value>Export PDF</value>
+  </data>
+  <data name="Text_DB4DECEFF07412992C54" xml:space="preserve">
+    <value>Export filtered</value>
+  </data>
+  <data name="Text_1DA934C0BD08DE3BCE74" xml:space="preserve">
+    <value>Export payment inquiry</value>
+  </data>
+  <data name="Text_FF11811B5F9CE5DC7584" xml:space="preserve">
+    <value>Export protected workspace</value>
+  </data>
+  <data name="Text_BB1AB91A39995ACD726F" xml:space="preserve">
+    <value>Export visible rows</value>
+  </data>
+  <data name="Text_18B55EDFD44B41B77B66" xml:space="preserve">
+    <value>Facebook advertising</value>
+  </data>
+  <data name="Text_50009CE1DA4D15E1C4A0" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Text_B8163AA95E72461859C5" xml:space="preserve">
+    <value>Financial period</value>
+  </data>
+  <data name="Text_19FFB3AAC657FA0E8258" xml:space="preserve">
+    <value>Find a shipment by tracking / order</value>
+  </data>
+  <data name="Text_5FC57C3AB986846067EE" xml:space="preserve">
+    <value>Forward courier</value>
+  </data>
+  <data name="Text_95C345ED063C2E9FC275" xml:space="preserve">
+    <value>Forward courier (LKR)</value>
+  </data>
+  <data name="Text_218197693424E0154CEF" xml:space="preserve">
+    <value>From</value>
+  </data>
+  <data name="Text_0186C425CA2E6F0F76BF" xml:space="preserve">
+    <value>From (inclusive)</value>
+  </data>
+  <data name="Text_3813FD079009B9003707" xml:space="preserve">
+    <value>From date</value>
+  </data>
+  <data name="Text_827EC8D9F99D052149CD" xml:space="preserve">
+    <value>Generated</value>
+  </data>
+  <data name="Text_8E5BAC9B2B10E17AFE0B" xml:space="preserve">
+    <value>Generic template</value>
+  </data>
+  <data name="Text_831D0F72D242B7D12D4E" xml:space="preserve">
+    <value>Getting started</value>
+  </data>
+  <data name="Text_B49024EF9D2A3A24DC9F" xml:space="preserve">
+    <value>Gross profit</value>
+  </data>
+  <data name="Text_A0FC4C5A1E1476D2AEE7" xml:space="preserve">
+    <value>Hello {0}, order {1} has been dispatched. Tracking: {2}. Thank you, {3}.</value>
+  </data>
+  <data name="Text_84122720635FF17C0505" xml:space="preserve">
+    <value>Hello {0}, please let us know if order {1} arrived. Tracking: {2}. Thank you, {3}.</value>
+  </data>
+  <data name="Text_23F11F3451AA554BDECA" xml:space="preserve">
+    <value>Hello {0}, please verify the courier payments for the following shipments. Thank you, {1}.</value>
+  </data>
+  <data name="Text_00BA334CE56902A76ED3" xml:space="preserve">
+    <value>Hello {0}, we have recorded order {1}, total LKR {2}. Thank you, {3}.</value>
+  </data>
+  <data name="Text_D3022A432D95B6B8BDA7" xml:space="preserve">
+    <value>Hello {0}, we recorded an advance of LKR {2} for order {1}. Thank you, {3}.</value>
+  </data>
+  <data name="Text_B79CAC926E0B2E347E72" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Text_2CFF9BAABF56CA002610" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Text_659E8ED37AF3BFE20F68" xml:space="preserve">
+    <value>Import accepted records</value>
+  </data>
+  <data name="Text_ED20E6394D253615F3E7" xml:space="preserve">
+    <value>Import courier statement</value>
+  </data>
+  <data name="Text_9B70F039663863DF43AC" xml:space="preserve">
+    <value>Import records</value>
+  </data>
+  <data name="Text_24E11F8295466456F128" xml:space="preserve">
+    <value>Import reviewed file</value>
+  </data>
+  <data name="Text_7224F4AA760C838BC046" xml:space="preserve">
+    <value>Import signed license</value>
+  </data>
+  <data name="Text_BFBA70E3F4921C439B83" xml:space="preserve">
+    <value>Import the signed license from Backup and Restore. After the 30-day trial, viewing, exports and backups remain available.</value>
+  </data>
+  <data name="Text_1FB11F7B1E17AD130C0B" xml:space="preserve">
+    <value>Imported UTC</value>
+  </data>
+  <data name="Text_69219757BB50FC7C87D2" xml:space="preserve">
+    <value>Importing courier reports</value>
+  </data>
+  <data name="Text_E7294180CE56853052F5" xml:space="preserve">
+    <value>In COD Reconciliation, select the courier and statement type, map the columns, preview and import.</value>
+  </data>
+  <data name="Text_D0CE54C10136D6FC54CC" xml:space="preserve">
+    <value>In Transit</value>
+  </data>
+  <data name="Text_3027BD8E493E65EE14BE" xml:space="preserve">
+    <value>Include logo in reports</value>
+  </data>
+  <data name="Text_9CFB7AEA318F5C4F8BD5" xml:space="preserve">
+    <value>Inspection / damage assessment</value>
+  </data>
+  <data name="Text_A20E85BBA3CF890FF87C" xml:space="preserve">
+    <value>Installation ID</value>
+  </data>
+  <data name="Text_A0960A9BCE8A393C705D" xml:space="preserve">
+    <value>Internal shipping label. Use the official waybill supplied by your courier.</value>
+  </data>
+  <data name="Text_96C34A0719EB565C268A" xml:space="preserve">
+    <value>Invalid</value>
+  </data>
+  <data name="Text_C58AB51BC0A82DDE34E5" xml:space="preserve">
+    <value>Inventory balances</value>
+  </data>
+  <data name="Text_7FA94C693B3F81FFF70B" xml:space="preserve">
+    <value>Inventory inspection</value>
+  </data>
+  <data name="Text_2FB748B3F766571B817E" xml:space="preserve">
+    <value>Inventory movements</value>
+  </data>
+  <data name="Text_6ADEF0428A54C54914AB" xml:space="preserve">
+    <value>Inventory write-offs</value>
+  </data>
+  <data name="Text_B832002DA297545FF2C6" xml:space="preserve">
+    <value>Invoice</value>
+  </data>
+  <data name="Text_AD80ED794AC0CA6160DE" xml:space="preserve">
+    <value>Invoice total</value>
+  </data>
+  <data name="Text_0221E487518899121B2B" xml:space="preserve">
+    <value>Issued</value>
+  </data>
+  <data name="Text_F5387F9BB6ED70315A77" xml:space="preserve">
+    <value>Kind</value>
+  </data>
+  <data name="Text_16BA995D0A78FE817D7B" xml:space="preserve">
+    <value>LKR number format</value>
+  </data>
+  <data name="Text_0E66373F45DCF3DD6561" xml:space="preserve">
+    <value>Label</value>
+  </data>
+  <data name="Text_C011D6097BFBC8E93628" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="Text_3E963D82A2B1F2B91D9F" xml:space="preserve">
+    <value>License imported.</value>
+  </data>
+  <data name="Text_6D024EFAA90212AE9C27" xml:space="preserve">
+    <value>Linked ad revenue</value>
+  </data>
+  <data name="Text_85794B3004FB1606D737" xml:space="preserve">
+    <value>Linked ad spend</value>
+  </data>
+  <data name="Text_063C465442F43D366CB3" xml:space="preserve">
+    <value>Linked net sales</value>
+  </data>
+  <data name="Text_29DFD4AEA3C3696C76AD" xml:space="preserve">
+    <value>Linked order (optional)</value>
+  </data>
+  <data name="Text_1C0C9F809ABFE6E5F462" xml:space="preserve">
+    <value>Linked separately paid courier charges are automatically treated as payment of the saved courier fee. Other expenses are additional costs.</value>
+  </data>
+  <data name="Text_94325331DFFDE619347B" xml:space="preserve">
+    <value>Linked shipment (optional)</value>
+  </data>
+  <data name="Text_DF292782B26EEF5B4EAE" xml:space="preserve">
+    <value>Loss</value>
+  </data>
+  <data name="Text_51E1357DE85BD2722C61" xml:space="preserve">
+    <value>Lost</value>
+  </data>
+  <data name="Text_5546061EDD3A611FB321" xml:space="preserve">
+    <value>Low stock</value>
+  </data>
+  <data name="Text_C0EC9C75612E53C2A93D" xml:space="preserve">
+    <value>Mark disputed</value>
+  </data>
+  <data name="Text_03C0E806BECB14255A81" xml:space="preserve">
+    <value>Match</value>
+  </data>
+  <data name="Text_BFBF4D6EDA1276C0AE8F" xml:space="preserve">
+    <value>Maximum outstanding</value>
+  </data>
+  <data name="Text_2F77668A9DFBF8D5848B" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="Text_7BB129EAB244E05E522E" xml:space="preserve">
+    <value>Message copied.</value>
+  </data>
+  <data name="Text_04D7B48339271EA67D3C" xml:space="preserve">
+    <value>Messages</value>
+  </data>
+  <data name="Text_0F15B41CB941D2959DB1" xml:space="preserve">
+    <value>Metric definitions</value>
+  </data>
+  <data name="Text_59F62DFD6FB1BC700C92" xml:space="preserve">
+    <value>Minimum outstanding</value>
+  </data>
+  <data name="Text_5CB0B42660589925C804" xml:space="preserve">
+    <value>Miscellaneous</value>
+  </data>
+  <data name="Text_310CA503EF36F177DDBC" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="Text_720366253B7BEC2FEB1F" xml:space="preserve">
+    <value>Monthly sales</value>
+  </data>
+  <data name="Text_C557EE56171F532ED127" xml:space="preserve">
+    <value>More financial metrics</value>
+  </data>
+  <data name="Text_F11B42E8243C916087C6" xml:space="preserve">
+    <value>More than 30 days</value>
+  </data>
+  <data name="Text_49BA63E89AF69E4D6D4C" xml:space="preserve">
+    <value>Movement</value>
+  </data>
+  <data name="Text_F729F7A1955E199D4168" xml:space="preserve">
+    <value>Movement ledger · selected product</value>
+  </data>
+  <data name="Text_0850CF54792998DDA63A" xml:space="preserve">
+    <value>Movement type</value>
+  </data>
+  <data name="Text_DCD1D5223F73B3A965C0" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Text_9469C3DDE0ED3B16F9B3" xml:space="preserve">
+    <value>Name template</value>
+  </data>
+  <data name="Text_4AB1BE34E073195635AF" xml:space="preserve">
+    <value>Net (LKR)</value>
+  </data>
+  <data name="Text_4D90CC6C2D8F80E5A7F3" xml:space="preserve">
+    <value>Net revenue</value>
+  </data>
+  <data name="Text_301AAAB56872BFCBC12A" xml:space="preserve">
+    <value>Net sales</value>
+  </data>
+  <data name="Text_491283E9AF8A6CCB7894" xml:space="preserve">
+    <value>Net sales revenue</value>
+  </data>
+  <data name="Text_B71B5DF47D4BEF1E6A32" xml:space="preserve">
+    <value>New address</value>
+  </data>
+  <data name="Text_0D96725121113A2126F8" xml:space="preserve">
+    <value>New courier</value>
+  </data>
+  <data name="Text_403DB2B935D8CC1D6B22" xml:space="preserve">
+    <value>New customer</value>
+  </data>
+  <data name="Text_1A7E9BB94FCFDDECA10B" xml:space="preserve">
+    <value>New expense</value>
+  </data>
+  <data name="Text_D634AC9F84DB33061C6C" xml:space="preserve">
+    <value>New order</value>
+  </data>
+  <data name="Text_44E14C8D217005243884" xml:space="preserve">
+    <value>New product</value>
+  </data>
+  <data name="Text_1FF57A29D7C9D11BDF61" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Text_45F790D92B091913BEB0" xml:space="preserve">
+    <value>Next shipment status</value>
+  </data>
+  <data name="Text_1EA442A134B2A184BD5D" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Text_B18BCA14591124570614" xml:space="preserve">
+    <value>No business logo</value>
+  </data>
+  <data name="Text_3B75FE9923C1D2A1B864" xml:space="preserve">
+    <value>No default courier</value>
+  </data>
+  <data name="Text_7E4B3DD595FE2274A23A" xml:space="preserve">
+    <value>No records match this report.</value>
+  </data>
+  <data name="Text_1816380322CD5BD4B8F0" xml:space="preserve">
+    <value>No rule-based alerts for the selected period.</value>
+  </data>
+  <data name="Text_1F4BA884D4F7AB584B5D" xml:space="preserve">
+    <value>Not Due</value>
+  </data>
+  <data name="Text_D8DA2C49DF39D91DF7EC" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="Text_8A7525B1492FB84833F5" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="Text_9DE5D84ED8E5C5B1FD76" xml:space="preserve">
+    <value>On hand</value>
+  </data>
+  <data name="Text_677D41C2179763143513" xml:space="preserve">
+    <value>Open Products, save the SKU, price and cost, then record opening stock in Inventory.</value>
+  </data>
+  <data name="Text_F5981B4F7E0B703208DB" xml:space="preserve">
+    <value>Open Profit Analytics, choose dates, and click a total to inspect the transactions.</value>
+  </data>
+  <data name="Text_5AC4B2D1103718BF7D0C" xml:space="preserve">
+    <value>Open WhatsApp</value>
+  </data>
+  <data name="Text_54B22994EC8FFB7F89EC" xml:space="preserve">
+    <value>Opening Stock</value>
+  </data>
+  <data name="Text_30BEC809ED94747D579A" xml:space="preserve">
+    <value>Operating</value>
+  </data>
+  <data name="Text_016CC9C135AA446E217A" xml:space="preserve">
+    <value>Operating profit</value>
+  </data>
+  <data name="Text_58BDEC2CB413004529ED" xml:space="preserve">
+    <value>Operation failed. No incomplete transaction was saved. See local logs.</value>
+  </data>
+  <data name="Text_6BE090825C9971035AEE" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="Text_4F58F71F46F3BD4E9A02" xml:space="preserve">
+    <value>Order confirmation</value>
+  </data>
+  <data name="Text_CD37834365FDFD63C673" xml:space="preserve">
+    <value>Order date</value>
+  </data>
+  <data name="Text_F7F1EE7D515FA8C64CAB" xml:space="preserve">
+    <value>Order details</value>
+  </data>
+  <data name="Text_6334A4991068F7BFAA1F" xml:space="preserve">
+    <value>Order details / draft</value>
+  </data>
+  <data name="Text_0560F02BDA05EF359EA3" xml:space="preserve">
+    <value>Order ref.</value>
+  </data>
+  <data name="Text_04DB5AE332E5DC58D875" xml:space="preserve">
+    <value>Order reference</value>
+  </data>
+  <data name="Text_5E1495103435D0C30567" xml:space="preserve">
+    <value>Order status</value>
+  </data>
+  <data name="Text_6C200A8A390E2B618FE0" xml:space="preserve">
+    <value>Order summary</value>
+  </data>
+  <data name="Text_FA10DC21C428B4809E28" xml:space="preserve">
+    <value>Order value</value>
+  </data>
+  <data name="Text_B7E8ACDD522E6190AC95" xml:space="preserve">
+    <value>Orders</value>
+  </data>
+  <data name="Text_F97E9DA0E3B879F0A9DF" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="Text_E88B265DF8D0C6C956E6" xml:space="preserve">
+    <value>Other marketing</value>
+  </data>
+  <data name="Text_E681B89952C4A88C10B4" xml:space="preserve">
+    <value>Outstanding</value>
+  </data>
+  <data name="Text_0504093F6CA15A8B31A8" xml:space="preserve">
+    <value>Outstanding COD</value>
+  </data>
+  <data name="Text_6AD3241A4762F5E96A59" xml:space="preserve">
+    <value>Outstanding COD payments</value>
+  </data>
+  <data name="Text_355872A46FDC40AA306D" xml:space="preserve">
+    <value>Outstanding credit (LKR): </value>
+  </data>
+  <data name="Text_D660945BC299132062A8" xml:space="preserve">
+    <value>Overdue</value>
+  </data>
+  <data name="Text_0DDEE4FA341DA939CCCF" xml:space="preserve">
+    <value>Overdue COD aging (LKR)</value>
+  </data>
+  <data name="Text_FF6EA205E095617B19C9" xml:space="preserve">
+    <value>Overdue aging · outstanding</value>
+  </data>
+  <data name="Text_12F263CFF68A07DAE9B1" xml:space="preserve">
+    <value>Overdue days</value>
+  </data>
+  <data name="Text_912EA8DAFC2633F13076" xml:space="preserve">
+    <value>Overdue outstanding</value>
+  </data>
+  <data name="Text_16CC9D645CABBAF871C1" xml:space="preserve">
+    <value>Overdue settlements</value>
+  </data>
+  <data name="Text_C93DCE4211A4F1196C0E" xml:space="preserve">
+    <value>Overpaid</value>
+  </data>
+  <data name="Text_0D62BB01DF4EDD959205" xml:space="preserve">
+    <value>Packaging</value>
+  </data>
+  <data name="Text_204080A6AACBD0BD1881" xml:space="preserve">
+    <value>Packaging costs</value>
+  </data>
+  <data name="Text_548812994F69B9A70F6C" xml:space="preserve">
+    <value>Packaging loss (LKR)</value>
+  </data>
+  <data name="Text_6846C19A57145C900078" xml:space="preserve">
+    <value>Packing slip</value>
+  </data>
+  <data name="Text_0A30A815D67D7DD2018F" xml:space="preserve">
+    <value>Page</value>
+  </data>
+  <data name="Text_FB81B961AF456E5E748D" xml:space="preserve">
+    <value>Paid</value>
+  </data>
+  <data name="Text_7F1E0BBB97CB9AE42FD9" xml:space="preserve">
+    <value>Paid date</value>
+  </data>
+  <data name="Text_63504D5A1B5F01C67573" xml:space="preserve">
+    <value>Paid date (defaults to expense date)</value>
+  </data>
+  <data name="Text_2EDA6F510668E316DA27" xml:space="preserve">
+    <value>Partial outstanding</value>
+  </data>
+  <data name="Text_2C04DE1E75C9A8FE2108" xml:space="preserve">
+    <value>Partially Settled</value>
+  </data>
+  <data name="Text_CC81913276DAF0E74309" xml:space="preserve">
+    <value>Password is incorrect.</value>
+  </data>
+  <data name="Text_648C5AFB3CC89F42F977" xml:space="preserve">
+    <value>Payment actually made</value>
+  </data>
+  <data name="Text_B948AC04B854394F4B36" xml:space="preserve">
+    <value>Payment method</value>
+  </data>
+  <data name="Text_9EE59CB7391D1EF8F8E6" xml:space="preserve">
+    <value>Payment of a cost already recorded on the linked shipment</value>
+  </data>
+  <data name="Text_6311D42CCE93EFEAE268" xml:space="preserve">
+    <value>Payment requires verification.</value>
+  </data>
+  <data name="Text_331551B0DE4157C9ABC7" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="Text_E5C2B17EA4FB20117AAE" xml:space="preserve">
+    <value>Pending Dispatch</value>
+  </data>
+  <data name="Text_05CCC053AE3994F14C7B" xml:space="preserve">
+    <value>Pending inventory cost</value>
+  </data>
+  <data name="Text_658494C1B0E884B875D6" xml:space="preserve">
+    <value>Perpetual version 1 license active.</value>
+  </data>
+  <data name="Text_63DCEB8800B2DD4AF956" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="Text_DFBBE0DABC28804359B7" xml:space="preserve">
+    <value>Potential sale</value>
+  </data>
+  <data name="Text_60D6766A9E62463A60DE" xml:space="preserve">
+    <value>Preferences saved.</value>
+  </data>
+  <data name="Text_281CBD01B4B9C8A2CDD6" xml:space="preserve">
+    <value>Prepaid</value>
+  </data>
+  <data name="Text_31F096EB12044FF3E4C8" xml:space="preserve">
+    <value>Prepare a message first.</value>
+  </data>
+  <data name="Text_A2E9A538CF9637259A46" xml:space="preserve">
+    <value>Prepare message</value>
+  </data>
+  <data name="Text_E9990D937A2BE2890873" xml:space="preserve">
+    <value>Preview a backup first.</value>
+  </data>
+  <data name="Text_CCC72500857F8C44DE91" xml:space="preserve">
+    <value>Preview backup</value>
+  </data>
+  <data name="Text_F77806720AD9C346ABE6" xml:space="preserve">
+    <value>Preview matches</value>
+  </data>
+  <data name="Text_552883416CD16641BA3F" xml:space="preserve">
+    <value>Preview report</value>
+  </data>
+  <data name="Text_57B90902768B04857782" xml:space="preserve">
+    <value>Preview shows the first 500 rows. Exports include all rows.</value>
+  </data>
+  <data name="Text_B0730FF5615CC7A64924" xml:space="preserve">
+    <value>Preview the backup, check the business and counts, and confirm restore. A safety copy will be saved.</value>
+  </data>
+  <data name="Text_A57B08A480B822A0A572" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="Text_297820B11A7C2B1368D0" xml:space="preserve">
+    <value>Print and report preferences</value>
+  </data>
+  <data name="Text_8A8B92AB265CC60C2641" xml:space="preserve">
+    <value>Print page manifest</value>
+  </data>
+  <data name="Text_93A52B9C87514CE29569" xml:space="preserve">
+    <value>Print payment inquiry</value>
+  </data>
+  <data name="Text_6A25C3CF8895C95B0B44" xml:space="preserve">
+    <value>Print preview</value>
+  </data>
+  <data name="Text_DFD065F320F088DB0797" xml:space="preserve">
+    <value>Printed internal invoice</value>
+  </data>
+  <data name="Text_1DE3864720BDD65CA148" xml:space="preserve">
+    <value>Privacy and support</value>
+  </data>
+  <data name="Text_C8E3E92A62ECF1811C7F" xml:space="preserve">
+    <value>Processing</value>
+  </data>
+  <data name="Text_FB9EF894175C327470F7" xml:space="preserve">
+    <value>Product</value>
+  </data>
+  <data name="Text_FD294F8AD38350BFDD89" xml:space="preserve">
+    <value>Product details</value>
+  </data>
+  <data name="Text_6D220C68929DD64FB6BE" xml:space="preserve">
+    <value>Product performance · sort by units or contribution</value>
+  </data>
+  <data name="Text_161B4C77ECF5C3F0D098" xml:space="preserve">
+    <value>Product profitability</value>
+  </data>
+  <data name="Text_18B67B92A2845134CB61" xml:space="preserve">
+    <value>Professional reports</value>
+  </data>
+  <data name="Text_D3663280E101B56DDFBB" xml:space="preserve">
+    <value>Profile name</value>
+  </data>
+  <data name="Text_6C924959152E5F6CBA05" xml:space="preserve">
+    <value>Proposed matches and exceptions</value>
+  </data>
+  <data name="Text_822BAB8D41BCA8D7976C" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Text_B888B6F16A36CBD52567" xml:space="preserve">
+    <value>Quantity (signed for adjustment)</value>
+  </data>
+  <data name="Text_F81AB834DE5F84918DC0" xml:space="preserve">
+    <value>Reason</value>
+  </data>
+  <data name="Text_0D46F4A1C7395B910042" xml:space="preserve">
+    <value>Receipt date</value>
+  </data>
+  <data name="Text_EA031737E7A36DF86C90" xml:space="preserve">
+    <value>Receipt width (mm)</value>
+  </data>
+  <data name="Text_49F19BEEECF442EF4762" xml:space="preserve">
+    <value>Received</value>
+  </data>
+  <data name="Text_B35E2694ED2EC0B03CCC" xml:space="preserve">
+    <value>Received (LKR)</value>
+  </data>
+  <data name="Text_B70618DD6E5B772CE2E2" xml:space="preserve">
+    <value>Recipient phone</value>
+  </data>
+  <data name="Text_D74FAE0751875609A6FB" xml:space="preserve">
+    <value>Reconciliation discrepancies</value>
+  </data>
+  <data name="Text_0A419B133062A5586562" xml:space="preserve">
+    <value>Record movement</value>
+  </data>
+  <data name="Text_7E44AAC8BBF3576DDCD7" xml:space="preserve">
+    <value>Record stock movement</value>
+  </data>
+  <data name="Text_1DCABC6D3848BEDDB33E" xml:space="preserve">
+    <value>Recorded cost payment</value>
+  </data>
+  <data name="Text_706DE941E1B247C43FD0" xml:space="preserve">
+    <value>Recorded expenses</value>
+  </data>
+  <data name="Text_20478AD3B01DB4DC24E9" xml:space="preserve">
+    <value>Recoverable inventory</value>
+  </data>
+  <data name="Text_37CE0A91EE27CE924BA6" xml:space="preserve">
+    <value>Recovered</value>
+  </data>
+  <data name="Text_71BF90935FC231D20126" xml:space="preserve">
+    <value>Reference</value>
+  </data>
+  <data name="Text_70F3D21749CCB8DA8E5B" xml:space="preserve">
+    <value>Refresh history</value>
+  </data>
+  <data name="Text_6B37BD35081FCBC6676D" xml:space="preserve">
+    <value>Refund</value>
+  </data>
+  <data name="Text_E8136A1196B63B204952" xml:space="preserve">
+    <value>Refund paid date (defaults to return date)</value>
+  </data>
+  <data name="Text_1D753E24A50C7DBECB14" xml:space="preserve">
+    <value>Refund-related expenses</value>
+  </data>
+  <data name="Text_E78F85C10427021FFC30" xml:space="preserve">
+    <value>Register / find customer by phone</value>
+  </data>
+  <data name="Text_FB56646F9C05DF1504ED" xml:space="preserve">
+    <value>Reject record</value>
+  </data>
+  <data name="Text_AEA4A04A80426ED865EC" xml:space="preserve">
+    <value>Rejected</value>
+  </data>
+  <data name="Text_2941A4431281192CE62F" xml:space="preserve">
+    <value>Release reservation</value>
+  </data>
+  <data name="Text_E34071A750D6296843D3" xml:space="preserve">
+    <value>Remittance</value>
+  </data>
+  <data name="Text_C3812FC4ACB861D5182F" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Text_595B066A8838734A2B17" xml:space="preserve">
+    <value>Remove attachment</value>
+  </data>
+  <data name="Text_DA7ACAC1968393B3BDEF" xml:space="preserve">
+    <value>Remove image</value>
+  </data>
+  <data name="Text_7470A4D3DB77F3E10DDC" xml:space="preserve">
+    <value>Remove selected line</value>
+  </data>
+  <data name="Text_F0268CB9100A01813311" xml:space="preserve">
+    <value>Rent</value>
+  </data>
+  <data name="Text_14AC200E93F72412F218" xml:space="preserve">
+    <value>Reorder</value>
+  </data>
+  <data name="Text_1196B6C538ECC61A6584" xml:space="preserve">
+    <value>Repair</value>
+  </data>
+  <data name="Text_8BE009C7BA82CD3F34C4" xml:space="preserve">
+    <value>Repair / reconditioning (LKR)</value>
+  </data>
+  <data name="Text_99DA927F1BBFFDB67FD0" xml:space="preserve">
+    <value>Repair/reconditioning</value>
+  </data>
+  <data name="Text_B6CE788D9786917C9D19" xml:space="preserve">
+    <value>Report</value>
+  </data>
+  <data name="Text_F804FB587A20919A9F84" xml:space="preserve">
+    <value>Report preview</value>
+  </data>
+  <data name="Text_16B890DEEC8D4D690A16" xml:space="preserve">
+    <value>Report saved.</value>
+  </data>
+  <data name="Text_34540BB7B0899B496875" xml:space="preserve">
+    <value>Reported</value>
+  </data>
+  <data name="Text_7ACB85288FDC40A4DE98" xml:space="preserve">
+    <value>Reported gap</value>
+  </data>
+  <data name="Text_DACCA3CBA3F346A40893" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+  <data name="Text_857136393D0048310404" xml:space="preserve">
+    <value>Requires inspection</value>
+  </data>
+  <data name="Text_593D11A0BBC4F7169E11" xml:space="preserve">
+    <value>Requires investigation</value>
+  </data>
+  <data name="Text_A98970282F06A5BBDA31" xml:space="preserve">
+    <value>Reserve stock</value>
+  </data>
+  <data name="Text_446E1F0F08A508C28344" xml:space="preserve">
+    <value>Reserve stock and shipment</value>
+  </data>
+  <data name="Text_3385FFE6747065E4884D" xml:space="preserve">
+    <value>Reserved</value>
+  </data>
+  <data name="Text_3C3B7E21BEA1656274B0" xml:space="preserve">
+    <value>Reserved change</value>
+  </data>
+  <data name="Text_C0924052BA0C1FE00A81" xml:space="preserve">
+    <value>Reserved delta</value>
+  </data>
+  <data name="Text_509334EF8E9AA15035EB" xml:space="preserve">
+    <value>Resolve dispute</value>
+  </data>
+  <data name="Text_2A26575240B99250EBDF" xml:space="preserve">
+    <value>Resolving reconciliation differences</value>
+  </data>
+  <data name="Text_15DEAA94E6B3DB034660" xml:space="preserve">
+    <value>Restock / inspected</value>
+  </data>
+  <data name="Text_CD8B45E860BD5844948F" xml:space="preserve">
+    <value>Restore completed. Safety copy:</value>
+  </data>
+  <data name="Text_CF22BB5F8B8C3303B555" xml:space="preserve">
+    <value>Restore previewed backup</value>
+  </data>
+  <data name="Text_EA626F1D4B3053114CC3" xml:space="preserve">
+    <value>Restoring data</value>
+  </data>
+  <data name="Text_D05A7C39AEB4D4F5607B" xml:space="preserve">
+    <value>Return (LKR)</value>
+  </data>
+  <data name="Text_EB116ABF1B1A760D9F26" xml:space="preserve">
+    <value>Return In Transit</value>
+  </data>
+  <data name="Text_E4F06CAA1C3CD6A0D89E" xml:space="preserve">
+    <value>Return charge (LKR)</value>
+  </data>
+  <data name="Text_60463441BE4B2B15BFDD" xml:space="preserve">
+    <value>Return cost breakdown (LKR)</value>
+  </data>
+  <data name="Text_B6544195EF8FDF7594AB" xml:space="preserve">
+    <value>Return costs and assessment</value>
+  </data>
+  <data name="Text_7FD115E030C207566017" xml:space="preserve">
+    <value>Return courier</value>
+  </data>
+  <data name="Text_6438D2FFE39461ADEE9F" xml:space="preserve">
+    <value>Return courier (LKR)</value>
+  </data>
+  <data name="Text_1D7936A04DAC3EE62FA4" xml:space="preserve">
+    <value>Return date</value>
+  </data>
+  <data name="Text_79DFC83F48DB68E58A43" xml:space="preserve">
+    <value>Return loss</value>
+  </data>
+  <data name="Text_EAB2C1280BDC49C02107" xml:space="preserve">
+    <value>Return loss transactions</value>
+  </data>
+  <data name="Text_80E7646C487D2BE4B9F8" xml:space="preserve">
+    <value>Return losses</value>
+  </data>
+  <data name="Text_2465647A2D761900861E" xml:space="preserve">
+    <value>Return quality check</value>
+  </data>
+  <data name="Text_BAAC9A43BFC7C8718245" xml:space="preserve">
+    <value>Return rate</value>
+  </data>
+  <data name="Text_79F91549D760515B430D" xml:space="preserve">
+    <value>Return reason</value>
+  </data>
+  <data name="Text_C488738872CCD445B5DF" xml:space="preserve">
+    <value>Return tracking</value>
+  </data>
+  <data name="Text_3610231FDCABED6DBAC3" xml:space="preserve">
+    <value>Returned</value>
+  </data>
+  <data name="Text_4F7C63D91C5E63CC0BD2" xml:space="preserve">
+    <value>Returned: </value>
+  </data>
+  <data name="Text_4467FB92DAE3425E5859" xml:space="preserve">
+    <value>Returning parcels</value>
+  </data>
+  <data name="Text_C4B7330BD91E0C971041" xml:space="preserve">
+    <value>Revenue</value>
+  </data>
+  <data name="Text_C6B3F9A720796F9F814B" xml:space="preserve">
+    <value>Revenue / spend</value>
+  </data>
+  <data name="Text_44F467EA7461ACC2FD1A" xml:space="preserve">
+    <value>Revenue and profit trend</value>
+  </data>
+  <data name="Text_AA5E1E0A4F29D78ED055" xml:space="preserve">
+    <value>Reversal reason</value>
+  </data>
+  <data name="Text_496C3E57E1501A3A796C" xml:space="preserve">
+    <value>Reversal reason (required)</value>
+  </data>
+  <data name="Text_5A602B21EB2F3084D15E" xml:space="preserve">
+    <value>Reverse approved batch</value>
+  </data>
+  <data name="Text_9A7A7D48EDC6C118EBBA" xml:space="preserve">
+    <value>Reverse approved record</value>
+  </data>
+  <data name="Text_85F7DF3D6FA555FDFB11" xml:space="preserve">
+    <value>Reverse entire receipt</value>
+  </data>
+  <data name="Text_EA41E06E7B15DC2A76F4" xml:space="preserve">
+    <value>Reverse selected adjustment</value>
+  </data>
+  <data name="Text_481B75CF8082A6739CC0" xml:space="preserve">
+    <value>Reverse selected allocation</value>
+  </data>
+  <data name="Text_B67740967873BCF6151D" xml:space="preserve">
+    <value>Reverse selected expense</value>
+  </data>
+  <data name="Text_2154C60D4481BD553E81" xml:space="preserve">
+    <value>Reversed</value>
+  </data>
+  <data name="Text_EC0FE29F46AFE8A04BC1" xml:space="preserve">
+    <value>Reversed UTC</value>
+  </data>
+  <data name="Text_1116813D2E43FAA83DEC" xml:space="preserve">
+    <value>Reverses ID</value>
+  </data>
+  <data name="Text_AFF0766A5290E117B843" xml:space="preserve">
+    <value>Review</value>
+  </data>
+  <data name="Text_EEE0ABE55CD196537531" xml:space="preserve">
+    <value>Review ambiguous matches and deductions. Confirm bank credit separately in Money recovery.</value>
+  </data>
+  <data name="Text_7C76B2EE139881170473" xml:space="preserve">
+    <value>Review filter</value>
+  </data>
+  <data name="Text_08F5BF76541FF9B806EB" xml:space="preserve">
+    <value>Review selected row</value>
+  </data>
+  <data name="Text_95110D74C4C009126C96" xml:space="preserve">
+    <value>Row</value>
+  </data>
+  <data name="Text_101F2FF3DE22441FCAB3" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="Text_295640C388FDD7CA0DC4" xml:space="preserve">
+    <value>Salaries</value>
+  </data>
+  <data name="Text_4AA6876932565814B98B" xml:space="preserve">
+    <value>Sales channel</value>
+  </data>
+  <data name="Text_E22F2F054CE49C80C3AF" xml:space="preserve">
+    <value>Sales channel performance</value>
+  </data>
+  <data name="Text_EEF53CAD148BDCC67FD6" xml:space="preserve">
+    <value>Sales refunds</value>
+  </data>
+  <data name="Text_0CBB913F07D2C3AFDAA7" xml:space="preserve">
+    <value>Save address</value>
+  </data>
+  <data name="Text_18A698B8584DDB8A2CA5" xml:space="preserve">
+    <value>Save courier</value>
+  </data>
+  <data name="Text_C62A3C5CE07442D8591D" xml:space="preserve">
+    <value>Save courier terms</value>
+  </data>
+  <data name="Text_FADD44CF06DFCAE3CC14" xml:space="preserve">
+    <value>Save current profile</value>
+  </data>
+  <data name="Text_D993FBD08571CD8B8D61" xml:space="preserve">
+    <value>Save customer</value>
+  </data>
+  <data name="Text_3DE100106DD4E52EAA1F" xml:space="preserve">
+    <value>Save draft</value>
+  </data>
+  <data name="Text_1EF7E765AB64B5562A02" xml:space="preserve">
+    <value>Save evidence copy</value>
+  </data>
+  <data name="Text_71E00AC0723C56267523" xml:space="preserve">
+    <value>Save expense</value>
+  </data>
+  <data name="Text_90936887276DB90D5366" xml:space="preserve">
+    <value>Save pending shipment details</value>
+  </data>
+  <data name="Text_089E57E38F9325BD0E01" xml:space="preserve">
+    <value>Save preferences</value>
+  </data>
+  <data name="Text_1D7FFC0576F042A3E799" xml:space="preserve">
+    <value>Save product</value>
+  </data>
+  <data name="Text_19300E9C1415271B7A56" xml:space="preserve">
+    <value>Save return and inspection</value>
+  </data>
+  <data name="Text_96C0D4891E9B176ED92E" xml:space="preserve">
+    <value>Saved allocations for selected receipt</value>
+  </data>
+  <data name="Text_19CF352E5F7A7CAEA4E9" xml:space="preserve">
+    <value>Saved delivery address</value>
+  </data>
+  <data name="Text_9479F7C242E1B37BA40B" xml:space="preserve">
+    <value>Saved mapping profiles</value>
+  </data>
+  <data name="Text_07B091A3FDC4E4C03CD0" xml:space="preserve">
+    <value>Schema</value>
+  </data>
+  <data name="Text_49C266BAAAA70981EA18" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Text_0A75265F11499FA378E5" xml:space="preserve">
+    <value>Search number, name, phone</value>
+  </data>
+  <data name="Text_998532D794B363EFB6F2" xml:space="preserve">
+    <value>Select a courier.</value>
+  </data>
+  <data name="Text_27F2D1D18557E66149A3" xml:space="preserve">
+    <value>Select a customer.</value>
+  </data>
+  <data name="Text_FAE81F049BE50FACF264" xml:space="preserve">
+    <value>Select a shipment above to record a signed expected remittance correction or fee-treatment correction. Existing bank evidence and source statements remain separate.</value>
+  </data>
+  <data name="Text_5C0E6F7271C562B52CB7" xml:space="preserve">
+    <value>Select a shipment in Return In Transit or Returned status. Use Orders to record the earlier shipment lifecycle.</value>
+  </data>
+  <data name="Text_025452654D17F6832C19" xml:space="preserve">
+    <value>Select a summary card to inspect contributing transactions. All amounts are LKR unless indicated.</value>
+  </data>
+  <data name="Text_A949CA2C828B86F596BC" xml:space="preserve">
+    <value>Select a valid inclusive date range.</value>
+  </data>
+  <data name="Text_21AD50EEE45B31916E49" xml:space="preserve">
+    <value>Select an order.</value>
+  </data>
+  <data name="Text_EE4B2CD25B8C2DB52744" xml:space="preserve">
+    <value>Select one courier for a payment inquiry.</value>
+  </data>
+  <data name="Text_24BE0127A37248A551B4" xml:space="preserve">
+    <value>Sell (LKR)</value>
+  </data>
+  <data name="Text_499FE48A2FFFE2337FD7" xml:space="preserve">
+    <value>Sellable</value>
+  </data>
+  <data name="Text_46F63D7A4B1B042AD17A" xml:space="preserve">
+    <value>Set or change application lock</value>
+  </data>
+  <data name="Text_2EEF76898DE0D3C48BE9" xml:space="preserve">
+    <value>Set settlement tolerance per courier in Money recovery.</value>
+  </data>
+  <data name="Text_73AF150696BFF8495726" xml:space="preserve">
+    <value>Set up the business profile, choose a language, and add the courier rates from your agreement.</value>
+  </data>
+  <data name="Text_CC9BEC8D2F506B8EC6B6" xml:space="preserve">
+    <value>Settled</value>
+  </data>
+  <data name="Text_711B5C6AF51719B7FDBB" xml:space="preserve">
+    <value>Settlement</value>
+  </data>
+  <data name="Text_1CF3CD4E621AA013C7A0" xml:space="preserve">
+    <value>Settlement status</value>
+  </data>
+  <data name="Text_DFEE01BFEF7242B7FF64" xml:space="preserve">
+    <value>Shipment</value>
+  </data>
+  <data name="Text_EF7C394C6A344B413706" xml:space="preserve">
+    <value>Shipment (same courier)</value>
+  </data>
+  <data name="Text_4BCD71B905E5483253D8" xml:space="preserve">
+    <value>Shipment ID</value>
+  </data>
+  <data name="Text_1CE56C5A8B44D3445A8E" xml:space="preserve">
+    <value>Shipment balances</value>
+  </data>
+  <data name="Text_C3C2BA2A5019F829EB7D" xml:space="preserve">
+    <value>Shipment lifecycle</value>
+  </data>
+  <data name="Text_F41DEB2033E43BCBE713" xml:space="preserve">
+    <value>Shipments</value>
+  </data>
+  <data name="Text_D332DADF1646FB10A8A5" xml:space="preserve">
+    <value>Shipped</value>
+  </data>
+  <data name="Text_D0C46AF6734B8351B97D" xml:space="preserve">
+    <value>Shipping label</value>
+  </data>
+  <data name="Text_AD31164C030AE747D7FC" xml:space="preserve">
+    <value>Show all transactions</value>
+  </data>
+  <data name="Text_F8D29008879278B9048A" xml:space="preserve">
+    <value>Signed correction (LKR)</value>
+  </data>
+  <data name="Text_DA25BA3C1366F9BD891D" xml:space="preserve">
+    <value>Sold units</value>
+  </data>
+  <data name="Text_B0864A39C991916A7958" xml:space="preserve">
+    <value>Source preview (first 100 rows)</value>
+  </data>
+  <data name="Text_DC2EC826BF30A7434D34" xml:space="preserve">
+    <value>Source row</value>
+  </data>
+  <data name="Text_A3B50C476732C7409D29" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="Text_AD6D3072EF938F06CFDD" xml:space="preserve">
+    <value>Statement imports</value>
+  </data>
+  <data name="Text_9BF53268A426665E5DB9" xml:space="preserve">
+    <value>Statement rows</value>
+  </data>
+  <data name="Text_EC9339CB4BD823A57AD7" xml:space="preserve">
+    <value>Statement type</value>
+  </data>
+  <data name="Text_920E413C7D411B61EF3E" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Text_020CDCBB0E3CC8F8FDB0" xml:space="preserve">
+    <value>Stock Adjustment</value>
+  </data>
+  <data name="Text_F6D3661516AB91DAE9B1" xml:space="preserve">
+    <value>Stock Purchase</value>
+  </data>
+  <data name="Text_3AEC8BAE668905D9E1B3" xml:space="preserve">
+    <value>Stock change</value>
+  </data>
+  <data name="Text_43AB26763DC772853A56" xml:space="preserve">
+    <value>Stock delta</value>
+  </data>
+  <data name="Text_8C0F2CB34079EDE46341" xml:space="preserve">
+    <value>Subtotal</value>
+  </data>
+  <data name="Text_49DA60F8A292CCC447CE" xml:space="preserve">
+    <value>Success rate</value>
+  </data>
+  <data name="Text_93B63BAB4C3A28D73A8B" xml:space="preserve">
+    <value>Suggested</value>
+  </data>
+  <data name="Text_94F9F2E3E4358001CE75" xml:space="preserve">
+    <value>Suggested internal shipments (review required where ambiguous)</value>
+  </data>
+  <data name="Text_73C1C71ECBA47F85A25A" xml:space="preserve">
+    <value>Supplier transportation</value>
+  </data>
+  <data name="Text_B0898D0C4246B7D2EF84" xml:space="preserve">
+    <value>Synthetic sample</value>
+  </data>
+  <data name="Text_0575F29DF888A27E85B6" xml:space="preserve">
+    <value>Template</value>
+  </data>
+  <data name="Text_126C697C7B96873C5AB2" xml:space="preserve">
+    <value>Templates provide names only. Enter charges from your own courier agreement.</value>
+  </data>
+  <data name="Text_0D4A1C710A3E44FC6B85" xml:space="preserve">
+    <value>Thermal receipt</value>
+  </data>
+  <data name="Text_8014D3D724978DFBDAEF" xml:space="preserve">
+    <value>TikTok advertising</value>
+  </data>
+  <data name="Text_901694B3AEE63F68B6EB" xml:space="preserve">
+    <value>Timestamped status history</value>
+  </data>
+  <data name="Text_F4B06EF6D3C81436F60A" xml:space="preserve">
+    <value>To</value>
+  </data>
+  <data name="Text_1958341F92B155E29765" xml:space="preserve">
+    <value>To (inclusive)</value>
+  </data>
+  <data name="Text_485348889FEDCC4B3FD8" xml:space="preserve">
+    <value>To date</value>
+  </data>
+  <data name="Text_C9B3C38247F744E17DD2" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Text_27DE1C874E826EE04099" xml:space="preserve">
+    <value>Total (LKR)</value>
+  </data>
+  <data name="Text_6BD6DF68B5E9D5A56947" xml:space="preserve">
+    <value>Totals</value>
+  </data>
+  <data name="Text_36B6CA1886195C9365FA" xml:space="preserve">
+    <value>Tracking</value>
+  </data>
+  <data name="Text_BB6978551517F0DA66F8" xml:space="preserve">
+    <value>Tracking / internal reference</value>
+  </data>
+  <data name="Text_2857A53CB4658B0F90C4" xml:space="preserve">
+    <value>Tracking / order reference</value>
+  </data>
+  <data name="Text_FA0FB454D6F204079202" xml:space="preserve">
+    <value>Transition / quality / dispute notes</value>
+  </data>
+  <data name="Text_E556705B8158D9E7703E" xml:space="preserve">
+    <value>Trial expired or local date needs correction. Records, exports and backups remain available.</value>
+  </data>
+  <data name="Text_C3AF076F92C5ED8DCB0D" xml:space="preserve">
+    <value>Troubleshooting</value>
+  </data>
+  <data name="Text_BAADDF70FB5D432B8BD9" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Text_4AEE1F423B8A3A109187" xml:space="preserve">
+    <value>UTC time</value>
+  </data>
+  <data name="Text_056DFF9144C5855360DF" xml:space="preserve">
+    <value>Unallocated bank · courier scope</value>
+  </data>
+  <data name="Text_CA184496974204A0BD3F" xml:space="preserve">
+    <value>Unavailable</value>
+  </data>
+  <data name="Text_E5018FC9450544FFC2F8" xml:space="preserve">
+    <value>Unit price</value>
+  </data>
+  <data name="Text_43FC11F3DE893FF15754" xml:space="preserve">
+    <value>Unit selling price (LKR)</value>
+  </data>
+  <data name="Text_61CF0E5198DB7E7B8501" xml:space="preserve">
+    <value>Unlock CODGuard LK</value>
+  </data>
+  <data name="Text_453D3844B3F9B2BB82A9" xml:space="preserve">
+    <value>Unmatched</value>
+  </data>
+  <data name="Text_C37C55C649944B640812" xml:space="preserve">
+    <value>Unsellable</value>
+  </data>
+  <data name="Text_351DD54E532779CE0529" xml:space="preserve">
+    <value>Use template</value>
+  </data>
+  <data name="Text_302647F591062E8DA6CF" xml:space="preserve">
+    <value>Use your bank statement or other verified bank record. Confirm only funds actually received. An unallocated receipt stays separate from shipment balances.</value>
+  </data>
+  <data name="Text_0A035C2B85B8F35D7C30" xml:space="preserve">
+    <value>Utilities</value>
+  </data>
+  <data name="Text_6C1D84B4E10D251AB7DD" xml:space="preserve">
+    <value>Validate preview</value>
+  </data>
+  <data name="Text_68E1CA575295BB5604FE" xml:space="preserve">
+    <value>Validation</value>
+  </data>
+  <data name="Text_37168996963B5348CBE5" xml:space="preserve">
+    <value>Validation and import results</value>
+  </data>
+  <data name="Text_3F19FE84A2DE0508E87A" xml:space="preserve">
+    <value>Variant</value>
+  </data>
+  <data name="Text_A5C896B883F231D4F4F0" xml:space="preserve">
+    <value>Verified order reference</value>
+  </data>
+  <data name="Text_E501B3F162CD45B3528B" xml:space="preserve">
+    <value>Verified shipment target</value>
+  </data>
+  <data name="Text_870300A5690BECA96EB0" xml:space="preserve">
+    <value>Waybill</value>
+  </data>
+  <data name="Text_E78041AB51A818A22E2C" xml:space="preserve">
+    <value>Week</value>
+  </data>
+  <data name="Text_AB2641465C151AE2D18B" xml:space="preserve">
+    <value>WhatsApp message templates</value>
+  </data>
+  <data name="Text_6028851F04FE07E41A2B" xml:space="preserve">
+    <value>Write-off</value>
+  </data>
+  <data name="Text_89F6832560DEC0B7F872" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="Text_85A39AB345D672FF8CA9" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Text_A94E7BCFCBED3C846D49" xml:space="preserve">
+    <value>records</value>
+  </data>
+  <data name="Text_156161597BA8045DF788" xml:space="preserve">
+    <value>● Gross profit</value>
+  </data>
+  <data name="Text_B105FE6F7F8B36D2AF47" xml:space="preserve">
+    <value>● Net sales</value>
+  </data>
+  <data name="Text_9ACDA45339671886103B" xml:space="preserve">
+    <value>● Operating profit</value>
+  </data>
+</root>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><PlatformTarget>x64</PlatformTarget><AssemblyName>CODGuard LK</AssemblyName><RootNamespace>CODGuard.Desktop</RootNamespace><Version>1.2.0</Version><ApplicationIcon>CODGuard.ico</ApplicationIcon><Product>CODGuard LK</Product></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../CODGuard.Infrastructure/CODGuard.Infrastructure.csproj" /><PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.10" /></ItemGroup>
+  <ItemGroup><PackageReference Include="PDFsharp" Version="6.2.4" /></ItemGroup>
+  <ItemGroup Condition="'$(CODGuardPublicKey)' != ''"><EmbeddedResource Include="$(CODGuardPublicKey)" LogicalName="CODGuard.LicensePublicKey.pem" /></ItemGroup>
+  <ItemGroup Condition="'$(CODGuardPortalPublicKey)' != ''"><EmbeddedResource Include="$(CODGuardPortalPublicKey)" LogicalName="CODGuard.PortalPublicKey.pem" /></ItemGroup>
+  <Target Name="ValidatePortalPublicKey" BeforeTargets="PrepareResources" Condition="'$(CODGuardPortalPublicKey)' != ''">
+    <ReadLinesFromFile File="$(CODGuardPortalPublicKey)"><Output TaskParameter="Lines" ItemName="PortalKeyLines" /></ReadLinesFromFile>
+    <PropertyGroup><PortalKeyText>@(PortalKeyLines,'|')</PortalKeyText></PropertyGroup>
+    <Error Condition="!$(PortalKeyText.StartsWith('-----BEGIN PUBLIC KEY-----|')) Or !$(PortalKeyText.EndsWith('|-----END PUBLIC KEY-----')) Or $(PortalKeyText.Contains('PRIVATE KEY'))" Text="Supply only the portal public PEM." />
+  </Target>
+  <Target Name="ValidateLicensePublicKey" BeforeTargets="PrepareResources" Condition="'$(CODGuardPublicKey)' != ''">
+    <ReadLinesFromFile File="$(CODGuardPublicKey)"><Output TaskParameter="Lines" ItemName="VerificationKeyLines" /></ReadLinesFromFile>
+    <PropertyGroup><VerificationKeyText>@(VerificationKeyLines,'|')</VerificationKeyText></PropertyGroup>
+    <Error Condition="!$(VerificationKeyText.StartsWith('-----BEGIN PUBLIC KEY-----|')) Or !$(VerificationKeyText.EndsWith('|-----END PUBLIC KEY-----')) Or $(VerificationKeyText.Contains('PRIVATE KEY'))"
+           Text="Supply only a SubjectPublicKeyInfo public PEM as CODGuardPublicKey." />
+  </Target>
+</Project>

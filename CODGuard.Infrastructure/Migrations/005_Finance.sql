@@ -1,0 +1,37 @@
+﻿ALTER TABLE Expenses ADD COLUMN ExpenseDate TEXT;
+ALTER TABLE Expenses ADD COLUMN OrderId INTEGER REFERENCES Orders(Id) ON DELETE RESTRICT;
+ALTER TABLE Expenses ADD COLUMN ShipmentId INTEGER REFERENCES Shipments(Id) ON DELETE RESTRICT;
+ALTER TABLE Expenses ADD COLUMN Reference TEXT NOT NULL DEFAULT '';
+ALTER TABLE Expenses ADD COLUMN Paid INTEGER NOT NULL DEFAULT 0 CHECK(Paid IN (0,1));
+ALTER TABLE Expenses ADD COLUMN PaidDate TEXT;
+ALTER TABLE Expenses ADD COLUMN CoversRecordedCost INTEGER NOT NULL DEFAULT 0 CHECK(CoversRecordedCost IN (0,1));
+ALTER TABLE Expenses ADD COLUMN AttachmentName TEXT NOT NULL DEFAULT '';
+ALTER TABLE Expenses ADD COLUMN Attachment BLOB;
+ALTER TABLE Expenses ADD COLUMN Voided INTEGER NOT NULL DEFAULT 0 CHECK(Voided IN (0,1));
+UPDATE Expenses SET ExpenseDate=strftime('%Y-%m-%d 00:00:00',CreatedUtc,'+5 hours','+30 minutes') WHERE ExpenseDate IS NULL;
+CREATE INDEX IX_Expenses_Date ON Expenses(ExpenseDate);
+
+ALTER TABLE Returns ADD COLUMN ReturnDate TEXT;
+ALTER TABLE Returns ADD COLUMN ReturnTracking TEXT NOT NULL DEFAULT '';
+ALTER TABLE Returns ADD COLUMN ForwardFeeMinor INTEGER CHECK(ForwardFeeMinor>=0);
+ALTER TABLE Returns ADD COLUMN PackagingMinor INTEGER NOT NULL DEFAULT 0 CHECK(PackagingMinor>=0);
+ALTER TABLE Returns ADD COLUMN RefundMinor INTEGER NOT NULL DEFAULT 0 CHECK(RefundMinor>=0);
+ALTER TABLE Returns ADD COLUMN RefundDate TEXT;
+ALTER TABLE Returns ADD COLUMN RepairMinor INTEGER NOT NULL DEFAULT 0 CHECK(RepairMinor>=0);
+ALTER TABLE Returns ADD COLUMN DamageAssessment TEXT NOT NULL DEFAULT '';
+ALTER TABLE Returns ADD COLUMN DisputeNotes TEXT NOT NULL DEFAULT '';
+CREATE TABLE ReturnLineInspections (
+ Id INTEGER PRIMARY KEY AUTOINCREMENT,
+ ShipmentId INTEGER NOT NULL REFERENCES Shipments(Id) ON DELETE RESTRICT,
+ ProductId INTEGER NOT NULL REFERENCES Products(Id) ON DELETE RESTRICT,
+ Sellable INTEGER NOT NULL CHECK(Sellable>=0), Damaged INTEGER NOT NULL CHECK(Damaged>=0),
+ Lost INTEGER NOT NULL CHECK(Lost>=0), Pending INTEGER NOT NULL CHECK(Pending>=0), Unsellable INTEGER NOT NULL CHECK(Unsellable>=0),
+ UNIQUE(ShipmentId,ProductId)
+);
+CREATE TABLE FinanceRevisions (
+ Id INTEGER PRIMARY KEY AUTOINCREMENT, EntityType TEXT NOT NULL, EntityId INTEGER NOT NULL,
+ BeforeJson TEXT NOT NULL, AfterJson TEXT NOT NULL, Reason TEXT NOT NULL CHECK(length(trim(Reason))>0), CreatedUtc TEXT NOT NULL
+);
+CREATE INDEX IX_FinanceRevisions_Entity ON FinanceRevisions(EntityType,EntityId);
+CREATE TRIGGER ProtectFinanceRevisionUpdate BEFORE UPDATE ON FinanceRevisions BEGIN SELECT RAISE(ABORT,'Financial history is immutable'); END;
+CREATE TRIGGER ProtectFinanceRevisionDelete BEFORE DELETE ON FinanceRevisions BEGIN SELECT RAISE(ABORT,'Financial history is immutable'); END;

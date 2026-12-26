@@ -1,0 +1,40 @@
+<Window x:Class="CODGuard.Desktop.StatementImportWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="{DynamicResource Text_1050D322470B51F3E73F}" Width="1160" Height="760" MinWidth="760" MinHeight="550" WindowStartupLocation="CenterOwner"
+ Background="{DynamicResource BackgroundBrush}" Foreground="{DynamicResource TextBrush}" FontFamily="Segoe UI" FontSize="14">
+ <Window.Resources><local:MinorConverter x:Key="Minor" xmlns:local="clr-namespace:CODGuard.Desktop"/></Window.Resources>
+ <DockPanel Margin="18"><Button x:Name="CancelButton" DockPanel.Dock="Bottom" Content="Cancel operation" Click="CancelClick" IsEnabled="False" HorizontalAlignment="Right" Margin="0,8,0,0"/><DockPanel x:Name="ImportContent">
+  <StackPanel DockPanel.Dock="Top">
+   <TextBlock Text="{DynamicResource Text_1050D322470B51F3E73F}" Style="{StaticResource Title}" Margin="0,0,0,8"/>
+   <TextBlock Text="{DynamicResource Text_4205C9E38773CCDB1885}" Style="{StaticResource Muted}" Margin="0,0,0,12"/>
+   <WrapPanel>
+    <StackPanel Width="220" Margin="0,0,10,0"><TextBlock Text="{DynamicResource Text_BBC5DF524D41B1E3BF11}"/><ComboBox x:Name="Couriers" DisplayMemberPath="Name" SelectionChanged="ProfileContextChanged"/></StackPanel>
+    <StackPanel Width="190" Margin="0,0,10,0"><TextBlock Text="{DynamicResource Text_EC9339CB4BD823A57AD7}"/><ComboBox x:Name="Types" SelectionChanged="ProfileContextChanged"/></StackPanel>
+    <StackPanel Width="160" Margin="0,0,10,0"><TextBlock Text="{DynamicResource Text_39C201CBA64828735EDF}"/><ComboBox x:Name="DateFormats" SelectionChanged="MappingChanged"/></StackPanel>
+   </WrapPanel>
+   <WrapPanel><Button Content="{DynamicResource Text_D827DBFC6DAF9DD42230}" Click="Choose" Style="{StaticResource Primary}" Margin="0,0,7,7"/><Button Content="{DynamicResource Text_8E5BAC9B2B10E17AFE0B}" Click="DownloadTemplate" Margin="0,0,7,7"/><Button Content="{DynamicResource Text_B0898D0C4246B7D2EF84}" Click="Synthetic" Margin="0,0,7,7"/><Button Content="{DynamicResource Text_F77806720AD9C346ABE6}" Click="Preview" Margin="0,0,7,7"/><Button x:Name="CommitButton" Content="{DynamicResource Text_24E11F8295466456F128}" Click="Commit" IsEnabled="False" Margin="0,0,7,7"/></WrapPanel>
+   <TextBlock x:Name="FileText" Style="{StaticResource Muted}" Margin="0,3,0,5"/>
+   <TextBlock x:Name="StatusText" Foreground="{DynamicResource AccentBrush}" Margin="0,0,0,10"/>
+  </StackPanel>
+  <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="235"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+   <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="0,0,12,0">
+    <StackPanel>
+     <TextBlock Text="{DynamicResource Text_9479F7C242E1B37BA40B}" Style="{StaticResource Heading}"/>
+     <ComboBox x:Name="Profiles" DisplayMemberPath="Name"/>
+     <Button Content="{DynamicResource Text_2FBCC8364F7F49C352F4}" Click="ApplyProfile" Margin="0,0,0,8"/>
+     <TextBlock Text="{DynamicResource Text_D3663280E101B56DDFBB}"/><TextBox x:Name="ProfileName"/>
+     <Button Content="{DynamicResource Text_FADD44CF06DFCAE3CC14}" Click="SaveProfile" Margin="0,0,0,12"/>
+     <TextBlock Text="{DynamicResource Text_47FF1D8D9EF68E3006B5}" Style="{StaticResource Heading}" Margin="0,0,0,8"/>
+     <ItemsControl x:Name="Mappings"><ItemsControl.ItemTemplate><DataTemplate><StackPanel><TextBlock Text="{Binding Field}"/><ComboBox ItemsSource="{Binding Choices}" SelectedIndex="{Binding Index,Mode=TwoWay}" SelectionChanged="MappingChanged"/></StackPanel></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+    </StackPanel>
+   </ScrollViewer>
+   <Grid Grid.Column="1"><Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="2*"/></Grid.RowDefinitions>
+    <DockPanel><TextBlock DockPanel.Dock="Top" Text="{DynamicResource Text_B0864A39C991916A7958}" Style="{StaticResource Heading}" Margin="0,0,0,8"/><DataGrid x:Name="SourceGrid" IsReadOnly="True" AutoGenerateColumns="True" Margin="0,0,0,10"/></DockPanel>
+    <DockPanel Grid.Row="1"><TextBlock DockPanel.Dock="Top" Text="{DynamicResource Text_6C924959152E5F6CBA05}" Style="{StaticResource Heading}" Margin="0,0,0,8"/>
+     <DataGrid x:Name="PreviewGrid" IsReadOnly="True" AutoGenerateColumns="False" EnableRowVirtualization="True">
+      <DataGrid.Columns><DataGridTextColumn Header="{DynamicResource Text_95110D74C4C009126C96}" Binding="{Binding SourceRow}" Width="50"/><DataGridTextColumn Header="{DynamicResource Text_36B6CA1886195C9365FA}" Binding="{Binding Tracking}" Width="120"/><DataGridTextColumn Header="{DynamicResource Text_870300A5690BECA96EB0}" Binding="{Binding Waybill}" Width="105"/><DataGridTextColumn Header="{DynamicResource Text_04DB5AE332E5DC58D875}" Binding="{Binding ExternalReference}" Width="120"/><DataGridTextColumn Header="{DynamicResource Text_BAADDF70FB5D432B8BD9}" Binding="{Binding StatementType}" Width="130"/><DataGridTextColumn Header="{DynamicResource Text_920E413C7D411B61EF3E}" Binding="{Binding State,Converter={StaticResource LocalizedText}}" Width="90"/><DataGridTextColumn Header="{DynamicResource Text_03C0E806BECB14255A81}" Binding="{Binding MatchKind,Converter={StaticResource LocalizedText}}" Width="145"/><DataGridTextColumn Header="{DynamicResource Text_4AB1BE34E073195635AF}" Binding="{Binding NetMinor,Converter={StaticResource Minor}}" Width="95"/><DataGridTextColumn Header="{DynamicResource Text_F81AB834DE5F84918DC0}" Binding="{Binding MatchReason}" Width="300"/><DataGridTextColumn Header="{DynamicResource Text_68E1CA575295BB5604FE}" Binding="{Binding ValidationError}" Width="240"/></DataGrid.Columns>
+     </DataGrid>
+    </DockPanel>
+   </Grid>
+  </Grid>
+ </DockPanel></DockPanel>
+</Window>

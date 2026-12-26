@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Dashboard" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="Orders" xml:space="preserve"><value>Orders</value></data>
+  <data name="Customers" xml:space="preserve"><value>Customers</value></data>
+  <data name="Products" xml:space="preserve"><value>Products</value></data>
+  <data name="Inventory" xml:space="preserve"><value>Inventory</value></data>
+  <data name="Couriers" xml:space="preserve"><value>Couriers</value></data>
+  <data name="Reconciliation" xml:space="preserve"><value>COD Reconciliation</value></data>
+  <data name="Returns" xml:space="preserve"><value>Returns</value></data>
+  <data name="Expenses" xml:space="preserve"><value>Expenses</value></data>
+  <data name="Profit" xml:space="preserve"><value>Profit Analytics</value></data>
+  <data name="Reports" xml:space="preserve"><value>Reports</value></data>
+  <data name="Backup" xml:space="preserve"><value>Backup and Restore</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="About" xml:space="preserve"><value>License and About</value></data>
+  <data name="Tagline" xml:space="preserve"><value>Know Your Profit. Recover Your Money.</value></data>
+  <data name="Workspace" xml:space="preserve"><value>Your workspace</value></data>
+  <data name="Offline" xml:space="preserve"><value>Offline workspace · LKR</value></data>
+  <data name="Setup" xml:space="preserve"><value>Set up your workspace</value></data>
+  <data name="SetupIntro" xml:space="preserve"><value>Tell us about your business to get started.</value></data>
+  <data name="BusinessName" xml:space="preserve"><value>Business name *</value></data>
+  <data name="Owner" xml:space="preserve"><value>Owner name *</value></data>
+  <data name="Phone" xml:space="preserve"><value>Phone</value></data>
+  <data name="Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Theme" xml:space="preserve"><value>Appearance</value></data>
+  <data name="Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Currency" xml:space="preserve"><value>Currency</value></data>
+  <data name="Timezone" xml:space="preserve"><value>Time zone</value></data>
+  <data name="BackupLocation" xml:space="preserve"><value>Backup location</value></data>
+  <data name="Browse" xml:space="preserve"><value>Browse…</value></data>
+  <data name="CourierName" xml:space="preserve"><value>Initial courier (optional)</value></data>
+  <data name="Next" xml:space="preserve"><value>Continue</value></data>
+  <data name="Back" xml:space="preserve"><value>Back</value></data>
+  <data name="Finish" xml:space="preserve"><value>Create workspace</value></data>
+  <data name="Step1" xml:space="preserve"><value>1 of 2 · Business details</value></data>
+  <data name="Step2" xml:space="preserve"><value>2 of 2 · Workspace preferences</value></data>
+  <data name="ChooseDemo" xml:space="preserve"><value>Load sample records in a separate demo workspace</value></data>
+  <data name="DemoWarning" xml:space="preserve"><value>Demo mode stores sample records separately from your real business database.</value></data>
+  <data name="DemoMode" xml:space="preserve"><value>DEMO WORKSPACE</value></data>
+  <data name="ExitDemo" xml:space="preserve"><value>Exit demo</value></data>
+  <data name="Save" xml:space="preserve"><value>Save settings</value></data>
+  <data name="Saved" xml:space="preserve"><value>Settings saved.</value></data>
+  <data name="Welcome" xml:space="preserve"><value>Business overview</value></data>
+  <data name="OverviewIntro" xml:space="preserve"><value>Your local records at a glance.</value></data>
+  <data name="Shipments" xml:space="preserve"><value>Shipments</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Your workspace is ready</value></data>
+  <data name="EmptyMessage" xml:space="preserve"><value>Create customers, products and order drafts, reserve stock and manage dispatch from the navigation menu.</value></data>
+  <data name="DemoTitle" xml:space="preserve"><value>Sample records loaded</value></data>
+  <data name="DemoMessage" xml:space="preserve"><value>Counts reflect the isolated sample database. Explore business operations in demo mode.</value></data>
+  <data name="EditProfile" xml:space="preserve"><value>Edit business profile</value></data>
+  <data name="Financial" xml:space="preserve"><value>Financial insights</value></data>
+  <data name="FinancialMessage" xml:space="preserve"><value>Review reported courier remittances, confirmed bank receipts and overdue balances in the recovery center.</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>Unavailable · Phase {0}</value></data>
+  <data name="FutureMessage" xml:space="preserve"><value>This module will be enabled when its development phase is complete.</value></data>
+  <data name="ProfileDetails" xml:space="preserve"><value>Business details</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Preferences</value></data>
+  <data name="BackupNote" xml:space="preserve"><value>The destination is saved now. Backup and restore operations arrive in Phase 5.</value></data>
+  <data name="AboutText" xml:space="preserve"><value>Version 1.0.0 · Profit analytics and COD recovery
+Local Windows desktop application. Commercial licensing is planned for Phase 5.</value></data>
+  <data name="RequiredNames" xml:space="preserve"><value>Enter a business name and owner name.</value></data>
+  <data name="FieldTooLong" xml:space="preserve"><value>One or more fields are too long.</value></data>
+  <data name="InvalidPreferences" xml:space="preserve"><value>Choose a valid language and appearance.</value></data>
+  <data name="InvalidBackup" xml:space="preserve"><value>Choose a full backup folder path.</value></data>
+  <data name="Error" xml:space="preserve"><value>The operation could not be completed. Your changes may need to be retried.</value></data>
+  <data name="DataLocation" xml:space="preserve"><value>Local database</value></data>
+  <data name="SetupPhase" xml:space="preserve"><value>Business analytics · Phase 4</value></data>
+  <data name="BusinessReady" xml:space="preserve"><value>Business workspace ready</value></data>
+  <data name="DraftCount" xml:space="preserve"><value>Order drafts</value></data>
+  <data name="PendingDispatchCount" xml:space="preserve"><value>Pending dispatch</value></data>
+  <data name="DeliveredCount" xml:space="preserve"><value>Delivered orders</value></data>
+  <data name="LowStockCount" xml:space="preserve"><value>Low stock products</value></data>
+  <data name="Recovery" xml:space="preserve"><value>Money recovery</value></data>
+</root>

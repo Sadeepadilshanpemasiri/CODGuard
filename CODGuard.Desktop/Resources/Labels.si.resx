@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Dashboard" xml:space="preserve"><value>දළ විශ්ලේෂණය</value></data>
+  <data name="Orders" xml:space="preserve"><value>ඇණවුම්</value></data>
+  <data name="Customers" xml:space="preserve"><value>පාරිභෝගිකයන්</value></data>
+  <data name="Products" xml:space="preserve"><value>නිෂ්පාදන</value></data>
+  <data name="Inventory" xml:space="preserve"><value>තොගය</value></data>
+  <data name="Couriers" xml:space="preserve"><value>කුරියර් සේවා</value></data>
+  <data name="Reconciliation" xml:space="preserve"><value>COD සැසඳීම</value></data>
+  <data name="Returns" xml:space="preserve"><value>ආපසු එවීම්</value></data>
+  <data name="Expenses" xml:space="preserve"><value>වියදම්</value></data>
+  <data name="Profit" xml:space="preserve"><value>ලාභ විශ්ලේෂණය</value></data>
+  <data name="Reports" xml:space="preserve"><value>වාර්තා</value></data>
+  <data name="Backup" xml:space="preserve"><value>උපස්ථ සහ ප්‍රතිසාධනය</value></data>
+  <data name="Settings" xml:space="preserve"><value>සැකසුම්</value></data>
+  <data name="About" xml:space="preserve"><value>බලපත්‍රය සහ විස්තර</value></data>
+  <data name="Tagline" xml:space="preserve"><value>ඔබේ ලාභය දැනගන්න. ඔබේ මුදල් ලබාගන්න.</value></data>
+  <data name="Workspace" xml:space="preserve"><value>ඔබේ වැඩ අවකාශය</value></data>
+  <data name="Offline" xml:space="preserve"><value>දේශීය වැඩ අවකාශය · LKR</value></data>
+  <data name="Setup" xml:space="preserve"><value>වැඩ අවකාශය සකසන්න</value></data>
+  <data name="SetupIntro" xml:space="preserve"><value>ආරම්භ කිරීමට ඔබේ ව්‍යාපාර විස්තර ඇතුළත් කරන්න.</value></data>
+  <data name="BusinessName" xml:space="preserve"><value>ව්‍යාපාර නාමය *</value></data>
+  <data name="Owner" xml:space="preserve"><value>හිමිකරුගේ නම *</value></data>
+  <data name="Phone" xml:space="preserve"><value>දුරකථනය</value></data>
+  <data name="Email" xml:space="preserve"><value>විද්‍යුත් තැපෑල</value></data>
+  <data name="Language" xml:space="preserve"><value>භාෂාව</value></data>
+  <data name="Theme" xml:space="preserve"><value>පෙනුම</value></data>
+  <data name="Light" xml:space="preserve"><value>ආලෝක</value></data>
+  <data name="Dark" xml:space="preserve"><value>අඳුරු</value></data>
+  <data name="Currency" xml:space="preserve"><value>මුදල් ඒකකය</value></data>
+  <data name="Timezone" xml:space="preserve"><value>වේලා කලාපය</value></data>
+  <data name="BackupLocation" xml:space="preserve"><value>උපස්ථ ස්ථානය</value></data>
+  <data name="Browse" xml:space="preserve"><value>තෝරන්න…</value></data>
+  <data name="CourierName" xml:space="preserve"><value>මුල් කුරියර් සේවාව (විකල්ප)</value></data>
+  <data name="Next" xml:space="preserve"><value>ඉදිරියට</value></data>
+  <data name="Back" xml:space="preserve"><value>ආපසු</value></data>
+  <data name="Finish" xml:space="preserve"><value>වැඩ අවකාශය සාදන්න</value></data>
+  <data name="Step1" xml:space="preserve"><value>1 / 2 · ව්‍යාපාර විස්තර</value></data>
+  <data name="Step2" xml:space="preserve"><value>2 / 2 · වැඩ අවකාශ සැකසුම්</value></data>
+  <data name="ChooseDemo" xml:space="preserve"><value>වෙනම ආදර්ශ වැඩ අවකාශයක නියැදි දත්ත පූරණය කරන්න</value></data>
+  <data name="DemoWarning" xml:space="preserve"><value>ආදර්ශ දත්ත සැබෑ ව්‍යාපාර දත්ත ගබඩාවෙන් වෙන්ව තබයි.</value></data>
+  <data name="DemoMode" xml:space="preserve"><value>ආදර්ශ වැඩ අවකාශය</value></data>
+  <data name="ExitDemo" xml:space="preserve"><value>ආදර්ශයෙන් ඉවත් වන්න</value></data>
+  <data name="Save" xml:space="preserve"><value>සැකසුම් සුරකින්න</value></data>
+  <data name="Saved" xml:space="preserve"><value>සැකසුම් සුරකින ලදී.</value></data>
+  <data name="Welcome" xml:space="preserve"><value>ව්‍යාපාර දළ විශ්ලේෂණය</value></data>
+  <data name="OverviewIntro" xml:space="preserve"><value>ඔබේ දේශීය වාර්තා එක් බැල්මකින්.</value></data>
+  <data name="Shipments" xml:space="preserve"><value>පාර්සල්</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>ඔබේ වැඩ අවකාශය සූදානම්</value></data>
+  <data name="EmptyMessage" xml:space="preserve"><value>පාරිභෝගිකයන්, නිෂ්පාදන සහ ඇණවුම් සකස් කර තොග හා යැවීම් කළමනාකරණය කරන්න.</value></data>
+  <data name="DemoTitle" xml:space="preserve"><value>නියැදි වාර්තා පූරණය කර ඇත</value></data>
+  <data name="DemoMessage" xml:space="preserve"><value>මෙහි ගණන් වෙන් වූ ආදර්ශ දත්ත ගබඩාවෙන් ලබා ගනී.</value></data>
+  <data name="EditProfile" xml:space="preserve"><value>ව්‍යාපාර පැතිකඩ සංස්කරණය</value></data>
+  <data name="Financial" xml:space="preserve"><value>මූල්‍ය තොරතුරු</value></data>
+  <data name="FinancialMessage" xml:space="preserve"><value>වාර්තා කළ කුරියර් ගෙවීම්, බැංකුවෙන් තහවුරු කළ ලැබීම් සහ හිඟ මුදල් සමාලෝචනය කරන්න.</value></data>
+  <data name="Unavailable" xml:space="preserve"><value>ලබා ගත නොහැක · අදියර {0}</value></data>
+  <data name="FutureMessage" xml:space="preserve"><value>මෙම මොඩියුලය අදාළ සංවර්ධන අදියර අවසන් වූ පසු සක්‍රිය වේ.</value></data>
+  <data name="ProfileDetails" xml:space="preserve"><value>ව්‍යාපාර විස්තර</value></data>
+  <data name="Preferences" xml:space="preserve"><value>අභිරුචි</value></data>
+  <data name="BackupNote" xml:space="preserve"><value>ස්ථානය දැන් සුරකියි. උපස්ථ හා ප්‍රතිසාධනය අදියර 5 හි ලැබේ.</value></data>
+  <data name="AboutText" xml:space="preserve"><value>අනුවාදය 1.0.0 · COD ගෙවීම් සමාලෝචනය
+දේශීය Windows යෙදුම. වාණිජ බලපත්‍ර අදියර 5 හි සැලසුම් කර ඇත.</value></data>
+  <data name="RequiredNames" xml:space="preserve"><value>ව්‍යාපාර නම හා හිමිකරුගේ නම ඇතුළත් කරන්න.</value></data>
+  <data name="FieldTooLong" xml:space="preserve"><value>ක්ෂේත්‍ර එකක් හෝ කිහිපයක් දිග වැඩියි.</value></data>
+  <data name="InvalidPreferences" xml:space="preserve"><value>වලංගු භාෂාවක් සහ පෙනුමක් තෝරන්න.</value></data>
+  <data name="InvalidBackup" xml:space="preserve"><value>සම්පූර්ණ උපස්ථ ෆෝල්ඩර මාර්ගයක් තෝරන්න.</value></data>
+  <data name="Error" xml:space="preserve"><value>ක්‍රියාව අවසන් කළ නොහැකි විය. නැවත උත්සාහ කරන්න.</value></data>
+  <data name="DataLocation" xml:space="preserve"><value>දේශීය දත්ත ගබඩාව</value></data>
+  <data name="SetupPhase" xml:space="preserve"><value>ව්‍යාපාර ලාභ විශ්ලේෂණය · අදියර 4</value></data>
+  <data name="BusinessReady" xml:space="preserve"><value>ව්‍යාපාර වැඩ අවකාශය සූදානම්</value></data>
+  <data name="DraftCount" xml:space="preserve"><value>ඇණවුම් කෙටුම්පත්</value></data>
+  <data name="PendingDispatchCount" xml:space="preserve"><value>යැවීමට නියමිත</value></data>
+  <data name="DeliveredCount" xml:space="preserve"><value>බෙදාදුන් ඇණවුම්</value></data>
+  <data name="LowStockCount" xml:space="preserve"><value>අඩු තොග නිෂ්පාදන</value></data>
+  <data name="Recovery" xml:space="preserve"><value>මුදල් අයකරගැනීම</value></data>
+</root>

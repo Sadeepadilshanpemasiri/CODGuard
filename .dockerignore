@@ -1,0 +1,12 @@
+.git
+.sdk
+artifacts
+**/bin
+**/obj
+**/.env*
+**/*.cgkey
+**/*.pem
+**/*.codguard
+**/*.sqlite*
+**/*.pfx
+**/*.p12

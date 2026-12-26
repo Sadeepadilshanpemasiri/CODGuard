@@ -1,0 +1,2331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="Text_D12A364979AF12BEA07D" xml:space="preserve">
+    <comment>15–30 days</comment>
+    <value>දින 15–30</value>
+  </data>
+  <data name="Text_F6D9A29A96551236EADE" xml:space="preserve">
+    <comment>1–7 days</comment>
+    <value>දින 1–7</value>
+  </data>
+  <data name="Text_D19DB89639820891D9E6" xml:space="preserve">
+    <comment>30-day trial · LKR 2,990 for a perpetual version 1 license.</comment>
+    <value>දින 30ක අත්හදා බැලීම · අනුවාද 1 ස්ථිර බලපත්‍රය රු. 2,990.</value>
+  </data>
+  <data name="Text_89DD96B1945851DBDB48" xml:space="preserve">
+    <comment>8–14 days</comment>
+    <value>දින 8–14</value>
+  </data>
+  <data name="Text_A00FB0C50741F81BB51D" xml:space="preserve">
+    <comment>Accepted</comment>
+    <value>පිළිගෙන ඇත</value>
+  </data>
+  <data name="Text_4DA30BAD54FB2B8A146E" xml:space="preserve">
+    <comment>Activating the software</comment>
+    <value>මෘදුකාංගය සක්‍රිය කිරීම</value>
+  </data>
+  <data name="Text_92340695899BD2D86223" xml:space="preserve">
+    <comment>Active</comment>
+    <value>සක්‍රියයි</value>
+  </data>
+  <data name="Text_7746396070C309D9EBC6" xml:space="preserve">
+    <comment>Active product</comment>
+    <value>සක්‍රිය නිෂ්පාදනය</value>
+  </data>
+  <data name="Text_F0CC52FB7D31C57FD111" xml:space="preserve">
+    <comment>Actual refund paid (LKR)</comment>
+    <value>සත්‍ය ආපසු ගෙවීම (LKR)</value>
+  </data>
+  <data name="Text_BC16CFD2E00C5C075B3D" xml:space="preserve">
+    <comment>Add allocation</comment>
+    <value>වෙන් කිරීම එක් කරන්න</value>
+  </data>
+  <data name="Text_61C2739652DED96551EF" xml:space="preserve">
+    <comment>Add product</comment>
+    <value>නිෂ්පාදනය එක් කරන්න</value>
+  </data>
+  <data name="Text_D681D31043890A2CA79C" xml:space="preserve">
+    <comment>Adding products</comment>
+    <value>නිෂ්පාදන එක් කිරීම</value>
+  </data>
+  <data name="Text_3AA3306FDD8191ECE50D" xml:space="preserve">
+    <comment>Additional delivery addresses</comment>
+    <value>අමතර බෙදාහැරීමේ ලිපින</value>
+  </data>
+  <data name="Text_56EF8F20955F256423D3" xml:space="preserve">
+    <comment>Address</comment>
+    <value>ලිපිනය</value>
+  </data>
+  <data name="Text_C416069B7F61A4A678EC" xml:space="preserve">
+    <comment>Adjustment</comment>
+    <value>ගැළපීම</value>
+  </data>
+  <data name="Text_3CA3F66E365AEB78E2A4" xml:space="preserve">
+    <comment>Adjustment (LKR)</comment>
+    <value>ගැළපීම (LKR)</value>
+  </data>
+  <data name="Text_B5EEC8BF3B32D534E70E" xml:space="preserve">
+    <comment>Adjustment reason / notes</comment>
+    <value>ගැළපීමේ හේතුව / සටහන්</value>
+  </data>
+  <data name="Text_775988890D65203232EF" xml:space="preserve">
+    <comment>Advance</comment>
+    <value>අත්තිකාරම</value>
+  </data>
+  <data name="Text_62446DAECBAAAED05468" xml:space="preserve">
+    <comment>Advance payment confirmation</comment>
+    <value>අත්තිකාරම් ගෙවීම තහවුරු කිරීම</value>
+  </data>
+  <data name="Text_7B68FE5510851DA3D891" xml:space="preserve">
+    <comment>After</comment>
+    <value>පසු</value>
+  </data>
+  <data name="Text_19E3B9AA5AA61EE85F0B" xml:space="preserve">
+    <comment>All amounts in LKR. Outstanding is calculated per shipment from expected net and confirmed allocations. Reported remittance is shown separately.</comment>
+    <value>සියලු මුදල් LKR වලින්. අපේක්ෂිත ශුද්ධ මුදල සහ තහවුරු කළ වෙන්කිරීම් අනුව එක් එක් යැවීමේ හිඟය ගණනය කෙරේ. වාර්තා කළ ගෙවීම් වෙනම පෙන්වයි.</value>
+  </data>
+  <data name="Text_6BF6737BAD40B88070A1" xml:space="preserve">
+    <comment>All couriers</comment>
+    <value>සියලු කුරියර්</value>
+  </data>
+  <data name="Text_27A40824534D73A216D0" xml:space="preserve">
+    <comment>All underlying transactions</comment>
+    <value>සියලු අදාළ ගනුදෙනු</value>
+  </data>
+  <data name="Text_278B7DABF1B18560097E" xml:space="preserve">
+    <comment>Allocate amount</comment>
+    <value>මුදල වෙන් කරන්න</value>
+  </data>
+  <data name="Text_52D26F44D33FAFA37786" xml:space="preserve">
+    <comment>Allocated</comment>
+    <value>වෙන් කළ</value>
+  </data>
+  <data name="Text_73B3C8FFBF78B188A771" xml:space="preserve">
+    <comment>Allocated UTC</comment>
+    <value>වෙන් කළ UTC</value>
+  </data>
+  <data name="Text_38E57B671E6A52C8DA34" xml:space="preserve">
+    <comment>Allocation reason / excess note</comment>
+    <value>වෙන් කිරීමේ හේතුව / වැඩිපුර ගෙවීමේ සටහන</value>
+  </data>
+  <data name="Text_70A8B6912F2EF82FD38F" xml:space="preserve">
+    <comment>Ambiguous</comment>
+    <value>අපැහැදිලි</value>
+  </data>
+  <data name="Text_49E96D7CDF58069CC793" xml:space="preserve">
+    <comment>Amount</comment>
+    <value>මුදල</value>
+  </data>
+  <data name="Text_134AF4D4157CFD87A88C" xml:space="preserve">
+    <comment>Amount (LKR)</comment>
+    <value>මුදල (LKR)</value>
+  </data>
+  <data name="Text_F789828598310819EBE6" xml:space="preserve">
+    <comment>Application lock</comment>
+    <value>යෙදුම් අගුල</value>
+  </data>
+  <data name="Text_A1C03B70A3373F0259BA" xml:space="preserve">
+    <comment>Application password</comment>
+    <value>යෙදුම් මුරපදය</value>
+  </data>
+  <data name="Text_5217B8FC0747D9B48F90" xml:space="preserve">
+    <comment>Apply date range</comment>
+    <value>දින පරාසය යොදන්න</value>
+  </data>
+  <data name="Text_DCDBBF1C58738A1521B0" xml:space="preserve">
+    <comment>Apply expected adjustment</comment>
+    <value>අපේක්ෂිත ගැළපීම යොදන්න</value>
+  </data>
+  <data name="Text_D80AB19B7EDB8272D101" xml:space="preserve">
+    <comment>Apply filters</comment>
+    <value>පෙරහන් යොදන්න</value>
+  </data>
+  <data name="Text_2FBCC8364F7F49C352F4" xml:space="preserve">
+    <comment>Apply saved profile</comment>
+    <value>සුරැකි පැතිකඩ යොදන්න</value>
+  </data>
+  <data name="Text_02975704E3E7CECD7871" xml:space="preserve">
+    <comment>Apply status</comment>
+    <value>තත්ත්වය යොදන්න</value>
+  </data>
+  <data name="Text_B28D5CF91F7C356091C0" xml:space="preserve">
+    <comment>Approve a proposed or manually selected match only after reviewing the courier and identifiers. Approval records the reported amount; receipt confirmation is separate.</comment>
+    <value>කුරියර් සහ හැඳුනුම් පරීක්ෂා කිරීමෙන් පසු ගැළපීම අනුමත කරන්න. අනුමැතිය වාර්තා කළ මුදල සටහන් කරයි. ලැබීම වෙනම තහවුරු කරන්න.</value>
+  </data>
+  <data name="Text_A08D543B8BD7CA05CD8E" xml:space="preserve">
+    <comment>Approve review-free batch</comment>
+    <value>සමාලෝචනය අවශ්‍ය නොවන කාණ්ඩය අනුමත කරන්න</value>
+  </data>
+  <data name="Text_7363945A89A6E6C703A7" xml:space="preserve">
+    <comment>Approve selected match</comment>
+    <value>තෝරාගත් ගැළපීම අනුමත කරන්න</value>
+  </data>
+  <data name="Text_87B42E40C2A290E01D87" xml:space="preserve">
+    <comment>Approved</comment>
+    <value>අනුමතයි</value>
+  </data>
+  <data name="Text_11EB07CF456B77DEA67A" xml:space="preserve">
+    <comment>Attach evidence</comment>
+    <value>සාක්ෂිය අමුණන්න</value>
+  </data>
+  <data name="Text_BCF61BA1E9276E624162" xml:space="preserve">
+    <comment>Audit history</comment>
+    <value>විගණන ඉතිහාසය</value>
+  </data>
+  <data name="Text_AD6C0CC67AB036180311" xml:space="preserve">
+    <comment>Audit reason</comment>
+    <value>විගණන හේතුව</value>
+  </data>
+  <data name="Text_81D77FF65F3002350978" xml:space="preserve">
+    <comment>Audit reason (required for saves and reversals)</comment>
+    <value>විගණන හේතුව (සුරැකීමට හා ආපසු හැරවීමට අවශ්‍යයි)</value>
+  </data>
+  <data name="Text_8E555A6C15C8395DC246" xml:space="preserve">
+    <comment>Automatic copies to keep</comment>
+    <value>තබාගන්නා ස්වයං උපස්ථ ගණන</value>
+  </data>
+  <data name="Text_1C11F72F72800AE1794A" xml:space="preserve">
+    <comment>Automatic interval in hours (0 = off)</comment>
+    <value>ස්වයං උපස්ථ අතර පැය (0 = අක්‍රියයි)</value>
+  </data>
+  <data name="Text_E674447337E83C1346F6" xml:space="preserve">
+    <comment>Available</comment>
+    <value>ලබාගත හැකි</value>
+  </data>
+  <data name="Text_0D04167BC59D0FCC378F" xml:space="preserve">
+    <comment>Avg delivery days</comment>
+    <value>සාමාන්‍ය බෙදාහැරීම් දින</value>
+  </data>
+  <data name="Text_266406CFB09956D57BC8" xml:space="preserve">
+    <comment>Avg settlement days</comment>
+    <value>සාමාන්‍ය පියවීම් දින</value>
+  </data>
+  <data name="Text_3D7084229F3C6D285827" xml:space="preserve">
+    <comment>Awaiting Settlement</comment>
+    <value>පියවීම බලාපොරොත්තුවෙන්</value>
+  </data>
+  <data name="Text_02A2840B598B6B1C12D1" xml:space="preserve">
+    <comment>Back up now</comment>
+    <value>දැන් උපස්ථයක් ගන්න</value>
+  </data>
+  <data name="Text_04E9259A5B81A24C5863" xml:space="preserve">
+    <comment>Backup and restore</comment>
+    <value>උපස්ථ සහ ප්‍රතිස්ථාපනය</value>
+  </data>
+  <data name="Text_734DD02DC28D23F24115" xml:space="preserve">
+    <comment>Backup directory</comment>
+    <value>උපස්ථ ෆෝල්ඩරය</value>
+  </data>
+  <data name="Text_3E39703B6E87031E2E3F" xml:space="preserve">
+    <comment>Backup password</comment>
+    <value>උපස්ථ මුරපදය</value>
+  </data>
+  <data name="Text_44312BC49B582589C0FC" xml:space="preserve">
+    <comment>Backup saved.</comment>
+    <value>උපස්ථය සුරකින ලදී.</value>
+  </data>
+  <data name="Text_EE82AE2801CF9097CA2A" xml:space="preserve">
+    <comment>Bank Transfer</comment>
+    <value>බැංකු මාරුව</value>
+  </data>
+  <data name="Text_3CAC15A73DEDD50CEDE5" xml:space="preserve">
+    <comment>Bank evidence / note</comment>
+    <value>බැංකු සාක්ෂිය / සටහන</value>
+  </data>
+  <data name="Text_D93295631C474BFE7CF9" xml:space="preserve">
+    <comment>Bank receipts</comment>
+    <value>බැංකු ලැබීම්</value>
+  </data>
+  <data name="Text_A524F54CFFFB47328963" xml:space="preserve">
+    <comment>Bank receipts · courier scope</comment>
+    <value>බැංකු ලැබීම් · තෝරාගත් කුරියර්</value>
+  </data>
+  <data name="Text_C3458BEE4D1827CBFEF2" xml:space="preserve">
+    <comment>Bank reference</comment>
+    <value>බැංකු යොමුව</value>
+  </data>
+  <data name="Text_0632861AA741D39C4E5D" xml:space="preserve">
+    <comment>Bank transaction reference</comment>
+    <value>බැංකු ගනුදෙනු යොමුව</value>
+  </data>
+  <data name="Text_72E0A95646B02FD6D6DB" xml:space="preserve">
+    <comment>Bank-confirmed allocated</comment>
+    <value>බැංකුවෙන් තහවුරු කර වෙන් කළ</value>
+  </data>
+  <data name="Text_9BB725005055412C75A8" xml:space="preserve">
+    <comment>Before</comment>
+    <value>පෙර</value>
+  </data>
+  <data name="Text_3227AA9666253F7A7365" xml:space="preserve">
+    <comment>Browse</comment>
+    <value>සොයන්න</value>
+  </data>
+  <data name="Text_2B0EA73625FD0F00ADCB" xml:space="preserve">
+    <comment>Business alerts</comment>
+    <value>ව්‍යාපාර දැනුම්දීම්</value>
+  </data>
+  <data name="Text_BFC1F21932CA598EBF21" xml:space="preserve">
+    <comment>Business logo selected</comment>
+    <value>ව්‍යාපාර ලාංඡනය තෝරා ඇත</value>
+  </data>
+  <data name="Text_68A8C44BE69998427E96" xml:space="preserve">
+    <comment>Buy (LKR)</comment>
+    <value>ගැනුම් මිල (LKR)</value>
+  </data>
+  <data name="Text_19B3A1EB709D86CFE336" xml:space="preserve">
+    <comment>COD fee</comment>
+    <value>COD ගාස්තුව</value>
+  </data>
+  <data name="Text_B0B75156752F1A1CEA17" xml:space="preserve">
+    <comment>COD handling fee (LKR)</comment>
+    <value>COD හැසිරවීමේ ගාස්තුව (LKR)</value>
+  </data>
+  <data name="Text_6C34C66B137968509433" xml:space="preserve">
+    <comment>COD outstanding</comment>
+    <value>හිඟ COD</value>
+  </data>
+  <data name="Text_EAABB50BF71C70F07F89" xml:space="preserve">
+    <comment>COD shipment balances</comment>
+    <value>COD යැවීම් ශේෂ</value>
+  </data>
+  <data name="Text_39C201CBA64828735EDF" xml:space="preserve">
+    <comment>CSV date format</comment>
+    <value>CSV දින ආකෘතිය</value>
+  </data>
+  <data name="Text_2121CC15AFB6BA5350DE" xml:space="preserve">
+    <comment>Calculate</comment>
+    <value>ගණනය කරන්න</value>
+  </data>
+  <data name="Text_C73F2C7108E968A59667" xml:space="preserve">
+    <comment>Calculate return loss</comment>
+    <value>ආපසු එවීමේ පාඩුව ගණනය කරන්න</value>
+  </data>
+  <data name="Text_C88852E9EFEFB2CAFCAE" xml:space="preserve">
+    <comment>Calculating profit</comment>
+    <value>ලාභය ගණනය කිරීම</value>
+  </data>
+  <data name="Text_BD5DB1F3250ACB00DBF5" xml:space="preserve">
+    <comment>Cancel draft</comment>
+    <value>කෙටුම්පත අවලංගු කරන්න</value>
+  </data>
+  <data name="Text_D353A99EB4556847CEEB" xml:space="preserve">
+    <comment>Cancelled</comment>
+    <value>අවලංගුයි</value>
+  </data>
+  <data name="Text_E2DA108F63008E441619" xml:space="preserve">
+    <comment>Cash</comment>
+    <value>මුදල්</value>
+  </data>
+  <data name="Text_EDC71BCAB2CFFC37CB2F" xml:space="preserve">
+    <comment>Cash in</comment>
+    <value>මුදල් ලැබීම්</value>
+  </data>
+  <data name="Text_77EDF1CDA7872CA00668" xml:space="preserve">
+    <comment>Cash out</comment>
+    <value>මුදල් ගෙවීම්</value>
+  </data>
+  <data name="Text_0C8C1EB08F4F72D651FB" xml:space="preserve">
+    <comment>Cash received</comment>
+    <value>ලැබුණු මුදල්</value>
+  </data>
+  <data name="Text_292C06F0045A45D044BE" xml:space="preserve">
+    <comment>Category</comment>
+    <value>කාණ්ඩය</value>
+  </data>
+  <data name="Text_CE4683E7013A18CDF3D2" xml:space="preserve">
+    <comment>Channel</comment>
+    <value>නාලිකාව</value>
+  </data>
+  <data name="Text_EC45E5063C3166ED37A4" xml:space="preserve">
+    <comment>Check dates, filters and mappings. Review the diagnostic summary before sharing it.</comment>
+    <value>දින, පෙරහන් සහ තීරු ගැළපීම් පරීක්ෂා කරන්න. රෝගනිර්ණ සාරාංශය බෙදාගැනීමට පෙර බලන්න.</value>
+  </data>
+  <data name="Text_728B9924768C6469BADB" xml:space="preserve">
+    <comment>Choose CSV / Excel</comment>
+    <value>CSV / Excel තෝරන්න</value>
+  </data>
+  <data name="Text_D827DBFC6DAF9DD42230" xml:space="preserve">
+    <comment>Choose XLSX / CSV</comment>
+    <value>XLSX / CSV තෝරන්න</value>
+  </data>
+  <data name="Text_8F73E6466EA1159C8CA6" xml:space="preserve">
+    <comment>Choose a backup directory and interval. Select encrypted backup for a password-protected copy.</comment>
+    <value>උපස්ථ ෆෝල්ඩරය සහ කාල පරතරය තෝරන්න. මුරපදයක් සඳහා සංකේතනය කළ උපස්ථය තෝරන්න.</value>
+  </data>
+  <data name="Text_4F620AA2357A43846F8D" xml:space="preserve">
+    <comment>Choose a courier or use All couriers to see all imports. Each file retains its fingerprint, mapping and original row metadata.</comment>
+    <value>ආයාත බැලීමට කුරියර් ආයතනයක් හෝ සියලු කුරියර් තෝරන්න. එක් එක් ගොනුවේ හඳුනාගැනීම, තීරු ගැළපීම සහ මූලාශ්‍ර තොරතුරු සුරැකේ.</value>
+  </data>
+  <data name="Text_4205C9E38773CCDB1885" xml:space="preserve">
+    <comment>Choose a real statement or download a generic column template. Imported values are reported by the courier; bank confirmation is a separate step.</comment>
+    <value>සැබෑ වාර්තාවක් තෝරන්න හෝ පොදු තීරු ආකෘතිය බාගන්න. ආයාත මුදල් කුරියර් වාර්තා කළ ඒවාය. බැංකු ලැබීම වෙනම තහවුරු කරන්න.</value>
+  </data>
+  <data name="Text_8A0932ABD8EAF60744DC" xml:space="preserve">
+    <comment>Choose backup directory</comment>
+    <value>උපස්ථ ෆෝල්ඩරය තෝරන්න</value>
+  </data>
+  <data name="Text_F7E6F67FB7B5137F5865" xml:space="preserve">
+    <comment>Choose image</comment>
+    <value>රූපය තෝරන්න</value>
+  </data>
+  <data name="Text_36741155A7E3814D7668" xml:space="preserve">
+    <comment>Choose logo</comment>
+    <value>ලාංඡනය තෝරන්න</value>
+  </data>
+  <data name="Text_AA285B0AA6061A28BC78" xml:space="preserve">
+    <comment>Choose printer and print</comment>
+    <value>මුද්‍රකය තෝරා මුද්‍රණය කරන්න</value>
+  </data>
+  <data name="Text_FC33F73246F48295702F" xml:space="preserve">
+    <comment>City</comment>
+    <value>නගරය</value>
+  </data>
+  <data name="Text_83B12C2216EFB4FDC924" xml:space="preserve">
+    <comment>Clear</comment>
+    <value>හිස් කරන්න</value>
+  </data>
+  <data name="Text_7179EA0035FCA783EC62" xml:space="preserve">
+    <comment>Clear filters</comment>
+    <value>පෙරහන් ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_227E83A05B670094FC94" xml:space="preserve">
+    <comment>Clear logo</comment>
+    <value>ලාංඡනය ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_47FF1D8D9EF68E3006B5" xml:space="preserve">
+    <comment>Column mapping</comment>
+    <value>තීරු ගැළපීම</value>
+  </data>
+  <data name="Text_DCE047ED3C7D06312309" xml:space="preserve">
+    <comment>Commit allocations</comment>
+    <value>වෙන්කිරීම් සුරකින්න</value>
+  </data>
+  <data name="Text_6CC8FB8C2372DE5CF36D" xml:space="preserve">
+    <comment>Comparison tolerance (LKR)</comment>
+    <value>සැසඳීමේ ඉවසීම (LKR)</value>
+  </data>
+  <data name="Text_22A970D2E5B1CC233E46" xml:space="preserve">
+    <comment>Completed</comment>
+    <value>සම්පූර්ණයි</value>
+  </data>
+  <data name="Text_F9A57951B5035D5A5251" xml:space="preserve">
+    <comment>Completed sales</comment>
+    <value>සම්පූර්ණ විකුණුම්</value>
+  </data>
+  <data name="Text_2843DEF267EE122790EC" xml:space="preserve">
+    <comment>Confirm an actual bank receipt</comment>
+    <value>සත්‍ය බැංකු ලැබීමක් තහවුරු කරන්න</value>
+  </data>
+  <data name="Text_77E323B7362F679116E7" xml:space="preserve">
+    <comment>Confirm backup password</comment>
+    <value>උපස්ථ මුරපදය තහවුරු කරන්න</value>
+  </data>
+  <data name="Text_54D183E0DBA2B65F0685" xml:space="preserve">
+    <comment>Confirm bank receipt</comment>
+    <value>බැංකු ලැබීම තහවුරු කරන්න</value>
+  </data>
+  <data name="Text_FE00B67B6DD1143F3835" xml:space="preserve">
+    <comment>Confirmed</comment>
+    <value>තහවුරු කළ</value>
+  </data>
+  <data name="Text_FB82D30FFDA33A0C83BE" xml:space="preserve">
+    <comment>Confirmed UTC</comment>
+    <value>තහවුරු කළ UTC</value>
+  </data>
+  <data name="Text_31FBEF162594DE01BAB0" xml:space="preserve">
+    <comment>Continue</comment>
+    <value>ඉදිරියට</value>
+  </data>
+  <data name="Text_126E55B257AC9C816D23" xml:space="preserve">
+    <comment>Contribution</comment>
+    <value>දායකත්වය</value>
+  </data>
+  <data name="Text_5322896CDBCBA73C2856" xml:space="preserve">
+    <comment>Copy installation ID</comment>
+    <value>ස්ථාපන හැඳුනුම පිටපත් කරන්න</value>
+  </data>
+  <data name="Text_457EFE538B254DFB9578" xml:space="preserve">
+    <comment>Copy message</comment>
+    <value>පණිවිඩය පිටපත් කරන්න</value>
+  </data>
+  <data name="Text_36C8EF00B72408F260FD" xml:space="preserve">
+    <comment>Correct selected shipment terms</comment>
+    <value>තෝරාගත් යැවීමේ කොන්දේසි නිවැරදි කරන්න</value>
+  </data>
+  <data name="Text_47FCEE94B5C12298F795" xml:space="preserve">
+    <comment>Correction / dispute reason</comment>
+    <value>නිවැරදි කිරීමේ / විවාදයේ හේතුව</value>
+  </data>
+  <data name="Text_443B744E50F5454B1DFD" xml:space="preserve">
+    <comment>Corrections</comment>
+    <value>නිවැරදි කිරීම්</value>
+  </data>
+  <data name="Text_3EEC32A954D779DB4783" xml:space="preserve">
+    <comment>Cost snapshot (LKR)</comment>
+    <value>සුරැකි පිරිවැය (LKR)</value>
+  </data>
+  <data name="Text_BBC5DF524D41B1E3BF11" xml:space="preserve">
+    <comment>Courier</comment>
+    <value>කුරියර්</value>
+  </data>
+  <data name="Text_7D8FE02DA91D27F726D0" xml:space="preserve">
+    <comment>Courier charges paid separately</comment>
+    <value>වෙනම ගෙවූ කුරියර් ගාස්තු</value>
+  </data>
+  <data name="Text_1368233B7A6FB9DAE850" xml:space="preserve">
+    <comment>Courier costs</comment>
+    <value>කුරියර් පිරිවැය</value>
+  </data>
+  <data name="Text_953BEAB33325B68C50FD" xml:space="preserve">
+    <comment>Courier filter</comment>
+    <value>කුරියර් පෙරහන</value>
+  </data>
+  <data name="Text_FA936BF1A0AFE1770A7C" xml:space="preserve">
+    <comment>Courier money recovery</comment>
+    <value>කුරියර් මුදල් අයකිරීම</value>
+  </data>
+  <data name="Text_0F56E639767C3557016B" xml:space="preserve">
+    <comment>Courier payment inquiry</comment>
+    <value>කුරියර් ගෙවීම් විමසුම</value>
+  </data>
+  <data name="Text_1765AE7B61BC9D148B5C" xml:space="preserve">
+    <comment>Courier performance · dispatched cohort and recorded costs</comment>
+    <value>කුරියර් කාර්යසාධනය · යැවීම් කාණ්ඩය සහ සටහන් කළ පිරිවැය</value>
+  </data>
+  <data name="Text_4FFDCB91015A6E8F4D5F" xml:space="preserve">
+    <comment>Courier profile</comment>
+    <value>කුරියර් පැතිකඩ</value>
+  </data>
+  <data name="Text_165F39607C15734AF5E0" xml:space="preserve">
+    <comment>Courier reported</comment>
+    <value>කුරියර් වාර්තා කළ</value>
+  </data>
+  <data name="Text_7164EF9AE80297D271B3" xml:space="preserve">
+    <comment>Courier settlement defaults</comment>
+    <value>පෙරනිමි කුරියර් පියවීම්</value>
+  </data>
+  <data name="Text_A5626CFB31349C57BD2C" xml:space="preserve">
+    <comment>Courier settlement statement</comment>
+    <value>කුරියර් පියවීම් ප්‍රකාශය</value>
+  </data>
+  <data name="Text_1050D322470B51F3E73F" xml:space="preserve">
+    <comment>Courier statement import</comment>
+    <value>කුරියර් වාර්තා ආයාතය</value>
+  </data>
+  <data name="Text_E3BDD39CA06187F99C63" xml:space="preserve">
+    <comment>Courier totals · filtered shipments</comment>
+    <value>කුරියර් එකතුව · පෙරහන් කළ යැවීම්</value>
+  </data>
+  <data name="Text_1EF3434210A80AB6579F" xml:space="preserve">
+    <comment>Create a draft, add lines, reserve stock and dispatch the saved shipment.</comment>
+    <value>කෙටුම්පතක් සකසා භාණ්ඩ එක් කර තොග වෙන් කර සුරැකි යැවීම පිටත් කරන්න.</value>
+  </data>
+  <data name="Text_7EDE74BD9FB1192FEA2B" xml:space="preserve">
+    <comment>Create support package</comment>
+    <value>සහාය ගොනුව සකස් කරන්න</value>
+  </data>
+  <data name="Text_94486E9BAFE91095D418" xml:space="preserve">
+    <comment>Create synthetic example (demo only)</comment>
+    <value>කෘත්‍රිම උදාහරණයක් සකසන්න (ආදර්ශ ප්‍රකාරයට පමණයි)</value>
+  </data>
+  <data name="Text_2BA053012AFA79401D00" xml:space="preserve">
+    <comment>Creating backups</comment>
+    <value>උපස්ථ සකස් කිරීම</value>
+  </data>
+  <data name="Text_E2B4BA6BF1E16D016A74" xml:space="preserve">
+    <comment>Creating orders</comment>
+    <value>ඇණවුම් සකස් කිරීම</value>
+  </data>
+  <data name="Text_FB1875D0A5E85F29F239" xml:space="preserve">
+    <comment>Credit</comment>
+    <value>ණය</value>
+  </data>
+  <data name="Text_E0D1B68224BF0B31EF16" xml:space="preserve">
+    <comment>Current</comment>
+    <value>වත්මන්</value>
+  </data>
+  <data name="Text_BF3763383AAF43069885" xml:space="preserve">
+    <comment>Customer</comment>
+    <value>පාරිභෝගිකයා</value>
+  </data>
+  <data name="Text_1ECB7C739422C03C8986" xml:space="preserve">
+    <comment>Customer history</comment>
+    <value>පාරිභෝගික ඉතිහාසය</value>
+  </data>
+  <data name="Text_994F0D65880C5DEDCC11" xml:space="preserve">
+    <comment>Customer order history</comment>
+    <value>පාරිභෝගික ඇණවුම් ඉතිහාසය</value>
+  </data>
+  <data name="Text_71BC48DD14A2BE24E263" xml:space="preserve">
+    <comment>Customer profile</comment>
+    <value>පාරිභෝගික පැතිකඩ</value>
+  </data>
+  <data name="Text_ECC2E97823EADD0A5563" xml:space="preserve">
+    <comment>Customer refund</comment>
+    <value>පාරිභෝගිකයාට ආපසු ගෙවීම</value>
+  </data>
+  <data name="Text_20FAEE97B67A2DC82CD1" xml:space="preserve">
+    <comment>Daily sales</comment>
+    <value>දෛනික විකුණුම්</value>
+  </data>
+  <data name="Text_3604E21D02F0867ABC6C" xml:space="preserve">
+    <comment>Damaged</comment>
+    <value>හානි වූ</value>
+  </data>
+  <data name="Text_99C40AB405926CB5AD1D" xml:space="preserve">
+    <comment>Date</comment>
+    <value>දිනය</value>
+  </data>
+  <data name="Text_43123F5CCAA8E956AB32" xml:space="preserve">
+    <comment>Date format</comment>
+    <value>දින ආකෘතිය</value>
+  </data>
+  <data name="Text_8F2364E11B8BE3FF008F" xml:space="preserve">
+    <comment>Day</comment>
+    <value>දිනය</value>
+  </data>
+  <data name="Text_E08C0AA8F558F39FA990" xml:space="preserve">
+    <comment>Days</comment>
+    <value>දින</value>
+  </data>
+  <data name="Text_1F7E69254092D239D37B" xml:space="preserve">
+    <comment>Days overdue</comment>
+    <value>කල් ඉකුත් දින</value>
+  </data>
+  <data name="Text_324BFE26EF6A789FF4E7" xml:space="preserve">
+    <comment>Decision audit history</comment>
+    <value>තීරණ විගණන ඉතිහාසය</value>
+  </data>
+  <data name="Text_0CCD5598A02A1829C991" xml:space="preserve">
+    <comment>Decision reason (required)</comment>
+    <value>තීරණ හේතුව (අවශ්‍යයි)</value>
+  </data>
+  <data name="Text_EB6BB355A452B463162E" xml:space="preserve">
+    <comment>Deduct COD fee</comment>
+    <value>COD ගාස්තුව අඩු කරන්න</value>
+  </data>
+  <data name="Text_B7BD32E531F5C02AFB81" xml:space="preserve">
+    <comment>Deduct delivery fee</comment>
+    <value>බෙදාහැරීම් ගාස්තුව අඩු කරන්න</value>
+  </data>
+  <data name="Text_25C43F62145C9E87F777" xml:space="preserve">
+    <comment>Deduct return fee</comment>
+    <value>ආපසු එවීමේ ගාස්තුව අඩු කරන්න</value>
+  </data>
+  <data name="Text_A536396B86FC1D2FD1AC" xml:space="preserve">
+    <comment>Deduction defaults apply to new or pending shipment snapshots. An unchecked charge is paid separately. Tolerance affects comparisons only, never the stored money balance.</comment>
+    <value>පෙරනිමි අඩු කිරීම් නව හෝ යැවීමට ඇති පාර්සල්වලට යෙදේ. සලකුණු නොකළ ගාස්තු වෙනම ගෙවයි. ඉවසීම සැසඳීමට පමණක් බලපායි.</value>
+  </data>
+  <data name="Text_F63F0A6C978EE89ABD13" xml:space="preserve">
+    <comment>Default courier</comment>
+    <value>පෙරනිමි කුරියර්</value>
+  </data>
+  <data name="Text_55F033DBCB29D6087685" xml:space="preserve">
+    <comment>Delete workspace</comment>
+    <value>වැඩ අවකාශය මකන්න</value>
+  </data>
+  <data name="Text_906115657390F3675639" xml:space="preserve">
+    <comment>Delivered</comment>
+    <value>බෙදාහැර ඇත</value>
+  </data>
+  <data name="Text_D0142891A98C167A2076" xml:space="preserve">
+    <comment>Delivered from</comment>
+    <value>බෙදාහැරීමේ ආරම්භක දිනය</value>
+  </data>
+  <data name="Text_D2B095CB5E0064D882F2" xml:space="preserve">
+    <comment>Delivered to</comment>
+    <value>බෙදාහැරීමේ අවසන් දිනය</value>
+  </data>
+  <data name="Text_68891F9C5A17B9E4326A" xml:space="preserve">
+    <comment>Delivered: </comment>
+    <value>බෙදාහැර ඇත: </value>
+  </data>
+  <data name="Text_52BFE584A5FC450539E2" xml:space="preserve">
+    <comment>Delivery</comment>
+    <value>බෙදාහැරීම</value>
+  </data>
+  <data name="Text_09BAE5AFD9DBC7DFA2A2" xml:space="preserve">
+    <comment>Delivery (LKR)</comment>
+    <value>බෙදාහැරීම (LKR)</value>
+  </data>
+  <data name="Text_42DA8A8CFF4152158B33" xml:space="preserve">
+    <comment>Delivery / collection</comment>
+    <value>බෙදාහැරීම / එකතු කිරීම</value>
+  </data>
+  <data name="Text_994C1B3DCE4E64EF0D36" xml:space="preserve">
+    <comment>Delivery Failed</comment>
+    <value>බෙදාහැරීම අසාර්ථකයි</value>
+  </data>
+  <data name="Text_EB4C6F56408609651B53" xml:space="preserve">
+    <comment>Delivery address</comment>
+    <value>බෙදාහැරීමේ ලිපිනය</value>
+  </data>
+  <data name="Text_26105BFF14749CDDC85F" xml:space="preserve">
+    <comment>Delivery charge (LKR)</comment>
+    <value>බෙදාහැරීමේ ගාස්තුව (LKR)</value>
+  </data>
+  <data name="Text_B4574CED19DFB3F17E7F" xml:space="preserve">
+    <comment>Delivery follow-up</comment>
+    <value>බෙදාහැරීම පසු විමසීම</value>
+  </data>
+  <data name="Text_CB72EC985B5F3D754E23" xml:space="preserve">
+    <comment>Discount</comment>
+    <value>වට්ටම</value>
+  </data>
+  <data name="Text_61FD23AEB3642182E591" xml:space="preserve">
+    <comment>Dispatch manifest</comment>
+    <value>යැවීම් ලැයිස්තුව</value>
+  </data>
+  <data name="Text_013956330A0980652F87" xml:space="preserve">
+    <comment>Dispatch selected</comment>
+    <value>තෝරාගත් ඒවා යවන්න</value>
+  </data>
+  <data name="Text_915AA23CBBBA2BFB21F6" xml:space="preserve">
+    <comment>Dispatch update</comment>
+    <value>යැවීමේ තොරතුරු</value>
+  </data>
+  <data name="Text_A43DCCADEB619E3EF8CF" xml:space="preserve">
+    <comment>Dispatched</comment>
+    <value>යවා ඇත</value>
+  </data>
+  <data name="Text_04DD44AA17177B13D178" xml:space="preserve">
+    <comment>Dispute notes</comment>
+    <value>විවාද සටහන්</value>
+  </data>
+  <data name="Text_B3B310CA1276B3BB29B5" xml:space="preserve">
+    <comment>Disputed</comment>
+    <value>විවාදිතයි</value>
+  </data>
+  <data name="Text_50F1878D24FE66E518F9" xml:space="preserve">
+    <comment>District</comment>
+    <value>දිස්ත්‍රික්කය</value>
+  </data>
+  <data name="Text_332B74013FFEB0D2E768" xml:space="preserve">
+    <comment>Download template</comment>
+    <value>ආකෘතිය බාගන්න</value>
+  </data>
+  <data name="Text_EBF12EF47CF575B3BA9A" xml:space="preserve">
+    <comment>Draft</comment>
+    <value>කෙටුම්පත</value>
+  </data>
+  <data name="Text_5B43FA1FB8586F36A14A" xml:space="preserve">
+    <comment>Draft shipment</comment>
+    <value>යැවීමේ කෙටුම්පත</value>
+  </data>
+  <data name="Text_A85054007E68989A924A" xml:space="preserve">
+    <comment>Drill-down</comment>
+    <value>විස්තර</value>
+  </data>
+  <data name="Text_9071738F145962A67CA1" xml:space="preserve">
+    <comment>Due</comment>
+    <value>නියමිත දිනය</value>
+  </data>
+  <data name="Text_02CDAABFCA805D6AB75D" xml:space="preserve">
+    <comment>Duplicate</comment>
+    <value>අනුපිටපත</value>
+  </data>
+  <data name="Text_0E6B09C31F1EFA2E5CDC" xml:space="preserve">
+    <comment>Encrypted backup</comment>
+    <value>සංකේතනය කළ උපස්ථය</value>
+  </data>
+  <data name="Text_16D66EAA38A1163BC743" xml:space="preserve">
+    <comment>Enter a valid Sri Lankan phone number.</comment>
+    <value>වලංගු ශ්‍රී ලාංකික දුරකථන අංකයක් ඇතුළත් කරන්න.</value>
+  </data>
+  <data name="Text_08FB789933C0EA4EC04F" xml:space="preserve">
+    <comment>Enter a valid amount using a decimal point.</comment>
+    <value>දශම ලක්ෂ්‍යයක් සහිත වලංගු මුදලක් ඇතුළත් කරන්න.</value>
+  </data>
+  <data name="Text_B0A800D6AB5E582DDFF3" xml:space="preserve">
+    <comment>Enter a whole number.</comment>
+    <value>පූර්ණ සංඛ්‍යාවක් ඇතුළත් කරන්න.</value>
+  </data>
+  <data name="Text_A76F73E9F340FEE38797" xml:space="preserve">
+    <comment>Enter quantities for each disposition. Only inspected sellable units are returned to available stock. Pending units can be inspected later.</comment>
+    <value>එක් එක් තත්ත්වයට අදාළ ප්‍රමාණ ඇතුළත් කරන්න. පරීක්ෂා කළ විකිණිය හැකි ඒකක පමණක් තොගයට යයි. අනෙක් ඒකක පසුව පරීක්ෂා කළ හැක.</value>
+  </data>
+  <data name="Text_88C14C73D2B88BEBF035" xml:space="preserve">
+    <comment>Enter sellable quantities after inspecting every returned line. The remaining quantities are recorded as damaged.</comment>
+    <value>ආපසු එවූ සියලු භාණ්ඩ පරීක්ෂා කර විකිණිය හැකි ප්‍රමාණ ඇතුළත් කරන්න. ඉතිරි ප්‍රමාණ හානි වූ ලෙස සටහන් වේ.</value>
+  </data>
+  <data name="Text_03867AEA70ACAF4C5DCE" xml:space="preserve">
+    <comment>Evidence</comment>
+    <value>සාක්ෂි</value>
+  </data>
+  <data name="Text_9484C0A03391DA39AD5F" xml:space="preserve">
+    <comment>Exact tracking</comment>
+    <value>නිශ්චිත ලුහුබැඳීම</value>
+  </data>
+  <data name="Text_B941D2696CE7958DDD98" xml:space="preserve">
+    <comment>Existing customer</comment>
+    <value>පවතින පාරිභෝගිකයා</value>
+  </data>
+  <data name="Text_CA99B7F1B14EE2C04F7A" xml:space="preserve">
+    <comment>Expected</comment>
+    <value>අපේක්ෂිත</value>
+  </data>
+  <data name="Text_B95FA3B38544B9EC0E4D" xml:space="preserve">
+    <comment>Expected net</comment>
+    <value>අපේක්ෂිත ශුද්ධ මුදල</value>
+  </data>
+  <data name="Text_57C86031679DD1A560E1" xml:space="preserve">
+    <comment>Expected settlement corrections</comment>
+    <value>අපේක්ෂිත පියවීම් නිවැරදි කිරීම්</value>
+  </data>
+  <data name="Text_A0417BA8010E87282999" xml:space="preserve">
+    <comment>Expense</comment>
+    <value>වියදම</value>
+  </data>
+  <data name="Text_4C8A266B5AE77CECBCB4" xml:space="preserve">
+    <comment>Expense date</comment>
+    <value>වියදම් දිනය</value>
+  </data>
+  <data name="Text_D7B7E4A3A3B10F14971A" xml:space="preserve">
+    <comment>Expense date range</comment>
+    <value>වියදම් දින පරාසය</value>
+  </data>
+  <data name="Text_DEC446918D6141EDB0A1" xml:space="preserve">
+    <comment>Expense details</comment>
+    <value>වියදම් විස්තර</value>
+  </data>
+  <data name="Text_6668AAAFDDA127CEAD6E" xml:space="preserve">
+    <comment>Expense notes</comment>
+    <value>වියදම් සටහන්</value>
+  </data>
+  <data name="Text_28620C5DCFA08A4B103A" xml:space="preserve">
+    <comment>Expense report</comment>
+    <value>වියදම් වාර්තාව</value>
+  </data>
+  <data name="Text_2B4CC2C3345BE213F3F5" xml:space="preserve">
+    <comment>Export Excel</comment>
+    <value>Excel නිර්යාත කරන්න</value>
+  </data>
+  <data name="Text_7AAD9D490352B6A7B827" xml:space="preserve">
+    <comment>Export PDF</comment>
+    <value>PDF නිර්යාත කරන්න</value>
+  </data>
+  <data name="Text_DB4DECEFF07412992C54" xml:space="preserve">
+    <comment>Export filtered</comment>
+    <value>පෙරහන් කළ දත්ත නිර්යාත කරන්න</value>
+  </data>
+  <data name="Text_1DA934C0BD08DE3BCE74" xml:space="preserve">
+    <comment>Export payment inquiry</comment>
+    <value>ගෙවීම් විමසුම නිර්යාත කරන්න</value>
+  </data>
+  <data name="Text_FF11811B5F9CE5DC7584" xml:space="preserve">
+    <comment>Export protected workspace</comment>
+    <value>ආරක්ෂිත වැඩ අවකාශ පිටපත නිර්යාත කරන්න</value>
+  </data>
+  <data name="Text_BB1AB91A39995ACD726F" xml:space="preserve">
+    <comment>Export visible rows</comment>
+    <value>දෘශ්‍ය පේළි නිර්යාත කරන්න</value>
+  </data>
+  <data name="Text_18B55EDFD44B41B77B66" xml:space="preserve">
+    <comment>Facebook advertising</comment>
+    <value>Facebook ප්‍රචාරණය</value>
+  </data>
+  <data name="Text_50009CE1DA4D15E1C4A0" xml:space="preserve">
+    <comment>File</comment>
+    <value>ගොනුව</value>
+  </data>
+  <data name="Text_B8163AA95E72461859C5" xml:space="preserve">
+    <comment>Financial period</comment>
+    <value>මූල්‍ය කාල පරාසය</value>
+  </data>
+  <data name="Text_19FFB3AAC657FA0E8258" xml:space="preserve">
+    <comment>Find a shipment by tracking / order</comment>
+    <value>ලුහුබැඳීමේ හෝ ඇණවුම් අංකයෙන් යැවීම සොයන්න</value>
+  </data>
+  <data name="Text_5FC57C3AB986846067EE" xml:space="preserve">
+    <comment>Forward courier</comment>
+    <value>යැවීමේ කුරියර් ගාස්තුව</value>
+  </data>
+  <data name="Text_95C345ED063C2E9FC275" xml:space="preserve">
+    <comment>Forward courier (LKR)</comment>
+    <value>යැවීමේ කුරියර් ගාස්තුව (LKR)</value>
+  </data>
+  <data name="Text_218197693424E0154CEF" xml:space="preserve">
+    <comment>From</comment>
+    <value>සිට</value>
+  </data>
+  <data name="Text_0186C425CA2E6F0F76BF" xml:space="preserve">
+    <comment>From (inclusive)</comment>
+    <value>ආරම්භක දිනය ඇතුළුව</value>
+  </data>
+  <data name="Text_3813FD079009B9003707" xml:space="preserve">
+    <comment>From date</comment>
+    <value>ආරම්භක දිනය</value>
+  </data>
+  <data name="Text_827EC8D9F99D052149CD" xml:space="preserve">
+    <comment>Generated</comment>
+    <value>සකස් කළ දිනය</value>
+  </data>
+  <data name="Text_8E5BAC9B2B10E17AFE0B" xml:space="preserve">
+    <comment>Generic template</comment>
+    <value>පොදු ආකෘතිය</value>
+  </data>
+  <data name="Text_831D0F72D242B7D12D4E" xml:space="preserve">
+    <comment>Getting started</comment>
+    <value>ආරම්භ කිරීම</value>
+  </data>
+  <data name="Text_B49024EF9D2A3A24DC9F" xml:space="preserve">
+    <comment>Gross profit</comment>
+    <value>දළ ලාභය</value>
+  </data>
+  <data name="Text_A0FC4C5A1E1476D2AEE7" xml:space="preserve">
+    <comment>Hello {0}, order {1} has been dispatched. Tracking: {2}. Thank you, {3}.</comment>
+    <value>ආයුබෝවන් {0}, {1} ඇණවුම යවා ඇත. ලුහුබැඳීම: {2}. ස්තූතියි, {3}.</value>
+  </data>
+  <data name="Text_84122720635FF17C0505" xml:space="preserve">
+    <comment>Hello {0}, please let us know if order {1} arrived. Tracking: {2}. Thank you, {3}.</comment>
+    <value>ආයුබෝවන් {0}, {1} ඇණවුම ලැබුණේදැයි දන්වන්න. ලුහුබැඳීම: {2}. ස්තූතියි, {3}.</value>
+  </data>
+  <data name="Text_23F11F3451AA554BDECA" xml:space="preserve">
+    <comment>Hello {0}, please verify the courier payments for the following shipments. Thank you, {1}.</comment>
+    <value>ආයුබෝවන් {0}, පහත යැවීම්වල කුරියර් ගෙවීම් තහවුරු කරන්න. ස්තූතියි, {1}.</value>
+  </data>
+  <data name="Text_00BA334CE56902A76ED3" xml:space="preserve">
+    <comment>Hello {0}, we have recorded order {1}, total LKR {2}. Thank you, {3}.</comment>
+    <value>ආයුබෝවන් {0}, {1} ඇණවුම සටහන් කළෙමු. එකතුව රු. {2}. ස්තූතියි, {3}.</value>
+  </data>
+  <data name="Text_D3022A432D95B6B8BDA7" xml:space="preserve">
+    <comment>Hello {0}, we recorded an advance of LKR {2} for order {1}. Thank you, {3}.</comment>
+    <value>ආයුබෝවන් {0}, {1} ඇණවුමට රු. {2} අත්තිකාරම සටහන් කළෙමු. ස්තූතියි, {3}.</value>
+  </data>
+  <data name="Text_B79CAC926E0B2E347E72" xml:space="preserve">
+    <comment>Help</comment>
+    <value>උදව්</value>
+  </data>
+  <data name="Text_2CFF9BAABF56CA002610" xml:space="preserve">
+    <comment>Import</comment>
+    <value>ආයාත කරන්න</value>
+  </data>
+  <data name="Text_659E8ED37AF3BFE20F68" xml:space="preserve">
+    <comment>Import accepted records</comment>
+    <value>පිළිගත් වාර්තා ආයාත කරන්න</value>
+  </data>
+  <data name="Text_ED20E6394D253615F3E7" xml:space="preserve">
+    <comment>Import courier statement</comment>
+    <value>කුරියර් වාර්තාව ආයාත කරන්න</value>
+  </data>
+  <data name="Text_9B70F039663863DF43AC" xml:space="preserve">
+    <comment>Import records</comment>
+    <value>වාර්තා ආයාත කරන්න</value>
+  </data>
+  <data name="Text_24E11F8295466456F128" xml:space="preserve">
+    <comment>Import reviewed file</comment>
+    <value>සමාලෝචිත ගොනුව ආයාත කරන්න</value>
+  </data>
+  <data name="Text_7224F4AA760C838BC046" xml:space="preserve">
+    <comment>Import signed license</comment>
+    <value>අත්සන් කළ බලපත්‍රය ආයාත කරන්න</value>
+  </data>
+  <data name="Text_BFBA70E3F4921C439B83" xml:space="preserve">
+    <comment>Import the signed license from Backup and Restore. After the 30-day trial, viewing, exports and backups remain available.</comment>
+    <value>උපස්ථ සහ ප්‍රතිස්ථාපනයෙන් අත්සන් කළ බලපත්‍රය ආයාත කරන්න. දින 30ට පසුවත් බැලීම, නිර්යාතය සහ උපස්ථ කළ හැක.</value>
+  </data>
+  <data name="Text_1FB11F7B1E17AD130C0B" xml:space="preserve">
+    <comment>Imported UTC</comment>
+    <value>ආයාත කළ UTC</value>
+  </data>
+  <data name="Text_69219757BB50FC7C87D2" xml:space="preserve">
+    <comment>Importing courier reports</comment>
+    <value>කුරියර් වාර්තා ආයාත කිරීම</value>
+  </data>
+  <data name="Text_E7294180CE56853052F5" xml:space="preserve">
+    <comment>In COD Reconciliation, select the courier and statement type, map the columns, preview and import.</comment>
+    <value>COD සැසඳීමේදී කුරියර් හා වාර්තා වර්ගය තෝරා තීරු ගළපා පෙර බලා ආයාත කරන්න.</value>
+  </data>
+  <data name="Text_D0CE54C10136D6FC54CC" xml:space="preserve">
+    <comment>In Transit</comment>
+    <value>ප්‍රවාහනයේ</value>
+  </data>
+  <data name="Text_3027BD8E493E65EE14BE" xml:space="preserve">
+    <comment>Include logo in reports</comment>
+    <value>වාර්තාවලට ලාංඡනය එක් කරන්න</value>
+  </data>
+  <data name="Text_9CFB7AEA318F5C4F8BD5" xml:space="preserve">
+    <comment>Inspection / damage assessment</comment>
+    <value>පරීක්ෂාව / හානි තක්සේරුව</value>
+  </data>
+  <data name="Text_A20E85BBA3CF890FF87C" xml:space="preserve">
+    <comment>Installation ID</comment>
+    <value>ස්ථාපන හැඳුනුම</value>
+  </data>
+  <data name="Text_A0960A9BCE8A393C705D" xml:space="preserve">
+    <comment>Internal shipping label. Use the official waybill supplied by your courier.</comment>
+    <value>අභ්‍යන්තර බෙදාහැරීම් ලේබලය. කුරියර් ආයතනයේ නිල ප්‍රවාහන පත්‍රය භාවිත කරන්න.</value>
+  </data>
+  <data name="Text_96C34A0719EB565C268A" xml:space="preserve">
+    <comment>Invalid</comment>
+    <value>වලංගු නැත</value>
+  </data>
+  <data name="Text_C58AB51BC0A82DDE34E5" xml:space="preserve">
+    <comment>Inventory balances</comment>
+    <value>තොග ශේෂ</value>
+  </data>
+  <data name="Text_7FA94C693B3F81FFF70B" xml:space="preserve">
+    <comment>Inventory inspection</comment>
+    <value>තොග පරීක්ෂාව</value>
+  </data>
+  <data name="Text_2FB748B3F766571B817E" xml:space="preserve">
+    <comment>Inventory movements</comment>
+    <value>තොග චලනයන්</value>
+  </data>
+  <data name="Text_6ADEF0428A54C54914AB" xml:space="preserve">
+    <comment>Inventory write-offs</comment>
+    <value>තොග කපා හැරීම්</value>
+  </data>
+  <data name="Text_B832002DA297545FF2C6" xml:space="preserve">
+    <comment>Invoice</comment>
+    <value>ඉන්වොයිසිය</value>
+  </data>
+  <data name="Text_AD80ED794AC0CA6160DE" xml:space="preserve">
+    <comment>Invoice total</comment>
+    <value>ඉන්වොයිසි එකතුව</value>
+  </data>
+  <data name="Text_0221E487518899121B2B" xml:space="preserve">
+    <comment>Issued</comment>
+    <value>නිකුත් කළ දිනය</value>
+  </data>
+  <data name="Text_F5387F9BB6ED70315A77" xml:space="preserve">
+    <comment>Kind</comment>
+    <value>වර්ගය</value>
+  </data>
+  <data name="Text_16BA995D0A78FE817D7B" xml:space="preserve">
+    <comment>LKR number format</comment>
+    <value>LKR අංක ආකෘතිය</value>
+  </data>
+  <data name="Text_0E66373F45DCF3DD6561" xml:space="preserve">
+    <comment>Label</comment>
+    <value>ලේබලය</value>
+  </data>
+  <data name="Text_C011D6097BFBC8E93628" xml:space="preserve">
+    <comment>License</comment>
+    <value>බලපත්‍රය</value>
+  </data>
+  <data name="Text_3E963D82A2B1F2B91D9F" xml:space="preserve">
+    <comment>License imported.</comment>
+    <value>බලපත්‍රය ආයාත කරන ලදී.</value>
+  </data>
+  <data name="Text_6D024EFAA90212AE9C27" xml:space="preserve">
+    <comment>Linked ad revenue</comment>
+    <value>සබැඳි දැන්වීම් ආදායම</value>
+  </data>
+  <data name="Text_85794B3004FB1606D737" xml:space="preserve">
+    <comment>Linked ad spend</comment>
+    <value>සබැඳි දැන්වීම් වියදම</value>
+  </data>
+  <data name="Text_063C465442F43D366CB3" xml:space="preserve">
+    <comment>Linked net sales</comment>
+    <value>සබැඳි ශුද්ධ විකුණුම්</value>
+  </data>
+  <data name="Text_29DFD4AEA3C3696C76AD" xml:space="preserve">
+    <comment>Linked order (optional)</comment>
+    <value>සබැඳි ඇණවුම (විකල්ප)</value>
+  </data>
+  <data name="Text_1C0C9F809ABFE6E5F462" xml:space="preserve">
+    <comment>Linked separately paid courier charges are automatically treated as payment of the saved courier fee. Other expenses are additional costs.</comment>
+    <value>වෙනම ගෙවූ සබැඳි කුරියර් ගාස්තු සුරැකි ගාස්තුවේ ගෙවීම ලෙස සටහන් වේ. අනෙකුත් වියදම් අමතර පිරිවැයයි.</value>
+  </data>
+  <data name="Text_94325331DFFDE619347B" xml:space="preserve">
+    <comment>Linked shipment (optional)</comment>
+    <value>සබැඳි යැවීම (විකල්ප)</value>
+  </data>
+  <data name="Text_DF292782B26EEF5B4EAE" xml:space="preserve">
+    <comment>Loss</comment>
+    <value>පාඩුව</value>
+  </data>
+  <data name="Text_51E1357DE85BD2722C61" xml:space="preserve">
+    <comment>Lost</comment>
+    <value>නැතිවූ</value>
+  </data>
+  <data name="Text_5546061EDD3A611FB321" xml:space="preserve">
+    <comment>Low stock</comment>
+    <value>අඩු තොගය</value>
+  </data>
+  <data name="Text_C0EC9C75612E53C2A93D" xml:space="preserve">
+    <comment>Mark disputed</comment>
+    <value>විවාදිත ලෙස සලකුණු කරන්න</value>
+  </data>
+  <data name="Text_03C0E806BECB14255A81" xml:space="preserve">
+    <comment>Match</comment>
+    <value>ගැළපීම</value>
+  </data>
+  <data name="Text_BFBF4D6EDA1276C0AE8F" xml:space="preserve">
+    <comment>Maximum outstanding</comment>
+    <value>උපරිම හිඟය</value>
+  </data>
+  <data name="Text_2F77668A9DFBF8D5848B" xml:space="preserve">
+    <comment>Message</comment>
+    <value>පණිවිඩය</value>
+  </data>
+  <data name="Text_7BB129EAB244E05E522E" xml:space="preserve">
+    <comment>Message copied.</comment>
+    <value>පණිවිඩය පිටපත් කරන ලදී.</value>
+  </data>
+  <data name="Text_04D7B48339271EA67D3C" xml:space="preserve">
+    <comment>Messages</comment>
+    <value>පණිවිඩ</value>
+  </data>
+  <data name="Text_0F15B41CB941D2959DB1" xml:space="preserve">
+    <comment>Metric definitions</comment>
+    <value>මිනුම් අර්ථ දැක්වීම්</value>
+  </data>
+  <data name="Text_59F62DFD6FB1BC700C92" xml:space="preserve">
+    <comment>Minimum outstanding</comment>
+    <value>අවම හිඟය</value>
+  </data>
+  <data name="Text_5CB0B42660589925C804" xml:space="preserve">
+    <comment>Miscellaneous</comment>
+    <value>විවිධ</value>
+  </data>
+  <data name="Text_310CA503EF36F177DDBC" xml:space="preserve">
+    <comment>Month</comment>
+    <value>මාසය</value>
+  </data>
+  <data name="Text_720366253B7BEC2FEB1F" xml:space="preserve">
+    <comment>Monthly sales</comment>
+    <value>මාසික විකුණුම්</value>
+  </data>
+  <data name="Text_C557EE56171F532ED127" xml:space="preserve">
+    <comment>More financial metrics</comment>
+    <value>තවත් මූල්‍ය මිනුම්</value>
+  </data>
+  <data name="Text_F11B42E8243C916087C6" xml:space="preserve">
+    <comment>More than 30 days</comment>
+    <value>දින 30ට වැඩි</value>
+  </data>
+  <data name="Text_49BA63E89AF69E4D6D4C" xml:space="preserve">
+    <comment>Movement</comment>
+    <value>චලනය</value>
+  </data>
+  <data name="Text_F729F7A1955E199D4168" xml:space="preserve">
+    <comment>Movement ledger · selected product</comment>
+    <value>චලන ලෙජරය · තෝරාගත් නිෂ්පාදනය</value>
+  </data>
+  <data name="Text_0850CF54792998DDA63A" xml:space="preserve">
+    <comment>Movement type</comment>
+    <value>චලන වර්ගය</value>
+  </data>
+  <data name="Text_DCD1D5223F73B3A965C0" xml:space="preserve">
+    <comment>Name</comment>
+    <value>නම</value>
+  </data>
+  <data name="Text_9469C3DDE0ED3B16F9B3" xml:space="preserve">
+    <comment>Name template</comment>
+    <value>නම් ආකෘතිය</value>
+  </data>
+  <data name="Text_4AB1BE34E073195635AF" xml:space="preserve">
+    <comment>Net (LKR)</comment>
+    <value>ශුද්ධ මුදල (LKR)</value>
+  </data>
+  <data name="Text_4D90CC6C2D8F80E5A7F3" xml:space="preserve">
+    <comment>Net revenue</comment>
+    <value>ශුද්ධ ආදායම</value>
+  </data>
+  <data name="Text_301AAAB56872BFCBC12A" xml:space="preserve">
+    <comment>Net sales</comment>
+    <value>ශුද්ධ විකුණුම්</value>
+  </data>
+  <data name="Text_491283E9AF8A6CCB7894" xml:space="preserve">
+    <comment>Net sales revenue</comment>
+    <value>ශුද්ධ විකුණුම් ආදායම</value>
+  </data>
+  <data name="Text_B71B5DF47D4BEF1E6A32" xml:space="preserve">
+    <comment>New address</comment>
+    <value>නව ලිපිනය</value>
+  </data>
+  <data name="Text_0D96725121113A2126F8" xml:space="preserve">
+    <comment>New courier</comment>
+    <value>නව කුරියර්</value>
+  </data>
+  <data name="Text_403DB2B935D8CC1D6B22" xml:space="preserve">
+    <comment>New customer</comment>
+    <value>නව පාරිභෝගිකයා</value>
+  </data>
+  <data name="Text_1A7E9BB94FCFDDECA10B" xml:space="preserve">
+    <comment>New expense</comment>
+    <value>නව වියදම</value>
+  </data>
+  <data name="Text_D634AC9F84DB33061C6C" xml:space="preserve">
+    <comment>New order</comment>
+    <value>නව ඇණවුම</value>
+  </data>
+  <data name="Text_44E14C8D217005243884" xml:space="preserve">
+    <comment>New product</comment>
+    <value>නව නිෂ්පාදනය</value>
+  </data>
+  <data name="Text_1FF57A29D7C9D11BDF61" xml:space="preserve">
+    <comment>Next</comment>
+    <value>ඊළඟ</value>
+  </data>
+  <data name="Text_45F790D92B091913BEB0" xml:space="preserve">
+    <comment>Next shipment status</comment>
+    <value>යැවීමේ ඊළඟ තත්ත්වය</value>
+  </data>
+  <data name="Text_1EA442A134B2A184BD5D" xml:space="preserve">
+    <comment>No</comment>
+    <value>නැත</value>
+  </data>
+  <data name="Text_B18BCA14591124570614" xml:space="preserve">
+    <comment>No business logo</comment>
+    <value>ව්‍යාපාර ලාංඡනයක් නැත</value>
+  </data>
+  <data name="Text_3B75FE9923C1D2A1B864" xml:space="preserve">
+    <comment>No default courier</comment>
+    <value>පෙරනිමි කුරියර් නැත</value>
+  </data>
+  <data name="Text_7E4B3DD595FE2274A23A" xml:space="preserve">
+    <comment>No records match this report.</comment>
+    <value>මෙම වාර්තාවට ගැළපෙන වාර්තා නොමැත.</value>
+  </data>
+  <data name="Text_1816380322CD5BD4B8F0" xml:space="preserve">
+    <comment>No rule-based alerts for the selected period.</comment>
+    <value>තෝරාගත් කාලයට දැනුම්දීම් නොමැත.</value>
+  </data>
+  <data name="Text_1F4BA884D4F7AB584B5D" xml:space="preserve">
+    <comment>Not Due</comment>
+    <value>තවම නියමිත නැත</value>
+  </data>
+  <data name="Text_D8DA2C49DF39D91DF7EC" xml:space="preserve">
+    <comment>Note</comment>
+    <value>සටහන</value>
+  </data>
+  <data name="Text_8A7525B1492FB84833F5" xml:space="preserve">
+    <comment>Notes</comment>
+    <value>සටහන්</value>
+  </data>
+  <data name="Text_9DE5D84ED8E5C5B1FD76" xml:space="preserve">
+    <comment>On hand</comment>
+    <value>අතැති තොගය</value>
+  </data>
+  <data name="Text_677D41C2179763143513" xml:space="preserve">
+    <comment>Open Products, save the SKU, price and cost, then record opening stock in Inventory.</comment>
+    <value>නිෂ්පාදන අංශයේ SKU, මිල සහ පිරිවැය සුරකා තොග අංශයේ ආරම්භක තොගය සටහන් කරන්න.</value>
+  </data>
+  <data name="Text_F5981B4F7E0B703208DB" xml:space="preserve">
+    <comment>Open Profit Analytics, choose dates, and click a total to inspect the transactions.</comment>
+    <value>ලාභ විශ්ලේෂණය විවෘත කර දින තෝරා ගනුදෙනු බැලීමට එකතුවක් ඔබන්න.</value>
+  </data>
+  <data name="Text_5AC4B2D1103718BF7D0C" xml:space="preserve">
+    <comment>Open WhatsApp</comment>
+    <value>WhatsApp විවෘත කරන්න</value>
+  </data>
+  <data name="Text_54B22994EC8FFB7F89EC" xml:space="preserve">
+    <comment>Opening Stock</comment>
+    <value>ආරම්භක තොගය</value>
+  </data>
+  <data name="Text_30BEC809ED94747D579A" xml:space="preserve">
+    <comment>Operating</comment>
+    <value>මෙහෙයුම්</value>
+  </data>
+  <data name="Text_016CC9C135AA446E217A" xml:space="preserve">
+    <comment>Operating profit</comment>
+    <value>මෙහෙයුම් ලාභය</value>
+  </data>
+  <data name="Text_58BDEC2CB413004529ED" xml:space="preserve">
+    <comment>Operation failed. No incomplete transaction was saved. See local logs.</comment>
+    <value>මෙහෙයුම අසාර්ථකයි. අසම්පූර්ණ ගනුදෙනුවක් සුරැකී නැත. ස්ථානීය ලොග් බලන්න.</value>
+  </data>
+  <data name="Text_6BE090825C9971035AEE" xml:space="preserve">
+    <comment>Order</comment>
+    <value>ඇණවුම</value>
+  </data>
+  <data name="Text_4F58F71F46F3BD4E9A02" xml:space="preserve">
+    <comment>Order confirmation</comment>
+    <value>ඇණවුම තහවුරු කිරීම</value>
+  </data>
+  <data name="Text_CD37834365FDFD63C673" xml:space="preserve">
+    <comment>Order date</comment>
+    <value>ඇණවුම් දිනය</value>
+  </data>
+  <data name="Text_F7F1EE7D515FA8C64CAB" xml:space="preserve">
+    <comment>Order details</comment>
+    <value>ඇණවුම් විස්තර</value>
+  </data>
+  <data name="Text_6334A4991068F7BFAA1F" xml:space="preserve">
+    <comment>Order details / draft</comment>
+    <value>ඇණවුම් විස්තර / කෙටුම්පත</value>
+  </data>
+  <data name="Text_0560F02BDA05EF359EA3" xml:space="preserve">
+    <comment>Order ref.</comment>
+    <value>ඇණවුම් යොමුව</value>
+  </data>
+  <data name="Text_04DB5AE332E5DC58D875" xml:space="preserve">
+    <comment>Order reference</comment>
+    <value>ඇණවුම් යොමුව</value>
+  </data>
+  <data name="Text_5E1495103435D0C30567" xml:space="preserve">
+    <comment>Order status</comment>
+    <value>ඇණවුම් තත්ත්වය</value>
+  </data>
+  <data name="Text_6C200A8A390E2B618FE0" xml:space="preserve">
+    <comment>Order summary</comment>
+    <value>ඇණවුම් සාරාංශය</value>
+  </data>
+  <data name="Text_FA10DC21C428B4809E28" xml:space="preserve">
+    <comment>Order value</comment>
+    <value>ඇණවුම් වටිනාකම</value>
+  </data>
+  <data name="Text_B7E8ACDD522E6190AC95" xml:space="preserve">
+    <comment>Orders</comment>
+    <value>ඇණවුම්</value>
+  </data>
+  <data name="Text_F97E9DA0E3B879F0A9DF" xml:space="preserve">
+    <comment>Other</comment>
+    <value>වෙනත්</value>
+  </data>
+  <data name="Text_E88B265DF8D0C6C956E6" xml:space="preserve">
+    <comment>Other marketing</comment>
+    <value>වෙනත් අලෙවිකරණය</value>
+  </data>
+  <data name="Text_E681B89952C4A88C10B4" xml:space="preserve">
+    <comment>Outstanding</comment>
+    <value>හිඟය</value>
+  </data>
+  <data name="Text_0504093F6CA15A8B31A8" xml:space="preserve">
+    <comment>Outstanding COD</comment>
+    <value>හිඟ COD</value>
+  </data>
+  <data name="Text_6AD3241A4762F5E96A59" xml:space="preserve">
+    <comment>Outstanding COD payments</comment>
+    <value>හිඟ COD ගෙවීම්</value>
+  </data>
+  <data name="Text_355872A46FDC40AA306D" xml:space="preserve">
+    <comment>Outstanding credit (LKR): </comment>
+    <value>හිඟ ණය (LKR): </value>
+  </data>
+  <data name="Text_D660945BC299132062A8" xml:space="preserve">
+    <comment>Overdue</comment>
+    <value>කල් ඉකුත්</value>
+  </data>
+  <data name="Text_0DDEE4FA341DA939CCCF" xml:space="preserve">
+    <comment>Overdue COD aging (LKR)</comment>
+    <value>කල් ඉකුත් COD කාල වර්ගීකරණය (LKR)</value>
+  </data>
+  <data name="Text_FF6EA205E095617B19C9" xml:space="preserve">
+    <comment>Overdue aging · outstanding</comment>
+    <value>කල් ඉකුත් කාල වර්ගීකරණය · හිඟය</value>
+  </data>
+  <data name="Text_12F263CFF68A07DAE9B1" xml:space="preserve">
+    <comment>Overdue days</comment>
+    <value>කල් ඉකුත් දින</value>
+  </data>
+  <data name="Text_912EA8DAFC2633F13076" xml:space="preserve">
+    <comment>Overdue outstanding</comment>
+    <value>කල් ඉකුත් හිඟය</value>
+  </data>
+  <data name="Text_16CC9D645CABBAF871C1" xml:space="preserve">
+    <comment>Overdue settlements</comment>
+    <value>කල් ඉකුත් පියවීම්</value>
+  </data>
+  <data name="Text_C93DCE4211A4F1196C0E" xml:space="preserve">
+    <comment>Overpaid</comment>
+    <value>වැඩිපුර ගෙවා ඇත</value>
+  </data>
+  <data name="Text_0D62BB01DF4EDD959205" xml:space="preserve">
+    <comment>Packaging</comment>
+    <value>ඇසුරුම්</value>
+  </data>
+  <data name="Text_204080A6AACBD0BD1881" xml:space="preserve">
+    <comment>Packaging costs</comment>
+    <value>ඇසුරුම් පිරිවැය</value>
+  </data>
+  <data name="Text_548812994F69B9A70F6C" xml:space="preserve">
+    <comment>Packaging loss (LKR)</comment>
+    <value>ඇසුරුම් පාඩුව (LKR)</value>
+  </data>
+  <data name="Text_6846C19A57145C900078" xml:space="preserve">
+    <comment>Packing slip</comment>
+    <value>ඇසුරුම් පත්‍රය</value>
+  </data>
+  <data name="Text_0A30A815D67D7DD2018F" xml:space="preserve">
+    <comment>Page</comment>
+    <value>පිටුව</value>
+  </data>
+  <data name="Text_FB81B961AF456E5E748D" xml:space="preserve">
+    <comment>Paid</comment>
+    <value>ගෙවා ඇත</value>
+  </data>
+  <data name="Text_7F1E0BBB97CB9AE42FD9" xml:space="preserve">
+    <comment>Paid date</comment>
+    <value>ගෙවූ දිනය</value>
+  </data>
+  <data name="Text_63504D5A1B5F01C67573" xml:space="preserve">
+    <comment>Paid date (defaults to expense date)</comment>
+    <value>ගෙවූ දිනය (පෙරනිමිය වියදම් දිනයයි)</value>
+  </data>
+  <data name="Text_2EDA6F510668E316DA27" xml:space="preserve">
+    <comment>Partial outstanding</comment>
+    <value>කොටසක් පියවූ හිඟය</value>
+  </data>
+  <data name="Text_2C04DE1E75C9A8FE2108" xml:space="preserve">
+    <comment>Partially Settled</comment>
+    <value>කොටසක් පියවා ඇත</value>
+  </data>
+  <data name="Text_CC81913276DAF0E74309" xml:space="preserve">
+    <comment>Password is incorrect.</comment>
+    <value>මුරපදය වැරදියි.</value>
+  </data>
+  <data name="Text_648C5AFB3CC89F42F977" xml:space="preserve">
+    <comment>Payment actually made</comment>
+    <value>ගෙවීම සිදු කළා</value>
+  </data>
+  <data name="Text_B948AC04B854394F4B36" xml:space="preserve">
+    <comment>Payment method</comment>
+    <value>ගෙවීමේ ක්‍රමය</value>
+  </data>
+  <data name="Text_9EE59CB7391D1EF8F8E6" xml:space="preserve">
+    <comment>Payment of a cost already recorded on the linked shipment</comment>
+    <value>සබැඳි යැවීමේ දැනටමත් සටහන් පිරිවැයක ගෙවීම</value>
+  </data>
+  <data name="Text_6311D42CCE93EFEAE268" xml:space="preserve">
+    <comment>Payment requires verification.</comment>
+    <value>ගෙවීම තහවුරු කළ යුතුය.</value>
+  </data>
+  <data name="Text_331551B0DE4157C9ABC7" xml:space="preserve">
+    <comment>Pending</comment>
+    <value>බලාපොරොත්තුවෙන්</value>
+  </data>
+  <data name="Text_E5C2B17EA4FB20117AAE" xml:space="preserve">
+    <comment>Pending Dispatch</comment>
+    <value>යැවීමට ඇත</value>
+  </data>
+  <data name="Text_05CCC053AE3994F14C7B" xml:space="preserve">
+    <comment>Pending inventory cost</comment>
+    <value>තීරණය නොකළ තොග පිරිවැය</value>
+  </data>
+  <data name="Text_658494C1B0E884B875D6" xml:space="preserve">
+    <comment>Perpetual version 1 license active.</comment>
+    <value>අනුවාද 1 ස්ථිර බලපත්‍රය සක්‍රියයි.</value>
+  </data>
+  <data name="Text_63DCEB8800B2DD4AF956" xml:space="preserve">
+    <comment>Phone</comment>
+    <value>දුරකථනය</value>
+  </data>
+  <data name="Text_DFBBE0DABC28804359B7" xml:space="preserve">
+    <comment>Potential sale</comment>
+    <value>විය හැකි විකුණුම</value>
+  </data>
+  <data name="Text_60D6766A9E62463A60DE" xml:space="preserve">
+    <comment>Preferences saved.</comment>
+    <value>සැකසුම් සුරකින ලදී.</value>
+  </data>
+  <data name="Text_281CBD01B4B9C8A2CDD6" xml:space="preserve">
+    <comment>Prepaid</comment>
+    <value>පෙරගෙවූ</value>
+  </data>
+  <data name="Text_31F096EB12044FF3E4C8" xml:space="preserve">
+    <comment>Prepare a message first.</comment>
+    <value>පළමුව පණිවිඩයක් සකස් කරන්න.</value>
+  </data>
+  <data name="Text_A2E9A538CF9637259A46" xml:space="preserve">
+    <comment>Prepare message</comment>
+    <value>පණිවිඩය සකස් කරන්න</value>
+  </data>
+  <data name="Text_E9990D937A2BE2890873" xml:space="preserve">
+    <comment>Preview a backup first.</comment>
+    <value>පළමුව උපස්ථයක් පෙර බලන්න.</value>
+  </data>
+  <data name="Text_CCC72500857F8C44DE91" xml:space="preserve">
+    <comment>Preview backup</comment>
+    <value>උපස්ථය පෙර බලන්න</value>
+  </data>
+  <data name="Text_F77806720AD9C346ABE6" xml:space="preserve">
+    <comment>Preview matches</comment>
+    <value>ගැළපීම් පෙර බලන්න</value>
+  </data>
+  <data name="Text_552883416CD16641BA3F" xml:space="preserve">
+    <comment>Preview report</comment>
+    <value>වාර්තාව පෙර බලන්න</value>
+  </data>
+  <data name="Text_57B90902768B04857782" xml:space="preserve">
+    <comment>Preview shows the first 500 rows. Exports include all rows.</comment>
+    <value>පෙරදසුන පළමු පේළි 500 පෙන්වයි. නිර්යාතයට සියලු පේළි ඇතුළත් වේ.</value>
+  </data>
+  <data name="Text_B0730FF5615CC7A64924" xml:space="preserve">
+    <comment>Preview the backup, check the business and counts, and confirm restore. A safety copy will be saved.</comment>
+    <value>උපස්ථය පෙර බලා ව්‍යාපාරය හා ගණන් පරීක්ෂා කර ප්‍රතිස්ථාපනය තහවුරු කරන්න. ආරක්ෂිත පිටපතක් සුරකිනු ඇත.</value>
+  </data>
+  <data name="Text_A57B08A480B822A0A572" xml:space="preserve">
+    <comment>Previous</comment>
+    <value>පෙර</value>
+  </data>
+  <data name="Text_297820B11A7C2B1368D0" xml:space="preserve">
+    <comment>Print and report preferences</comment>
+    <value>මුද්‍රණ හා වාර්තා සැකසුම්</value>
+  </data>
+  <data name="Text_8A8B92AB265CC60C2641" xml:space="preserve">
+    <comment>Print page manifest</comment>
+    <value>යැවීම් ලැයිස්තුව මුද්‍රණය කරන්න</value>
+  </data>
+  <data name="Text_93A52B9C87514CE29569" xml:space="preserve">
+    <comment>Print payment inquiry</comment>
+    <value>ගෙවීම් විමසුම මුද්‍රණය කරන්න</value>
+  </data>
+  <data name="Text_6A25C3CF8895C95B0B44" xml:space="preserve">
+    <comment>Print preview</comment>
+    <value>මුද්‍රණ පෙරදසුන</value>
+  </data>
+  <data name="Text_DFD065F320F088DB0797" xml:space="preserve">
+    <comment>Printed internal invoice</comment>
+    <value>අභ්‍යන්තර ඉන්වොයිසිය</value>
+  </data>
+  <data name="Text_1DE3864720BDD65CA148" xml:space="preserve">
+    <comment>Privacy and support</comment>
+    <value>පෞද්ගලිකත්වය හා සහාය</value>
+  </data>
+  <data name="Text_C8E3E92A62ECF1811C7F" xml:space="preserve">
+    <comment>Processing</comment>
+    <value>සකසමින්</value>
+  </data>
+  <data name="Text_FB9EF894175C327470F7" xml:space="preserve">
+    <comment>Product</comment>
+    <value>නිෂ්පාදනය</value>
+  </data>
+  <data name="Text_FD294F8AD38350BFDD89" xml:space="preserve">
+    <comment>Product details</comment>
+    <value>නිෂ්පාදන විස්තර</value>
+  </data>
+  <data name="Text_6D220C68929DD64FB6BE" xml:space="preserve">
+    <comment>Product performance · sort by units or contribution</comment>
+    <value>නිෂ්පාදන කාර්යසාධනය · ඒකක හෝ දායකත්වය අනුව වර්ග කරන්න</value>
+  </data>
+  <data name="Text_161B4C77ECF5C3F0D098" xml:space="preserve">
+    <comment>Product profitability</comment>
+    <value>නිෂ්පාදන ලාභදායීතාව</value>
+  </data>
+  <data name="Text_18B67B92A2845134CB61" xml:space="preserve">
+    <comment>Professional reports</comment>
+    <value>ව්‍යාපාර වාර්තා</value>
+  </data>
+  <data name="Text_D3663280E101B56DDFBB" xml:space="preserve">
+    <comment>Profile name</comment>
+    <value>පැතිකඩ නම</value>
+  </data>
+  <data name="Text_6C924959152E5F6CBA05" xml:space="preserve">
+    <comment>Proposed matches and exceptions</comment>
+    <value>යෝජිත ගැළපීම් සහ ව්‍යතිරේක</value>
+  </data>
+  <data name="Text_822BAB8D41BCA8D7976C" xml:space="preserve">
+    <comment>Quantity</comment>
+    <value>ප්‍රමාණය</value>
+  </data>
+  <data name="Text_B888B6F16A36CBD52567" xml:space="preserve">
+    <comment>Quantity (signed for adjustment)</comment>
+    <value>ප්‍රමාණය (ගැළපීමට + හෝ −)</value>
+  </data>
+  <data name="Text_F81AB834DE5F84918DC0" xml:space="preserve">
+    <comment>Reason</comment>
+    <value>හේතුව</value>
+  </data>
+  <data name="Text_0D46F4A1C7395B910042" xml:space="preserve">
+    <comment>Receipt date</comment>
+    <value>ලැබීමේ දිනය</value>
+  </data>
+  <data name="Text_EA031737E7A36DF86C90" xml:space="preserve">
+    <comment>Receipt width (mm)</comment>
+    <value>රිසිට්පත් පළල (මි.මී.)</value>
+  </data>
+  <data name="Text_49F19BEEECF442EF4762" xml:space="preserve">
+    <comment>Received</comment>
+    <value>ලැබුණු</value>
+  </data>
+  <data name="Text_B35E2694ED2EC0B03CCC" xml:space="preserve">
+    <comment>Received (LKR)</comment>
+    <value>ලැබුණු මුදල (LKR)</value>
+  </data>
+  <data name="Text_B70618DD6E5B772CE2E2" xml:space="preserve">
+    <comment>Recipient phone</comment>
+    <value>ලබන්නාගේ දුරකථන අංකය</value>
+  </data>
+  <data name="Text_D74FAE0751875609A6FB" xml:space="preserve">
+    <comment>Reconciliation discrepancies</comment>
+    <value>සැසඳීමේ වෙනස්කම්</value>
+  </data>
+  <data name="Text_0A419B133062A5586562" xml:space="preserve">
+    <comment>Record movement</comment>
+    <value>චලනය සටහන් කරන්න</value>
+  </data>
+  <data name="Text_7E44AAC8BBF3576DDCD7" xml:space="preserve">
+    <comment>Record stock movement</comment>
+    <value>තොග චලනය සටහන් කරන්න</value>
+  </data>
+  <data name="Text_1DCABC6D3848BEDDB33E" xml:space="preserve">
+    <comment>Recorded cost payment</comment>
+    <value>සටහන් කළ පිරිවැය ගෙවීම</value>
+  </data>
+  <data name="Text_706DE941E1B247C43FD0" xml:space="preserve">
+    <comment>Recorded expenses</comment>
+    <value>සටහන් කළ වියදම්</value>
+  </data>
+  <data name="Text_20478AD3B01DB4DC24E9" xml:space="preserve">
+    <comment>Recoverable inventory</comment>
+    <value>නැවත ලබාගත හැකි තොගය</value>
+  </data>
+  <data name="Text_37CE0A91EE27CE924BA6" xml:space="preserve">
+    <comment>Recovered</comment>
+    <value>නැවත ලැබුණු</value>
+  </data>
+  <data name="Text_71BF90935FC231D20126" xml:space="preserve">
+    <comment>Reference</comment>
+    <value>යොමුව</value>
+  </data>
+  <data name="Text_70F3D21749CCB8DA8E5B" xml:space="preserve">
+    <comment>Refresh history</comment>
+    <value>ඉතිහාසය යාවත්කාලීන කරන්න</value>
+  </data>
+  <data name="Text_6B37BD35081FCBC6676D" xml:space="preserve">
+    <comment>Refund</comment>
+    <value>ආපසු ගෙවීම</value>
+  </data>
+  <data name="Text_E8136A1196B63B204952" xml:space="preserve">
+    <comment>Refund paid date (defaults to return date)</comment>
+    <value>ආපසු ගෙවූ දිනය (පෙරනිමිය ආපසු ලැබුණු දිනයයි)</value>
+  </data>
+  <data name="Text_1D753E24A50C7DBECB14" xml:space="preserve">
+    <comment>Refund-related expenses</comment>
+    <value>ආපසු ගෙවීම් සම්බන්ධ වියදම්</value>
+  </data>
+  <data name="Text_E78F85C10427021FFC30" xml:space="preserve">
+    <comment>Register / find customer by phone</comment>
+    <value>දුරකථනයෙන් පාරිභෝගිකයා ලියාපදිංචි කරන්න හෝ සොයන්න</value>
+  </data>
+  <data name="Text_FB56646F9C05DF1504ED" xml:space="preserve">
+    <comment>Reject record</comment>
+    <value>වාර්තාව ප්‍රතික්ෂේප කරන්න</value>
+  </data>
+  <data name="Text_AEA4A04A80426ED865EC" xml:space="preserve">
+    <comment>Rejected</comment>
+    <value>ප්‍රතික්ෂේපයි</value>
+  </data>
+  <data name="Text_2941A4431281192CE62F" xml:space="preserve">
+    <comment>Release reservation</comment>
+    <value>වෙන් කිරීම ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_E34071A750D6296843D3" xml:space="preserve">
+    <comment>Remittance</comment>
+    <value>මුදල් පියවීම</value>
+  </data>
+  <data name="Text_C3812FC4ACB861D5182F" xml:space="preserve">
+    <comment>Remove</comment>
+    <value>ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_595B066A8838734A2B17" xml:space="preserve">
+    <comment>Remove attachment</comment>
+    <value>ඇමුණුම ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_DA7ACAC1968393B3BDEF" xml:space="preserve">
+    <comment>Remove image</comment>
+    <value>රූපය ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_7470A4D3DB77F3E10DDC" xml:space="preserve">
+    <comment>Remove selected line</comment>
+    <value>තෝරාගත් පේළිය ඉවත් කරන්න</value>
+  </data>
+  <data name="Text_F0268CB9100A01813311" xml:space="preserve">
+    <comment>Rent</comment>
+    <value>කුලී</value>
+  </data>
+  <data name="Text_14AC200E93F72412F218" xml:space="preserve">
+    <comment>Reorder</comment>
+    <value>නැවත ඇණවුම් සීමාව</value>
+  </data>
+  <data name="Text_1196B6C538ECC61A6584" xml:space="preserve">
+    <comment>Repair</comment>
+    <value>අලුත්වැඩියාව</value>
+  </data>
+  <data name="Text_8BE009C7BA82CD3F34C4" xml:space="preserve">
+    <comment>Repair / reconditioning (LKR)</comment>
+    <value>අලුත්වැඩියාව / යථා තත්ත්වයට පත් කිරීම (LKR)</value>
+  </data>
+  <data name="Text_99DA927F1BBFFDB67FD0" xml:space="preserve">
+    <comment>Repair/reconditioning</comment>
+    <value>අලුත්වැඩියාව / යථා තත්ත්වයට පත් කිරීම</value>
+  </data>
+  <data name="Text_B6CE788D9786917C9D19" xml:space="preserve">
+    <comment>Report</comment>
+    <value>වාර්තාව</value>
+  </data>
+  <data name="Text_F804FB587A20919A9F84" xml:space="preserve">
+    <comment>Report preview</comment>
+    <value>වාර්තා පෙරදසුන</value>
+  </data>
+  <data name="Text_16B890DEEC8D4D690A16" xml:space="preserve">
+    <comment>Report saved.</comment>
+    <value>වාර්තාව සුරකින ලදී.</value>
+  </data>
+  <data name="Text_34540BB7B0899B496875" xml:space="preserve">
+    <comment>Reported</comment>
+    <value>වාර්තා කළ</value>
+  </data>
+  <data name="Text_7ACB85288FDC40A4DE98" xml:space="preserve">
+    <comment>Reported gap</comment>
+    <value>වාර්තා කළ වෙනස</value>
+  </data>
+  <data name="Text_DACCA3CBA3F346A40893" xml:space="preserve">
+    <comment>Reports</comment>
+    <value>වාර්තා</value>
+  </data>
+  <data name="Text_857136393D0048310404" xml:space="preserve">
+    <comment>Requires inspection</comment>
+    <value>පරීක්ෂා කළ යුතුයි</value>
+  </data>
+  <data name="Text_593D11A0BBC4F7169E11" xml:space="preserve">
+    <comment>Requires investigation</comment>
+    <value>විමර්ශනය අවශ්‍යයි</value>
+  </data>
+  <data name="Text_A98970282F06A5BBDA31" xml:space="preserve">
+    <comment>Reserve stock</comment>
+    <value>තොග වෙන් කරන්න</value>
+  </data>
+  <data name="Text_446E1F0F08A508C28344" xml:space="preserve">
+    <comment>Reserve stock and shipment</comment>
+    <value>තොගය හා යැවීම වෙන් කරන්න</value>
+  </data>
+  <data name="Text_3385FFE6747065E4884D" xml:space="preserve">
+    <comment>Reserved</comment>
+    <value>වෙන් කර ඇත</value>
+  </data>
+  <data name="Text_3C3B7E21BEA1656274B0" xml:space="preserve">
+    <comment>Reserved change</comment>
+    <value>වෙන් කිරීමේ වෙනස</value>
+  </data>
+  <data name="Text_C0924052BA0C1FE00A81" xml:space="preserve">
+    <comment>Reserved delta</comment>
+    <value>වෙන් කළ තොග වෙනස</value>
+  </data>
+  <data name="Text_509334EF8E9AA15035EB" xml:space="preserve">
+    <comment>Resolve dispute</comment>
+    <value>විවාදය විසඳන්න</value>
+  </data>
+  <data name="Text_2A26575240B99250EBDF" xml:space="preserve">
+    <comment>Resolving reconciliation differences</comment>
+    <value>සැසඳීමේ වෙනස්කම් විසඳීම</value>
+  </data>
+  <data name="Text_15DEAA94E6B3DB034660" xml:space="preserve">
+    <comment>Restock / inspected</comment>
+    <value>නැවත තොගයට / පරීක්ෂා කළ</value>
+  </data>
+  <data name="Text_CD8B45E860BD5844948F" xml:space="preserve">
+    <comment>Restore completed. Safety copy:</comment>
+    <value>ප්‍රතිස්ථාපනය සම්පූර්ණයි. ආරක්ෂිත පිටපත:</value>
+  </data>
+  <data name="Text_CF22BB5F8B8C3303B555" xml:space="preserve">
+    <comment>Restore previewed backup</comment>
+    <value>බැලූ උපස්ථය ප්‍රතිස්ථාපනය කරන්න</value>
+  </data>
+  <data name="Text_EA626F1D4B3053114CC3" xml:space="preserve">
+    <comment>Restoring data</comment>
+    <value>දත්ත ප්‍රතිස්ථාපනය</value>
+  </data>
+  <data name="Text_D05A7C39AEB4D4F5607B" xml:space="preserve">
+    <comment>Return (LKR)</comment>
+    <value>ආපසු එවීම (LKR)</value>
+  </data>
+  <data name="Text_EB116ABF1B1A760D9F26" xml:space="preserve">
+    <comment>Return In Transit</comment>
+    <value>ආපසු ගෙන එමින්</value>
+  </data>
+  <data name="Text_E4F06CAA1C3CD6A0D89E" xml:space="preserve">
+    <comment>Return charge (LKR)</comment>
+    <value>ආපසු එවීමේ ගාස්තුව (LKR)</value>
+  </data>
+  <data name="Text_60463441BE4B2B15BFDD" xml:space="preserve">
+    <comment>Return cost breakdown (LKR)</comment>
+    <value>ආපසු එවීමේ පිරිවැය විස්තර (LKR)</value>
+  </data>
+  <data name="Text_B6544195EF8FDF7594AB" xml:space="preserve">
+    <comment>Return costs and assessment</comment>
+    <value>ආපසු එවීමේ පිරිවැය හා තක්සේරුව</value>
+  </data>
+  <data name="Text_7FD115E030C207566017" xml:space="preserve">
+    <comment>Return courier</comment>
+    <value>ආපසු එවීමේ කුරියර් ගාස්තුව</value>
+  </data>
+  <data name="Text_6438D2FFE39461ADEE9F" xml:space="preserve">
+    <comment>Return courier (LKR)</comment>
+    <value>ආපසු එවීමේ කුරියර් ගාස්තුව (LKR)</value>
+  </data>
+  <data name="Text_1D7936A04DAC3EE62FA4" xml:space="preserve">
+    <comment>Return date</comment>
+    <value>ආපසු ලැබුණු දිනය</value>
+  </data>
+  <data name="Text_79DFC83F48DB68E58A43" xml:space="preserve">
+    <comment>Return loss</comment>
+    <value>ආපසු එවීමේ පාඩුව</value>
+  </data>
+  <data name="Text_EAB2C1280BDC49C02107" xml:space="preserve">
+    <comment>Return loss transactions</comment>
+    <value>ආපසු එවීමේ පාඩු ගනුදෙනු</value>
+  </data>
+  <data name="Text_80E7646C487D2BE4B9F8" xml:space="preserve">
+    <comment>Return losses</comment>
+    <value>ආපසු එවීම් පාඩු</value>
+  </data>
+  <data name="Text_2465647A2D761900861E" xml:space="preserve">
+    <comment>Return quality check</comment>
+    <value>ආපසු එවූ භාණ්ඩයේ තත්ත්ව පරීක්ෂාව</value>
+  </data>
+  <data name="Text_BAAC9A43BFC7C8718245" xml:space="preserve">
+    <comment>Return rate</comment>
+    <value>ආපසු එවීමේ අනුපාතය</value>
+  </data>
+  <data name="Text_79F91549D760515B430D" xml:space="preserve">
+    <comment>Return reason</comment>
+    <value>ආපසු එවීමේ හේතුව</value>
+  </data>
+  <data name="Text_C488738872CCD445B5DF" xml:space="preserve">
+    <comment>Return tracking</comment>
+    <value>ආපසු ලුහුබැඳීමේ අංකය</value>
+  </data>
+  <data name="Text_3610231FDCABED6DBAC3" xml:space="preserve">
+    <comment>Returned</comment>
+    <value>ආපසු ලැබුණි</value>
+  </data>
+  <data name="Text_4F7C63D91C5E63CC0BD2" xml:space="preserve">
+    <comment>Returned: </comment>
+    <value>ආපසු ලැබුණි: </value>
+  </data>
+  <data name="Text_4467FB92DAE3425E5859" xml:space="preserve">
+    <comment>Returning parcels</comment>
+    <value>ආපසු එන පාර්සල්</value>
+  </data>
+  <data name="Text_C4B7330BD91E0C971041" xml:space="preserve">
+    <comment>Revenue</comment>
+    <value>ආදායම</value>
+  </data>
+  <data name="Text_C6B3F9A720796F9F814B" xml:space="preserve">
+    <comment>Revenue / spend</comment>
+    <value>ආදායම / වියදම</value>
+  </data>
+  <data name="Text_44F467EA7461ACC2FD1A" xml:space="preserve">
+    <comment>Revenue and profit trend</comment>
+    <value>ආදායම් හා ලාභ ප්‍රවණතාව</value>
+  </data>
+  <data name="Text_AA5E1E0A4F29D78ED055" xml:space="preserve">
+    <comment>Reversal reason</comment>
+    <value>ආපසු හැරවීමේ හේතුව</value>
+  </data>
+  <data name="Text_496C3E57E1501A3A796C" xml:space="preserve">
+    <comment>Reversal reason (required)</comment>
+    <value>ආපසු හැරවීමේ හේතුව (අවශ්‍යයි)</value>
+  </data>
+  <data name="Text_5A602B21EB2F3084D15E" xml:space="preserve">
+    <comment>Reverse approved batch</comment>
+    <value>අනුමත කාණ්ඩය ආපසු හරවන්න</value>
+  </data>
+  <data name="Text_9A7A7D48EDC6C118EBBA" xml:space="preserve">
+    <comment>Reverse approved record</comment>
+    <value>අනුමත වාර්තාව ආපසු හරවන්න</value>
+  </data>
+  <data name="Text_85F7DF3D6FA555FDFB11" xml:space="preserve">
+    <comment>Reverse entire receipt</comment>
+    <value>සම්පූර්ණ ලැබීම ආපසු හරවන්න</value>
+  </data>
+  <data name="Text_EA41E06E7B15DC2A76F4" xml:space="preserve">
+    <comment>Reverse selected adjustment</comment>
+    <value>තෝරාගත් ගැළපීම ආපසු හරවන්න</value>
+  </data>
+  <data name="Text_481B75CF8082A6739CC0" xml:space="preserve">
+    <comment>Reverse selected allocation</comment>
+    <value>තෝරාගත් වෙන්කිරීම ආපසු හරවන්න</value>
+  </data>
+  <data name="Text_B67740967873BCF6151D" xml:space="preserve">
+    <comment>Reverse selected expense</comment>
+    <value>තෝරාගත් වියදම ආපසු හරවන්න</value>
+  </data>
+  <data name="Text_2154C60D4481BD553E81" xml:space="preserve">
+    <comment>Reversed</comment>
+    <value>ආපසු හරවා ඇත</value>
+  </data>
+  <data name="Text_EC0FE29F46AFE8A04BC1" xml:space="preserve">
+    <comment>Reversed UTC</comment>
+    <value>ආපසු හැරවූ UTC</value>
+  </data>
+  <data name="Text_1116813D2E43FAA83DEC" xml:space="preserve">
+    <comment>Reverses ID</comment>
+    <value>ආපසු හැරවූ හැඳුනුම</value>
+  </data>
+  <data name="Text_AFF0766A5290E117B843" xml:space="preserve">
+    <comment>Review</comment>
+    <value>සමාලෝචනය</value>
+  </data>
+  <data name="Text_EEE0ABE55CD196537531" xml:space="preserve">
+    <comment>Review ambiguous matches and deductions. Confirm bank credit separately in Money recovery.</comment>
+    <value>අපැහැදිලි ගැළපීම් හා අඩු කිරීම් සමාලෝචනය කර මුදල් අයකිරීමේදී බැංකු ලැබීම වෙනම තහවුරු කරන්න.</value>
+  </data>
+  <data name="Text_7C76B2EE139881170473" xml:space="preserve">
+    <comment>Review filter</comment>
+    <value>සමාලෝචන පෙරහන</value>
+  </data>
+  <data name="Text_08F5BF76541FF9B806EB" xml:space="preserve">
+    <comment>Review selected row</comment>
+    <value>තෝරාගත් පේළිය සමාලෝචනය කරන්න</value>
+  </data>
+  <data name="Text_95110D74C4C009126C96" xml:space="preserve">
+    <comment>Row</comment>
+    <value>පේළිය</value>
+  </data>
+  <data name="Text_101F2FF3DE22441FCAB3" xml:space="preserve">
+    <comment>Rows</comment>
+    <value>පේළි</value>
+  </data>
+  <data name="Text_295640C388FDD7CA0DC4" xml:space="preserve">
+    <comment>Salaries</comment>
+    <value>වැටුප්</value>
+  </data>
+  <data name="Text_4AA6876932565814B98B" xml:space="preserve">
+    <comment>Sales channel</comment>
+    <value>විකුණුම් නාලිකාව</value>
+  </data>
+  <data name="Text_E22F2F054CE49C80C3AF" xml:space="preserve">
+    <comment>Sales channel performance</comment>
+    <value>විකුණුම් නාලිකා කාර්යසාධනය</value>
+  </data>
+  <data name="Text_EEF53CAD148BDCC67FD6" xml:space="preserve">
+    <comment>Sales refunds</comment>
+    <value>විකුණුම් ආපසු ගෙවීම්</value>
+  </data>
+  <data name="Text_0CBB913F07D2C3AFDAA7" xml:space="preserve">
+    <comment>Save address</comment>
+    <value>ලිපිනය සුරකින්න</value>
+  </data>
+  <data name="Text_18A698B8584DDB8A2CA5" xml:space="preserve">
+    <comment>Save courier</comment>
+    <value>කුරියර් සුරකින්න</value>
+  </data>
+  <data name="Text_C62A3C5CE07442D8591D" xml:space="preserve">
+    <comment>Save courier terms</comment>
+    <value>කුරියර් කොන්දේසි සුරකින්න</value>
+  </data>
+  <data name="Text_FADD44CF06DFCAE3CC14" xml:space="preserve">
+    <comment>Save current profile</comment>
+    <value>වත්මන් පැතිකඩ සුරකින්න</value>
+  </data>
+  <data name="Text_D993FBD08571CD8B8D61" xml:space="preserve">
+    <comment>Save customer</comment>
+    <value>පාරිභෝගිකයා සුරකින්න</value>
+  </data>
+  <data name="Text_3DE100106DD4E52EAA1F" xml:space="preserve">
+    <comment>Save draft</comment>
+    <value>කෙටුම්පත සුරකින්න</value>
+  </data>
+  <data name="Text_1EF7E765AB64B5562A02" xml:space="preserve">
+    <comment>Save evidence copy</comment>
+    <value>සාක්ෂි පිටපත සුරකින්න</value>
+  </data>
+  <data name="Text_71E00AC0723C56267523" xml:space="preserve">
+    <comment>Save expense</comment>
+    <value>වියදම සුරකින්න</value>
+  </data>
+  <data name="Text_90936887276DB90D5366" xml:space="preserve">
+    <comment>Save pending shipment details</comment>
+    <value>යැවීමට ඇති පාර්සලයේ විස්තර සුරකින්න</value>
+  </data>
+  <data name="Text_089E57E38F9325BD0E01" xml:space="preserve">
+    <comment>Save preferences</comment>
+    <value>සැකසුම් සුරකින්න</value>
+  </data>
+  <data name="Text_1D7FFC0576F042A3E799" xml:space="preserve">
+    <comment>Save product</comment>
+    <value>නිෂ්පාදනය සුරකින්න</value>
+  </data>
+  <data name="Text_19300E9C1415271B7A56" xml:space="preserve">
+    <comment>Save return and inspection</comment>
+    <value>ආපසු එවීම හා පරීක්ෂාව සුරකින්න</value>
+  </data>
+  <data name="Text_96C0D4891E9B176ED92E" xml:space="preserve">
+    <comment>Saved allocations for selected receipt</comment>
+    <value>තෝරාගත් ලැබීමේ සුරැකි වෙන්කිරීම්</value>
+  </data>
+  <data name="Text_19CF352E5F7A7CAEA4E9" xml:space="preserve">
+    <comment>Saved delivery address</comment>
+    <value>සුරැකි බෙදාහැරීමේ ලිපිනය</value>
+  </data>
+  <data name="Text_9479F7C242E1B37BA40B" xml:space="preserve">
+    <comment>Saved mapping profiles</comment>
+    <value>සුරැකි තීරු ගැළපුම් පැතිකඩ</value>
+  </data>
+  <data name="Text_07B091A3FDC4E4C03CD0" xml:space="preserve">
+    <comment>Schema</comment>
+    <value>දත්ත ආකෘති අනුවාදය</value>
+  </data>
+  <data name="Text_49C266BAAAA70981EA18" xml:space="preserve">
+    <comment>Search</comment>
+    <value>සොයන්න</value>
+  </data>
+  <data name="Text_0A75265F11499FA378E5" xml:space="preserve">
+    <comment>Search number, name, phone</comment>
+    <value>අංකය, නම හෝ දුරකථනය සොයන්න</value>
+  </data>
+  <data name="Text_998532D794B363EFB6F2" xml:space="preserve">
+    <comment>Select a courier.</comment>
+    <value>කුරියර් තෝරන්න.</value>
+  </data>
+  <data name="Text_27F2D1D18557E66149A3" xml:space="preserve">
+    <comment>Select a customer.</comment>
+    <value>පාරිභෝගිකයෙකු තෝරන්න.</value>
+  </data>
+  <data name="Text_FAE81F049BE50FACF264" xml:space="preserve">
+    <comment>Select a shipment above to record a signed expected remittance correction or fee-treatment correction. Existing bank evidence and source statements remain separate.</comment>
+    <value>අපේක්ෂිත ගෙවීමේ හෝ ගාස්තු ක්‍රමයේ නිවැරදි කිරීමක් සටහන් කිරීමට ඉහත යැවීමක් තෝරන්න. බැංකු සාක්ෂි සහ මූලාශ්‍ර වාර්තා වෙනම පවතී.</value>
+  </data>
+  <data name="Text_5C0E6F7271C562B52CB7" xml:space="preserve">
+    <comment>Select a shipment in Return In Transit or Returned status. Use Orders to record the earlier shipment lifecycle.</comment>
+    <value>ආපසු එමින් හෝ ආපසු ලැබුණු තත්ත්වයේ යැවීමක් තෝරන්න. පෙර යැවීම් තත්ත්ව සඳහා ඇණවුම් අංශය භාවිත කරන්න.</value>
+  </data>
+  <data name="Text_025452654D17F6832C19" xml:space="preserve">
+    <comment>Select a summary card to inspect contributing transactions. All amounts are LKR unless indicated.</comment>
+    <value>අදාළ ගනුදෙනු බැලීමට සාරාංශ පතක් තෝරන්න. වෙනත් සලකුණක් නැති සියලු මුදල් LKR වේ.</value>
+  </data>
+  <data name="Text_A949CA2C828B86F596BC" xml:space="preserve">
+    <comment>Select a valid inclusive date range.</comment>
+    <value>වලංගු දින පරාසයක් තෝරන්න.</value>
+  </data>
+  <data name="Text_21AD50EEE45B31916E49" xml:space="preserve">
+    <comment>Select an order.</comment>
+    <value>ඇණවුමක් තෝරන්න.</value>
+  </data>
+  <data name="Text_EE4B2CD25B8C2DB52744" xml:space="preserve">
+    <comment>Select one courier for a payment inquiry.</comment>
+    <value>ගෙවීම් විමසුමට එක් කුරියර් ආයතනයක් තෝරන්න.</value>
+  </data>
+  <data name="Text_24BE0127A37248A551B4" xml:space="preserve">
+    <comment>Sell (LKR)</comment>
+    <value>විකුණුම් මිල (LKR)</value>
+  </data>
+  <data name="Text_499FE48A2FFFE2337FD7" xml:space="preserve">
+    <comment>Sellable</comment>
+    <value>විකිණිය හැකි</value>
+  </data>
+  <data name="Text_46F63D7A4B1B042AD17A" xml:space="preserve">
+    <comment>Set or change application lock</comment>
+    <value>යෙදුම් අගුල සකසන්න හෝ වෙනස් කරන්න</value>
+  </data>
+  <data name="Text_2EEF76898DE0D3C48BE9" xml:space="preserve">
+    <comment>Set settlement tolerance per courier in Money recovery.</comment>
+    <value>මුදල් අයකිරීමේදී එක් එක් කුරියර් පියවීම් ඉවසීම සකසන්න.</value>
+  </data>
+  <data name="Text_73AF150696BFF8495726" xml:space="preserve">
+    <comment>Set up the business profile, choose a language, and add the courier rates from your agreement.</comment>
+    <value>ව්‍යාපාර පැතිකඩ සකසා භාෂාවක් තෝරා ගිවිසුමේ කුරියර් ගාස්තු එක් කරන්න.</value>
+  </data>
+  <data name="Text_CC9BEC8D2F506B8EC6B6" xml:space="preserve">
+    <comment>Settled</comment>
+    <value>පියවා ඇත</value>
+  </data>
+  <data name="Text_711B5C6AF51719B7FDBB" xml:space="preserve">
+    <comment>Settlement</comment>
+    <value>පියවීම</value>
+  </data>
+  <data name="Text_1CF3CD4E621AA013C7A0" xml:space="preserve">
+    <comment>Settlement status</comment>
+    <value>පියවීම් තත්ත්වය</value>
+  </data>
+  <data name="Text_DFEE01BFEF7242B7FF64" xml:space="preserve">
+    <comment>Shipment</comment>
+    <value>යැවීම</value>
+  </data>
+  <data name="Text_EF7C394C6A344B413706" xml:space="preserve">
+    <comment>Shipment (same courier)</comment>
+    <value>යැවීම (එකම කුරියර්)</value>
+  </data>
+  <data name="Text_4BCD71B905E5483253D8" xml:space="preserve">
+    <comment>Shipment ID</comment>
+    <value>යැවීමේ හැඳුනුම</value>
+  </data>
+  <data name="Text_1CE56C5A8B44D3445A8E" xml:space="preserve">
+    <comment>Shipment balances</comment>
+    <value>යැවීම් ශේෂ</value>
+  </data>
+  <data name="Text_C3C2BA2A5019F829EB7D" xml:space="preserve">
+    <comment>Shipment lifecycle</comment>
+    <value>යැවීමේ තත්ත්ව ඉතිහාසය</value>
+  </data>
+  <data name="Text_F41DEB2033E43BCBE713" xml:space="preserve">
+    <comment>Shipments</comment>
+    <value>යැවීම්</value>
+  </data>
+  <data name="Text_D332DADF1646FB10A8A5" xml:space="preserve">
+    <comment>Shipped</comment>
+    <value>යවා ඇත</value>
+  </data>
+  <data name="Text_D0C46AF6734B8351B97D" xml:space="preserve">
+    <comment>Shipping label</comment>
+    <value>බෙදාහැරීම් ලේබලය</value>
+  </data>
+  <data name="Text_AD31164C030AE747D7FC" xml:space="preserve">
+    <comment>Show all transactions</comment>
+    <value>සියලු ගනුදෙනු පෙන්වන්න</value>
+  </data>
+  <data name="Text_F8D29008879278B9048A" xml:space="preserve">
+    <comment>Signed correction (LKR)</comment>
+    <value>± නිවැරදි කිරීම (LKR)</value>
+  </data>
+  <data name="Text_DA25BA3C1366F9BD891D" xml:space="preserve">
+    <comment>Sold units</comment>
+    <value>විකුණූ ඒකක</value>
+  </data>
+  <data name="Text_B0864A39C991916A7958" xml:space="preserve">
+    <comment>Source preview (first 100 rows)</comment>
+    <value>මූලාශ්‍ර පෙරදසුන (පළමු පේළි 100)</value>
+  </data>
+  <data name="Text_DC2EC826BF30A7434D34" xml:space="preserve">
+    <comment>Source row</comment>
+    <value>මූලාශ්‍ර පේළිය</value>
+  </data>
+  <data name="Text_A3B50C476732C7409D29" xml:space="preserve">
+    <comment>State</comment>
+    <value>තත්ත්වය</value>
+  </data>
+  <data name="Text_AD6D3072EF938F06CFDD" xml:space="preserve">
+    <comment>Statement imports</comment>
+    <value>වාර්තා ආයාත</value>
+  </data>
+  <data name="Text_9BF53268A426665E5DB9" xml:space="preserve">
+    <comment>Statement rows</comment>
+    <value>වාර්තා පේළි</value>
+  </data>
+  <data name="Text_EC9339CB4BD823A57AD7" xml:space="preserve">
+    <comment>Statement type</comment>
+    <value>වාර්තා වර්ගය</value>
+  </data>
+  <data name="Text_920E413C7D411B61EF3E" xml:space="preserve">
+    <comment>Status</comment>
+    <value>තත්ත්වය</value>
+  </data>
+  <data name="Text_020CDCBB0E3CC8F8FDB0" xml:space="preserve">
+    <comment>Stock Adjustment</comment>
+    <value>තොග ගැළපීම</value>
+  </data>
+  <data name="Text_F6D3661516AB91DAE9B1" xml:space="preserve">
+    <comment>Stock Purchase</comment>
+    <value>තොග මිලදී ගැනීම</value>
+  </data>
+  <data name="Text_3AEC8BAE668905D9E1B3" xml:space="preserve">
+    <comment>Stock change</comment>
+    <value>තොග වෙනස</value>
+  </data>
+  <data name="Text_43AB26763DC772853A56" xml:space="preserve">
+    <comment>Stock delta</comment>
+    <value>තොග වෙනස</value>
+  </data>
+  <data name="Text_8C0F2CB34079EDE46341" xml:space="preserve">
+    <comment>Subtotal</comment>
+    <value>උප එකතුව</value>
+  </data>
+  <data name="Text_49DA60F8A292CCC447CE" xml:space="preserve">
+    <comment>Success rate</comment>
+    <value>සාර්ථක අනුපාතය</value>
+  </data>
+  <data name="Text_93B63BAB4C3A28D73A8B" xml:space="preserve">
+    <comment>Suggested</comment>
+    <value>යෝජිත</value>
+  </data>
+  <data name="Text_94F9F2E3E4358001CE75" xml:space="preserve">
+    <comment>Suggested internal shipments (review required where ambiguous)</comment>
+    <value>යෝජිත අභ්‍යන්තර යැවීම් (අපැහැදිලි නම් සමාලෝචනය අවශ්‍යයි)</value>
+  </data>
+  <data name="Text_73C1C71ECBA47F85A25A" xml:space="preserve">
+    <comment>Supplier transportation</comment>
+    <value>සැපයුම්කරු ප්‍රවාහනය</value>
+  </data>
+  <data name="Text_B0898D0C4246B7D2EF84" xml:space="preserve">
+    <comment>Synthetic sample</comment>
+    <value>කෘත්‍රිම උදාහරණය</value>
+  </data>
+  <data name="Text_0575F29DF888A27E85B6" xml:space="preserve">
+    <comment>Template</comment>
+    <value>ආකෘතිය</value>
+  </data>
+  <data name="Text_126C697C7B96873C5AB2" xml:space="preserve">
+    <comment>Templates provide names only. Enter charges from your own courier agreement.</comment>
+    <value>ආකෘති නම් පමණක් සපයයි. ඔබේ කුරියර් ගිවිසුමේ ගාස්තු ඇතුළත් කරන්න.</value>
+  </data>
+  <data name="Text_0D4A1C710A3E44FC6B85" xml:space="preserve">
+    <comment>Thermal receipt</comment>
+    <value>තාප මුද්‍රණ රිසිට්පත</value>
+  </data>
+  <data name="Text_8014D3D724978DFBDAEF" xml:space="preserve">
+    <comment>TikTok advertising</comment>
+    <value>TikTok ප්‍රචාරණය</value>
+  </data>
+  <data name="Text_901694B3AEE63F68B6EB" xml:space="preserve">
+    <comment>Timestamped status history</comment>
+    <value>වේලා සටහන් සහිත තත්ත්ව ඉතිහාසය</value>
+  </data>
+  <data name="Text_F4B06EF6D3C81436F60A" xml:space="preserve">
+    <comment>To</comment>
+    <value>දක්වා</value>
+  </data>
+  <data name="Text_1958341F92B155E29765" xml:space="preserve">
+    <comment>To (inclusive)</comment>
+    <value>අවසන් දිනය ඇතුළුව</value>
+  </data>
+  <data name="Text_485348889FEDCC4B3FD8" xml:space="preserve">
+    <comment>To date</comment>
+    <value>අවසන් දිනය</value>
+  </data>
+  <data name="Text_C9B3C38247F744E17DD2" xml:space="preserve">
+    <comment>Total</comment>
+    <value>එකතුව</value>
+  </data>
+  <data name="Text_27DE1C874E826EE04099" xml:space="preserve">
+    <comment>Total (LKR)</comment>
+    <value>එකතුව (LKR)</value>
+  </data>
+  <data name="Text_6BD6DF68B5E9D5A56947" xml:space="preserve">
+    <comment>Totals</comment>
+    <value>එකතුව</value>
+  </data>
+  <data name="Text_36B6CA1886195C9365FA" xml:space="preserve">
+    <comment>Tracking</comment>
+    <value>ලුහුබැඳීමේ අංකය</value>
+  </data>
+  <data name="Text_BB6978551517F0DA66F8" xml:space="preserve">
+    <comment>Tracking / internal reference</comment>
+    <value>ලුහුබැඳීමේ අංකය / අභ්‍යන්තර යොමුව</value>
+  </data>
+  <data name="Text_2857A53CB4658B0F90C4" xml:space="preserve">
+    <comment>Tracking / order reference</comment>
+    <value>ලුහුබැඳීමේ / ඇණවුම් යොමුව</value>
+  </data>
+  <data name="Text_FA0FB454D6F204079202" xml:space="preserve">
+    <comment>Transition / quality / dispute notes</comment>
+    <value>තත්ත්ව මාරුව / ගුණාත්මකභාවය / විවාද සටහන්</value>
+  </data>
+  <data name="Text_E556705B8158D9E7703E" xml:space="preserve">
+    <comment>Trial expired or local date needs correction. Records, exports and backups remain available.</comment>
+    <value>අත්හදා බැලීම අවසන් හෝ පද්ධති දිනය නිවැරදි කළ යුතුයි. වාර්තා බැලීම, නිර්යාතය සහ උපස්ථ කළ හැක.</value>
+  </data>
+  <data name="Text_C3AF076F92C5ED8DCB0D" xml:space="preserve">
+    <comment>Troubleshooting</comment>
+    <value>ගැටලු විසඳීම</value>
+  </data>
+  <data name="Text_BAADDF70FB5D432B8BD9" xml:space="preserve">
+    <comment>Type</comment>
+    <value>වර්ගය</value>
+  </data>
+  <data name="Text_4AEE1F423B8A3A109187" xml:space="preserve">
+    <comment>UTC time</comment>
+    <value>UTC වේලාව</value>
+  </data>
+  <data name="Text_056DFF9144C5855360DF" xml:space="preserve">
+    <comment>Unallocated bank · courier scope</comment>
+    <value>වෙන් නොකළ බැංකු ලැබීම් · තෝරාගත් කුරියර්</value>
+  </data>
+  <data name="Text_CA184496974204A0BD3F" xml:space="preserve">
+    <comment>Unavailable</comment>
+    <value>ලබාගත නොහැක</value>
+  </data>
+  <data name="Text_E5018FC9450544FFC2F8" xml:space="preserve">
+    <comment>Unit price</comment>
+    <value>ඒකක මිල</value>
+  </data>
+  <data name="Text_43FC11F3DE893FF15754" xml:space="preserve">
+    <comment>Unit selling price (LKR)</comment>
+    <value>ඒකක විකුණුම් මිල (LKR)</value>
+  </data>
+  <data name="Text_61CF0E5198DB7E7B8501" xml:space="preserve">
+    <comment>Unlock CODGuard LK</comment>
+    <value>CODGuard LK අගුල අරින්න</value>
+  </data>
+  <data name="Text_453D3844B3F9B2BB82A9" xml:space="preserve">
+    <comment>Unmatched</comment>
+    <value>නොගැළපෙන</value>
+  </data>
+  <data name="Text_C37C55C649944B640812" xml:space="preserve">
+    <comment>Unsellable</comment>
+    <value>විකිණිය නොහැකි</value>
+  </data>
+  <data name="Text_351DD54E532779CE0529" xml:space="preserve">
+    <comment>Use template</comment>
+    <value>ආකෘතිය භාවිත කරන්න</value>
+  </data>
+  <data name="Text_302647F591062E8DA6CF" xml:space="preserve">
+    <comment>Use your bank statement or other verified bank record. Confirm only funds actually received. An unallocated receipt stays separate from shipment balances.</comment>
+    <value>බැංකු ප්‍රකාශය හෝ වෙනත් තහවුරු කළ වාර්තාවක් භාවිත කරන්න. සැබැවින් ලැබුණු මුදල් තහවුරු කරන්න. වෙන් නොකළ ලැබීම් යැවීම් ශේෂවලින් වෙන්ව පවතී.</value>
+  </data>
+  <data name="Text_0A035C2B85B8F35D7C30" xml:space="preserve">
+    <comment>Utilities</comment>
+    <value>උපයෝගිතා</value>
+  </data>
+  <data name="Text_6C1D84B4E10D251AB7DD" xml:space="preserve">
+    <comment>Validate preview</comment>
+    <value>පෙරදසුන වලංගු කරන්න</value>
+  </data>
+  <data name="Text_68E1CA575295BB5604FE" xml:space="preserve">
+    <comment>Validation</comment>
+    <value>වලංගුකරණය</value>
+  </data>
+  <data name="Text_37168996963B5348CBE5" xml:space="preserve">
+    <comment>Validation and import results</comment>
+    <value>වලංගුකරණ හා ආයාත ප්‍රතිඵල</value>
+  </data>
+  <data name="Text_3F19FE84A2DE0508E87A" xml:space="preserve">
+    <comment>Variant</comment>
+    <value>ප්‍රභේදය</value>
+  </data>
+  <data name="Text_A5C896B883F231D4F4F0" xml:space="preserve">
+    <comment>Verified order reference</comment>
+    <value>තහවුරු කළ ඇණවුම් යොමුව</value>
+  </data>
+  <data name="Text_E501B3F162CD45B3528B" xml:space="preserve">
+    <comment>Verified shipment target</comment>
+    <value>තහවුරු කළ ඉලක්ක යැවීම</value>
+  </data>
+  <data name="Text_870300A5690BECA96EB0" xml:space="preserve">
+    <comment>Waybill</comment>
+    <value>ප්‍රවාහන පත්‍රය</value>
+  </data>
+  <data name="Text_E78041AB51A818A22E2C" xml:space="preserve">
+    <comment>Week</comment>
+    <value>සතිය</value>
+  </data>
+  <data name="Text_AB2641465C151AE2D18B" xml:space="preserve">
+    <comment>WhatsApp message templates</comment>
+    <value>WhatsApp පණිවිඩ ආකෘති</value>
+  </data>
+  <data name="Text_6028851F04FE07E41A2B" xml:space="preserve">
+    <comment>Write-off</comment>
+    <value>පාඩුවට කපා හැරීම</value>
+  </data>
+  <data name="Text_89F6832560DEC0B7F872" xml:space="preserve">
+    <comment>Year</comment>
+    <value>වසර</value>
+  </data>
+  <data name="Text_85A39AB345D672FF8CA9" xml:space="preserve">
+    <comment>Yes</comment>
+    <value>ඔව්</value>
+  </data>
+  <data name="Text_A94E7BCFCBED3C846D49" xml:space="preserve">
+    <comment>records</comment>
+    <value>වාර්තා</value>
+  </data>
+  <data name="Text_156161597BA8045DF788" xml:space="preserve">
+    <comment>● Gross profit</comment>
+    <value>● දළ ලාභය</value>
+  </data>
+  <data name="Text_B105FE6F7F8B36D2AF47" xml:space="preserve">
+    <comment>● Net sales</comment>
+    <value>● ශුද්ධ විකුණුම්</value>
+  </data>
+  <data name="Text_9ACDA45339671886103B" xml:space="preserve">
+    <comment>● Operating profit</comment>
+    <value>● මෙහෙයුම් ලාභය</value>
+  </data>
+</root>
