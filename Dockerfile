@@ -1,5 +1,6 @@
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
+COPY global.json Directory.Build.props ./
 COPY CODGuard.Core/CODGuard.Core.csproj CODGuard.Core/
 COPY CODGuard.OwnerPortal/CODGuard.OwnerPortal.csproj CODGuard.OwnerPortal/
 RUN dotnet restore CODGuard.OwnerPortal/CODGuard.OwnerPortal.csproj
