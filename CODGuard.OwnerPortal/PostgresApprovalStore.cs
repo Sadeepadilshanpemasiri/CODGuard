@@ -10,7 +10,7 @@ public sealed class PostgresApprovalStore : IApprovalStore
     public PostgresApprovalStore(string connectionString)
     {
         if (string.IsNullOrWhiteSpace(connectionString)) throw new ArgumentException("Configure the approval database connection.");
-        dataSource = NpgsqlDataSource.Create(connectionString);
+        dataSource = NpgsqlDataSource.Create(ToNpgsqlConnectionString(connectionString));
         using var db = dataSource.OpenConnection();
         using var command = db.CreateCommand();
         command.CommandText = """
@@ -27,6 +27,34 @@ public sealed class PostgresApprovalStore : IApprovalStore
             CREATE INDEX IF NOT EXISTS approvals_by_device ON approvals(device);
             """;
         command.ExecuteNonQuery();
+    }
+
+    private static string ToNpgsqlConnectionString(string value)
+    {
+        if (!Uri.TryCreate(value, UriKind.Absolute, out var uri) || uri.Scheme is not ("postgres" or "postgresql"))
+            return value;
+
+        var credentials = uri.UserInfo.Split(':', 2);
+        var builder = new NpgsqlConnectionStringBuilder
+        {
+            Host = uri.Host,
+            Port = uri.IsDefaultPort ? 5432 : uri.Port,
+            Database = Uri.UnescapeDataString(uri.AbsolutePath.TrimStart('/')),
+            Username = Uri.UnescapeDataString(credentials[0]),
+            Password = credentials.Length > 1 ? Uri.UnescapeDataString(credentials[1]) : string.Empty,
+            SslMode = SslMode.Require
+        };
+
+        foreach (var pair in uri.Query.TrimStart('?').Split('&', StringSplitOptions.RemoveEmptyEntries))
+        {
+            var parts = pair.Split('=', 2);
+            var key = Uri.UnescapeDataString(parts[0].Replace('+', ' '));
+            var queryValue = parts.Length > 1 ? Uri.UnescapeDataString(parts[1].Replace('+', ' ')) : string.Empty;
+            if (key.Equals("sslmode", StringComparison.OrdinalIgnoreCase) && Enum.TryParse<SslMode>(queryValue, true, out var sslMode))
+                builder.SslMode = sslMode;
+        }
+
+        return builder.ConnectionString;
     }
 
     public async Task<Approval> IssueAsync(string customer, Guid device, bool trial, IApprovalSigner signer, CancellationToken token)
