@@ -16,9 +16,17 @@ try
     {
         PortalKeys.Initialize(directory);
     }
-    else if(args is ["portal-copy",var kind] && OperatingSystem.IsWindows() && kind is "private" or "password")
+    else if(args is ["portal-copy",var kind] && OperatingSystem.IsWindows() && kind is "private" or "password" or "owner-password")
     {
         PortalKeys.CopyToClipboard(kind);
+    }
+    else if(args is ["portal-rotate"] && OperatingSystem.IsWindows())
+    {
+        PortalKeys.RotatePassword();
+    }
+    else if(args is ["portal-export-env",var path] && OperatingSystem.IsWindows())
+    {
+        PortalKeys.ExportEnvironment(path);
     }
     else if(args is [var command,var customer,var id,var destination] && command is "owner-issue" or "owner-trial" && OperatingSystem.IsWindows())
     {
@@ -50,7 +58,7 @@ try
     else if (args is ["keygen", var privatePath, var publicPath])
     {
         Console.Error.WriteLine("owner-init | owner-issue <business> <device-id> <license.codguard> | owner-manifest <version> <installer> <url> <manifest.json> [notes] | owner-export <recovery.cgkey>");
-        Console.Error.WriteLine("portal-keygen <local-directory> | portal-copy <private|password>");
+        Console.Error.WriteLine("portal-keygen <local-directory> | portal-copy <private|password|owner-password> | portal-rotate | portal-export-env <path>");
         var keyFile=Path.GetFullPath(privatePath);
         if(Path.GetExtension(keyFile)!=".cgkey" || Path.GetFullPath(publicPath).Equals(keyFile,StringComparison.OrdinalIgnoreCase))
             throw new ArgumentException("Use a distinct .cgkey for encrypted private key storage.");

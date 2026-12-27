@@ -4,17 +4,15 @@ using CODGuard.OwnerPortal;
 using Microsoft.AspNetCore.Antiforgery;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
-using Microsoft.AspNetCore.Authentication.OpenIdConnect;
-using Microsoft.IdentityModel.Protocols.OpenIdConnect;
+using System.Security.Claims;
+using System.Security.Cryptography;
 
 var builder=WebApplication.CreateBuilder(args);
 var port=Environment.GetEnvironmentVariable("PORT")??"8080";
 builder.WebHost.UseUrls($"http://0.0.0.0:{port}");
 var config=builder.Configuration.GetSection("OwnerPortal");
 string Required(string name)=>config[name] is { Length:>0 } value?value:throw new InvalidOperationException($"OwnerPortal:{name} must be configured.");
-var tenant=Guid.Parse(Required("TenantId"));var owner=Guid.Parse(Required("OwnerObjectId"));
-var clientId=Guid.Parse(Required("ClientId"));
-if(new[]{tenant,owner,clientId}.Contains(Guid.Empty))throw new InvalidOperationException("Entra tenant, owner and client identifiers must be nonempty.");
+var hostedOnVercel=config["Hosting"]=="Vercel";
 if (config["Hosting"] == "Vercel")
 {
     var databaseUrl=config["DatabaseUrl"]??Environment.GetEnvironmentVariable("DATABASE_URL");
@@ -31,23 +29,14 @@ else
         .ConfigurePrimaryHttpMessageHandler(()=>new HttpClientHandler{AllowAutoRedirect=false})
         .AddTypedClient<IApprovalSigner>((client,_)=>new VaultSigner(client,key));
 }
-builder.Services.AddAuthentication(options=>{options.DefaultScheme=CookieAuthenticationDefaults.AuthenticationScheme;options.DefaultChallengeScheme=OpenIdConnectDefaults.AuthenticationScheme;})
-    .AddCookie(options=>{options.Cookie.Name="__Host-CODGuardOwner";options.Cookie.SecurePolicy=CookieSecurePolicy.Always;options.ExpireTimeSpan=TimeSpan.FromMinutes(30);options.SlidingExpiration=false;})
-    .AddOpenIdConnect(options=>
+builder.Services.AddAuthentication(options=>{options.DefaultScheme=CookieAuthenticationDefaults.AuthenticationScheme;options.DefaultChallengeScheme=CookieAuthenticationDefaults.AuthenticationScheme;})
+    .AddCookie(options=>
     {
-        options.Authority=$"https://login.microsoftonline.com/{tenant:D}/v2.0";
-        options.ClientId=clientId.ToString("D");options.ClientSecret=Required("ClientSecret");
-        options.ResponseType=OpenIdConnectResponseType.Code;options.UsePkce=true;options.SaveTokens=false;options.MapInboundClaims=false;
-        options.Events.OnTokenValidated=context=>
-        {
-            if(context.Principal?.FindFirst("tid")?.Value!=tenant.ToString("D")||context.Principal?.FindFirst("oid")?.Value!=owner.ToString("D"))
-                context.Fail("This account cannot approve devices.");
-            return Task.CompletedTask;
-        };
-        options.Events.OnRemoteFailure=context=>{context.HandleResponse();context.Response.StatusCode=403;return context.Response.WriteAsync("Owner sign-in was not authorized.");};
+        options.Cookie.Name="__Host-CODGuardOwner";options.Cookie.SecurePolicy=CookieSecurePolicy.Always;
+        options.ExpireTimeSpan=TimeSpan.FromMinutes(30);options.SlidingExpiration=false;
+        options.LoginPath="/login";options.AccessDeniedPath="/login";
     });
-builder.Services.AddAuthorization(options=>options.AddPolicy("Owner",policy=>policy.RequireAuthenticatedUser()
-    .RequireClaim("tid",tenant.ToString("D")).RequireClaim("oid",owner.ToString("D"))));
+builder.Services.AddAuthorization(options=>options.AddPolicy("Owner",policy=>policy.RequireAuthenticatedUser().RequireClaim("owner","true")));
 builder.Services.AddAntiforgery(options=>{options.Cookie.Name="__Host-CODGuardOwner-CSRF";options.Cookie.SecurePolicy=CookieSecurePolicy.Always;});
 
 var app=builder.Build();
@@ -63,6 +52,19 @@ app.Use(async (context,next)=>
 });
 app.UseAuthentication();app.UseAuthorization();
 app.MapGet("/portal.css",()=>Results.Text(PortalPage.Style,"text/css"));
+app.MapGet("/login",(HttpContext context,IAntiforgery antiforgery)=>LoginPage(context,antiforgery));
+app.MapPost("/login",async (HttpContext context,IAntiforgery antiforgery)=>
+{
+    if(!await antiforgery.IsRequestValidAsync(context))return Results.BadRequest("Reload the page and try again.");
+    var form=await context.Request.ReadFormAsync(context.RequestAborted);
+    var expected=Encoding.UTF8.GetBytes(Required("OwnerPassword"));
+    var supplied=Encoding.UTF8.GetBytes(form["password"].ToString());
+    if(expected.Length!=supplied.Length||!CryptographicOperations.FixedTimeEquals(expected,supplied))
+        return LoginPage(context,antiforgery,"Password did not match.",401);
+    var identity=new ClaimsIdentity([new Claim("owner","true")],CookieAuthenticationDefaults.AuthenticationScheme);
+    await context.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme,new ClaimsPrincipal(identity));
+    return Results.Redirect("/");
+});
 var admin=app.MapGroup("").RequireAuthorization("Owner");
 admin.MapGet("/",(HttpContext context,IAntiforgery antiforgery,IApprovalStore store)=>
 {
@@ -91,7 +93,7 @@ admin.MapGet("/license/{id:guid}",(Guid id,IApprovalStore store)=>store.Download
 admin.MapPost("/signout",async (HttpContext context,IAntiforgery antiforgery)=>
 {
     if(!await antiforgery.IsRequestValidAsync(context))return Results.BadRequest("Invalid request token.");
-    return Results.SignOut(new AuthenticationProperties{RedirectUri="/signed-out"},[CookieAuthenticationDefaults.AuthenticationScheme,OpenIdConnectDefaults.AuthenticationScheme]);
+    return Results.SignOut(new AuthenticationProperties{RedirectUri="/signed-out"},[CookieAuthenticationDefaults.AuthenticationScheme]);
 });
 app.MapGet("/signed-out",()=>Results.Text("Signed out. Close this browser tab when finished."));
 app.Run();
@@ -100,6 +102,20 @@ static IResult Render(HttpContext context,IAntiforgery antiforgery,IApprovalStor
 {
     var tokens=antiforgery.GetAndStoreTokens(context);
     return Results.Content(PortalPage.Render(tokens.FormFieldName,tokens.RequestToken!,store.Recent(device),error,device),"text/html; charset=utf-8",statusCode:code);
+}
+
+static IResult LoginPage(HttpContext context,IAntiforgery antiforgery,string? error=null,int code=200)
+{
+    var tokens=antiforgery.GetAndStoreTokens(context);
+    var message=error is null?"":$"<p role=\"alert\" style=\"color:#a32\">{WebUtility.HtmlEncode(error)}</p>";
+    var page=$$"""
+        <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CODGuard Owner Sign-in</title><link rel="stylesheet" href="/portal.css">
+        <header>CODGuard LK</header><main><h1>Owner sign-in</h1><p>Sign in to manage device approvals.</p>{{message}}
+        <section><form method="post" action="/login"><input type="hidden" name="{{WebUtility.HtmlEncode(tokens.FormFieldName)}}" value="{{WebUtility.HtmlEncode(tokens.RequestToken!)}}">
+        <label for="password">Owner password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Sign in</button></form></section></main></html>
+        """;
+    return Results.Content(page,"text/html; charset=utf-8",statusCode:code);
 }
 
 internal static class PortalPage
