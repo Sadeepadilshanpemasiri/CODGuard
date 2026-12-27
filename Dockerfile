@@ -11,6 +11,6 @@ RUN dotnet publish CODGuard.OwnerPortal/CODGuard.OwnerPortal.csproj -c Release -
 FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled
 WORKDIR /app
 COPY --from=build /app/publish ./
-ENV PORT=8080 ASPNETCORE_ENVIRONMENT=Production DOTNET_EnableDiagnostics=0
+ENV PORT=8080 ASPNETCORE_ENVIRONMENT=Production ASPNETCORE_FORWARDEDHEADERS_ENABLED=true DOTNET_EnableDiagnostics=0
 EXPOSE 8080
 ENTRYPOINT ["dotnet", "CODGuard.OwnerPortal.dll"]
