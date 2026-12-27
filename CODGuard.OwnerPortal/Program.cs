@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using System.Security.Claims;
 using System.Security.Cryptography;
+using System.Threading.RateLimiting;
 
 var builder=WebApplication.CreateBuilder(args);
 var port=Environment.GetEnvironmentVariable("PORT")??"8080";
@@ -38,6 +39,19 @@ builder.Services.AddAuthentication(options=>{options.DefaultScheme=CookieAuthent
     });
 builder.Services.AddAuthorization(options=>options.AddPolicy("Owner",policy=>policy.RequireAuthenticatedUser().RequireClaim("owner","true")));
 builder.Services.AddAntiforgery(options=>{options.Cookie.Name="__Host-CODGuardOwner-CSRF";options.Cookie.SecurePolicy=CookieSecurePolicy.Always;});
+builder.Services.AddRateLimiter(options=>
+{
+    options.RejectionStatusCode=StatusCodes.Status429TooManyRequests;
+    options.AddPolicy("owner-login",context=>RateLimitPartition.GetFixedWindowLimiter(
+        context.Connection.RemoteIpAddress?.ToString()??"unknown",
+        _=>new FixedWindowRateLimiterOptions
+        {
+            PermitLimit=5,
+            Window=TimeSpan.FromMinutes(15),
+            QueueLimit=0,
+            AutoReplenishment=true
+        }));
+});
 
 var app=builder.Build();
 app.UseExceptionHandler(error=>error.Run(context=>{context.Response.StatusCode=500;return context.Response.WriteAsync("The operation could not be completed. Check the owner portal configuration and try again.");}));
@@ -50,6 +64,7 @@ app.Use(async (context,next)=>
     context.Response.Headers["Referrer-Policy"]="no-referrer";
     await next();
 });
+app.UseRouting();app.UseRateLimiter();
 app.UseAuthentication();app.UseAuthorization();
 app.MapGet("/portal.css",()=>Results.Text(PortalPage.Style,"text/css"));
 app.MapGet("/login",(HttpContext context,IAntiforgery antiforgery)=>LoginPage(context,antiforgery));
@@ -64,7 +79,7 @@ app.MapPost("/login",async (HttpContext context,IAntiforgery antiforgery)=>
     var identity=new ClaimsIdentity([new Claim("owner","true")],CookieAuthenticationDefaults.AuthenticationScheme);
     await context.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme,new ClaimsPrincipal(identity));
     return Results.Redirect("/");
-});
+}).RequireRateLimiting("owner-login");
 var admin=app.MapGroup("").RequireAuthorization("Owner");
 admin.MapGet("/",(HttpContext context,IAntiforgery antiforgery,IApprovalStore store)=>
 {
