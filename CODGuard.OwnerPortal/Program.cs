@@ -17,7 +17,9 @@ var clientId=Guid.Parse(Required("ClientId"));
 if(new[]{tenant,owner,clientId}.Contains(Guid.Empty))throw new InvalidOperationException("Entra tenant, owner and client identifiers must be nonempty.");
 if (config["Hosting"] == "Vercel")
 {
-    builder.Services.AddSingleton<IApprovalStore>(_ => new PostgresApprovalStore(Required("DatabaseUrl")));
+    var databaseUrl=config["DatabaseUrl"]??Environment.GetEnvironmentVariable("DATABASE_URL");
+    if(string.IsNullOrWhiteSpace(databaseUrl))throw new InvalidOperationException("Connect a PostgreSQL database to the Vercel project.");
+    builder.Services.AddSingleton<IApprovalStore>(_ => new PostgresApprovalStore(databaseUrl));
     builder.Services.AddSingleton<EnvironmentSigner>(_ => new EnvironmentSigner(Required("SigningPrivateKeyBase64"), Required("SigningKeyPassword")));
     builder.Services.AddSingleton<IApprovalSigner>(services => services.GetRequiredService<EnvironmentSigner>());
 }
