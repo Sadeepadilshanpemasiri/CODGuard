@@ -36,6 +36,15 @@
       <Setter Property="Foreground" Value="{DynamicResource TextBrush}"/>
       <Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="{DynamicResource SoftBrush}"/><Setter Property="Foreground" Value="{DynamicResource TextBrush}"/></Trigger></Style.Triggers>
     </Style>
+    <Style TargetType="DataGridRow">
+      <Setter Property="MinHeight" Value="43"/>
+      <Setter Property="Background" Value="{DynamicResource SurfaceBrush}"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Style.Triggers>
+        <Trigger Property="IsMouseOver" Value="True"><Setter Property="Background" Value="{DynamicResource SoftBrush}"/></Trigger>
+        <Trigger Property="IsSelected" Value="True"><Setter Property="Background" Value="{DynamicResource SoftBrush}"/></Trigger>
+      </Style.Triggers>
+    </Style>
     <Style TargetType="TextBlock">
       <Setter Property="Foreground" Value="{DynamicResource TextBrush}"/>
       <Setter Property="TextWrapping" Value="Wrap"/>
@@ -53,17 +62,31 @@
       <Setter Property="FontWeight" Value="SemiBold"/>
     </Style>
     <Style TargetType="TextBox">
-      <Setter Property="MinHeight" Value="38"/>
-      <Setter Property="Padding" Value="10,7"/>
-      <Setter Property="Margin" Value="0,5,0,15"/>
+      <Setter Property="MinHeight" Value="42"/>
+      <Setter Property="Padding" Value="12,9"/>
+      <Setter Property="Margin" Value="0,7,0,16"/>
       <Setter Property="Background" Value="{DynamicResource InputBrush}"/>
       <Setter Property="Foreground" Value="{DynamicResource TextBrush}"/>
       <Setter Property="CaretBrush" Value="{DynamicResource TextBrush}"/>
       <Setter Property="BorderBrush" Value="{DynamicResource BorderBrush}"/>
       <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="TextBox">
+            <Border x:Name="InputBorder" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                    BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="10">
+              <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}" VerticalAlignment="Stretch"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="InputBorder" Property="BorderBrush" Value="{DynamicResource AccentBrush}"/><Setter TargetName="InputBorder" Property="BorderThickness" Value="2"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter TargetName="InputBorder" Property="Opacity" Value="0.55"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
     </Style>
     <Style TargetType="ComboBox">
-      <Setter Property="MinHeight" Value="38"/>
+      <Setter Property="MinHeight" Value="42"/>
       <Setter Property="Margin" Value="0,5,0,15"/>
       <Setter Property="Padding" Value="8,5"/>
       <Setter Property="Foreground" Value="{DynamicResource TextBrush}"/>
@@ -94,7 +117,7 @@
               </Popup>
             </Grid>
             <ControlTemplate.Triggers>
-              <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="PickerToggle" Property="BorderBrush" Value="#14B8A6"/></Trigger>
+              <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="PickerToggle" Property="BorderBrush" Value="{DynamicResource AccentBrush}"/></Trigger>
               <Trigger Property="IsEnabled" Value="False"><Setter TargetName="PickerToggle" Property="Opacity" Value="0.5"/></Trigger>
             </ControlTemplate.Triggers>
           </ControlTemplate>
@@ -148,7 +171,7 @@
       <Setter Property="Foreground" Value="{DynamicResource TextBrush}"/>
       <Setter Property="Background" Value="{DynamicResource InputBrush}"/>
       <Setter Property="BorderBrush" Value="{DynamicResource BorderBrush}"/>
-      <Setter Property="MinHeight" Value="38"/>
+      <Setter Property="MinHeight" Value="42"/>
       <Setter Property="Margin" Value="0,5,0,15"/>
       <Setter Property="CalendarStyle">
         <Setter.Value>
@@ -175,7 +198,7 @@
             </Border>
             </Grid>
             <ControlTemplate.Triggers>
-              <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="DateBorder" Property="BorderBrush" Value="#14B8A6"/></Trigger>
+              <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="DateBorder" Property="BorderBrush" Value="{DynamicResource AccentBrush}"/></Trigger>
               <Trigger Property="IsEnabled" Value="False"><Setter TargetName="DateBorder" Property="Opacity" Value="0.5"/></Trigger>
             </ControlTemplate.Triggers>
           </ControlTemplate>
@@ -196,9 +219,9 @@
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="Button">
-            <Border x:Name="ButtonBorder" CornerRadius="10" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1">
+            <Border x:Name="ButtonBorder" CornerRadius="11" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1">
               <Grid>
-              <Border x:Name="ButtonHover" Background="{DynamicResource AccentBrush}" Opacity="0" CornerRadius="9" IsHitTestVisible="False"/>
+              <Border x:Name="ButtonHover" Background="{DynamicResource AccentBrush}" Opacity="0" CornerRadius="10" IsHitTestVisible="False"/>
               <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center" Margin="{TemplateBinding Padding}">
                 <ContentPresenter.Resources>
                   <Style TargetType="TextBlock">
@@ -229,8 +252,11 @@
       <Setter Property="Background" Value="{DynamicResource SurfaceBrush}"/>
       <Setter Property="BorderBrush" Value="{DynamicResource BorderBrush}"/>
       <Setter Property="BorderThickness" Value="1"/>
-      <Setter Property="CornerRadius" Value="14"/>
-      <Setter Property="Padding" Value="20"/>
+      <Setter Property="CornerRadius" Value="18"/>
+      <Setter Property="Padding" Value="22"/>
+      <Setter Property="Effect">
+        <Setter.Value><DropShadowEffect BlurRadius="22" ShadowDepth="2" Opacity="0.07" Color="#18383A"/></Setter.Value>
+      </Setter>
     </Style>
   </Application.Resources>
 </Application>

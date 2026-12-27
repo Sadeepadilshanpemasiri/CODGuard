@@ -23,24 +23,25 @@ public sealed class Presentation
         foreach (System.Collections.DictionaryEntry entry in set)
             resources[(string)entry.Key] = Text((string)entry.Key);
         var dark = theme == "Dark";
-        Set("BackgroundBrush", dark ? "#101521" : "#F3F5FA");
-        Set("SurfaceBrush", dark ? "#191F2E" : "#FFFFFF");
-        Set("TextBrush", dark ? "#F3F5FC" : "#1D253B");
-        Set("MutedBrush", dark ? "#ADB7CF" : "#58647D");
-        Set("BorderBrush", dark ? "#303A50" : "#DFE5F0");
-        Set("InputBrush", dark ? "#131929" : "#F8FAFE");
-        Set("AccentBrush", dark ? "#A9A9FF" : "#4D48B9");
-        Set("SoftBrush", dark ? "#28294A" : "#EBEBFC");
-        Set("SidebarBrush",dark?"#151B29":"#FFFFFF");
-        Set("NavigationTextBrush",dark?"#C2CBE0":"#46536D");
-        Set("NavigationActiveBrush",dark?"#292B4F":"#ECEDFE");
-        Set("PrimaryBrush", dark ? "#5146B9" : "#4F46BD");
-        Set("MintBrush", dark ? "#79E5CB" : "#087964");
-        Set("MintSurfaceBrush", dark ? "#143A39" : "#DCF5EC");
+        Set("BackgroundBrush", dark ? "#10191D" : "#F2F7F6");
+        Set("SurfaceBrush", dark ? "#17242A" : "#FFFFFF");
+        Set("TextBrush", dark ? "#EFF8F6" : "#122C34");
+        Set("MutedBrush", dark ? "#A9BCBF" : "#5B7177");
+        Set("BorderBrush", dark ? "#2B3B40" : "#DCE8E6");
+        Set("InputBrush", dark ? "#111C21" : "#FAFCFB");
+        Set("AccentBrush", dark ? "#58D8BE" : "#087F70");
+        Set("SidebarAccentBrush", dark ? "#58D8BE" : "#45D7B9");
+        Set("SoftBrush", dark ? "#1D3837" : "#E4F3EF");
+        Set("SidebarBrush",dark?"#0B1519":"#102B32");
+        Set("NavigationTextBrush",dark?"#B8CCCF":"#C6D8D8");
+        Set("NavigationActiveBrush",dark?"#17413E":"#1A4542");
+        Set("PrimaryBrush", dark ? "#0B7567" : "#087F70");
+        Set("MintBrush", dark ? "#60DCC1" : "#087B65");
+        Set("MintSurfaceBrush", dark ? "#153C38" : "#DFF4EC");
         Set("AmberBrush", dark ? "#FFC17E" : "#965019");
         Set("AmberSurfaceBrush", dark ? "#493225" : "#FFF0E0");
-        var hero = new LinearGradientBrush(dark ? Color.FromRgb(36,35,85) : Color.FromRgb(47,45,109),
-            dark ? Color.FromRgb(25,55,71) : Color.FromRgb(43,73,123), 18);
+        var hero = new LinearGradientBrush(dark ? Color.FromRgb(17,60,59) : Color.FromRgb(10,112,94),
+            dark ? Color.FromRgb(24,45,58) : Color.FromRgb(21,65,83), 18);
         hero.Freeze();
         resources["DashboardHeroBrush"] = hero;
         Set("ErrorBrush", dark ? "#FCA5A5" : "#B91C1C");

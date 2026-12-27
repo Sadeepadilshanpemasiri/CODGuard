@@ -5,6 +5,14 @@
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
   <data name="Dashboard" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="DashboardNewOrder" xml:space="preserve"><value>New order</value></data>
+  <data name="DashboardSettlement" xml:space="preserve"><value>Courier money at a glance</value></data>
+  <data name="DashboardOutstanding" xml:space="preserve"><value>COD to collect</value></data>
+  <data name="DashboardOverdueShare" xml:space="preserve"><value>Overdue share</value></data>
+  <data name="DashboardOverdue" xml:space="preserve"><value>Overdue</value></data>
+  <data name="DashboardBankConfirmed" xml:space="preserve"><value>Bank confirmed</value></data>
+  <data name="DashboardCourierReported" xml:space="preserve"><value>Courier reported</value></data>
+  <data name="DashboardOperations" xml:space="preserve"><value>Daily operations</value></data>
   <data name="Orders" xml:space="preserve"><value>Orders</value></data>
   <data name="Customers" xml:space="preserve"><value>Customers</value></data>
   <data name="Products" xml:space="preserve"><value>Products</value></data>

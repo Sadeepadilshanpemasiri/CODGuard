@@ -5,6 +5,14 @@
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
   <data name="Dashboard" xml:space="preserve"><value>மேலோட்டம்</value></data>
+  <data name="DashboardNewOrder" xml:space="preserve"><value>புதிய ஆர்டர்</value></data>
+  <data name="DashboardSettlement" xml:space="preserve"><value>கூரியர் பணச் சுருக்கம்</value></data>
+  <data name="DashboardOutstanding" xml:space="preserve"><value>பெற வேண்டிய COD</value></data>
+  <data name="DashboardOverdueShare" xml:space="preserve"><value>தாமதமான தொகை விகிதம்</value></data>
+  <data name="DashboardOverdue" xml:space="preserve"><value>தாமதமானது</value></data>
+  <data name="DashboardBankConfirmed" xml:space="preserve"><value>வங்கியில் உறுதிசெய்தது</value></data>
+  <data name="DashboardCourierReported" xml:space="preserve"><value>கூரியர் அறிவித்தது</value></data>
+  <data name="DashboardOperations" xml:space="preserve"><value>தினசரி வணிகச் செயல்பாடுகள்</value></data>
   <data name="Orders" xml:space="preserve"><value>ஆர்டர்கள்</value></data>
   <data name="Customers" xml:space="preserve"><value>வாடிக்கையாளர்கள்</value></data>
   <data name="Products" xml:space="preserve"><value>பொருட்கள்</value></data>

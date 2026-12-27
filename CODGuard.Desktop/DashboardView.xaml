@@ -5,15 +5,15 @@
   <UserControl.Resources>
     <local:MinorConverter x:Key="Money"/>
     <Style x:Key="MetricCard" TargetType="Border" BasedOn="{StaticResource Card}">
-      <Setter Property="Margin" Value="6"/>
-      <Setter Property="Padding" Value="16,13"/>
-      <Setter Property="CornerRadius" Value="16"/>
+      <Setter Property="Margin" Value="7"/>
+      <Setter Property="Padding" Value="18,16"/>
+      <Setter Property="CornerRadius" Value="18"/>
     </Style>
     <Style x:Key="MetricIcon" TargetType="Border">
-      <Setter Property="Width" Value="34"/>
-      <Setter Property="Height" Value="34"/>
+      <Setter Property="Width" Value="40"/>
+      <Setter Property="Height" Value="40"/>
       <Setter Property="HorizontalAlignment" Value="Left"/>
-      <Setter Property="CornerRadius" Value="10"/>
+      <Setter Property="CornerRadius" Value="13"/>
       <Setter Property="Background" Value="{DynamicResource SoftBrush}"/>
     </Style>
     <Style x:Key="Glyph" TargetType="TextBlock">
@@ -30,13 +30,13 @@
     <Style x:Key="MetricValue" TargetType="TextBlock">
       <Setter Property="Foreground" Value="{DynamicResource TextBrush}"/>
       <Setter Property="FontWeight" Value="SemiBold"/>
-      <Setter Property="FontSize" Value="26"/>
+      <Setter Property="FontSize" Value="27"/>
       <Setter Property="TextWrapping" Value="NoWrap"/>
     </Style>
   </UserControl.Resources>
 
   <StackPanel>
-    <DockPanel Margin="0,0,0,16" local:Motion.RevealDelay="0">
+    <DockPanel Margin="0,0,0,20" local:Motion.RevealDelay="0">
       <Button DockPanel.Dock="Right" Command="{Binding NavigateCommand}" CommandParameter="Orders"
               Style="{StaticResource Primary}" VerticalAlignment="Center" Margin="12,0,0,0">
         <StackPanel Orientation="Horizontal">
@@ -44,16 +44,16 @@
           <TextBlock Text="{DynamicResource DashboardNewOrder}"/>
         </StackPanel>
       </Button>
-      <TextBlock Text="{DynamicResource DashboardSettlement}" FontSize="25" FontWeight="SemiBold" VerticalAlignment="Center"/>
+      <TextBlock Text="{DynamicResource DashboardSettlement}" FontSize="26" FontWeight="SemiBold" VerticalAlignment="Center"/>
     </DockPanel>
 
-    <Border Background="{DynamicResource DashboardHeroBrush}" CornerRadius="23" local:Motion.RevealDelay="25">
+    <Border Background="{DynamicResource DashboardHeroBrush}" BorderBrush="#3976AFA0" BorderThickness="1" CornerRadius="24" local:Motion.RevealDelay="25">
       <Grid>
         <Grid.ColumnDefinitions><ColumnDefinition Width="1.2*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
         <Path Grid.ColumnSpan="2" HorizontalAlignment="Right" VerticalAlignment="Stretch" Width="290" Stretch="Fill"
               Margin="0,8,10,8" Stroke="#21C9D8FF" StrokeThickness="1" IsHitTestVisible="False"
               Data="M 60,180 C 111,103 197,135 290,23 M 34,180 C 85,92 188,110 276,11 M 9,180 C 60,78 177,88 260,0 M 98,180 C 149,135 211,155 290,48"/>
-        <StackPanel Margin="23,19,8,20" VerticalAlignment="Center">
+        <StackPanel Margin="28,25,10,26" VerticalAlignment="Center">
           <TextBlock Text="{DynamicResource DashboardOutstanding}" Foreground="#E0E7FF" FontSize="14" FontWeight="SemiBold"/>
           <Viewbox StretchDirection="DownOnly" HorizontalAlignment="Left" Margin="0,5,0,1">
             <TextBlock Text="{Binding FinanceSummary.OutstandingMinor, Converter={StaticResource Money}, FallbackValue=0.00}"
@@ -62,7 +62,7 @@
           <TextBlock Text="LKR" Foreground="#C3D0F8" FontSize="12"/>
         </StackPanel>
         <Border Grid.Column="1" Background="#30A5BAFF" BorderBrush="#42E0E8FF" BorderThickness="1" CornerRadius="15"
-                Padding="15" Margin="8,17,17,17" VerticalAlignment="Center">
+                Padding="18" Margin="8,20,20,20" VerticalAlignment="Center">
           <StackPanel>
             <TextBlock Text="{DynamicResource DashboardOverdueShare}" Foreground="#F0F3FF" FontSize="13"/>
             <TextBlock Text="{Binding OverdueShare, StringFormat=P0, TargetNullValue=—}" Foreground="White"
@@ -78,7 +78,7 @@
       </Grid>
     </Border>
 
-    <UniformGrid Columns="3" Margin="-6,8,-6,0" local:Motion.RevealDelay="65">
+    <UniformGrid Columns="3" Margin="-7,10,-7,0" local:Motion.RevealDelay="65">
       <Border Style="{StaticResource MetricCard}"><StackPanel>
         <Border Style="{StaticResource MetricIcon}" Background="{DynamicResource AmberSurfaceBrush}">
           <TextBlock Text="&#xE823;" Style="{StaticResource Glyph}" Foreground="{DynamicResource AmberBrush}"/>
@@ -109,9 +109,9 @@
       </StackPanel></Border>
     </UniformGrid>
 
-    <StackPanel local:Motion.RevealDelay="105" Margin="0,15,0,0">
-      <TextBlock Text="{DynamicResource DashboardOperations}" Style="{StaticResource Heading}" Margin="0,0,0,4"/>
-      <UniformGrid x:Name="Operations" Columns="4" Margin="-6,0,-6,0">
+    <StackPanel local:Motion.RevealDelay="105" Margin="0,19,0,0">
+      <TextBlock Text="{DynamicResource DashboardOperations}" Style="{StaticResource Heading}" Margin="0,0,0,5"/>
+      <UniformGrid x:Name="Operations" Columns="4" Margin="-7,0,-7,0">
         <Border Style="{StaticResource MetricCard}"><StackPanel>
           <Border Style="{StaticResource MetricIcon}"><TextBlock Text="&#xE8A5;" Style="{StaticResource Glyph}"/></Border>
           <TextBlock Text="{DynamicResource Orders}" Style="{StaticResource MetricLabel}"/>
@@ -139,7 +139,7 @@
       </UniformGrid>
     </StackPanel>
 
-    <Border Style="{StaticResource Card}" Margin="0,14,0,0" local:Motion.RevealDelay="140">
+    <Border Style="{StaticResource Card}" Margin="0,17,0,0" Background="{DynamicResource SoftBrush}" BorderThickness="0" local:Motion.RevealDelay="140">
       <StackPanel>
         <TextBlock Text="{Binding DashboardTitle}" Style="{StaticResource Heading}"/>
         <TextBlock Text="{Binding DashboardMessage}" Style="{StaticResource Muted}" Margin="0,5,0,0"/>

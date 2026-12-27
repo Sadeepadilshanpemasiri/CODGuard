@@ -37,7 +37,7 @@
         <Grid.ColumnDefinitions><ColumnDefinition Width="0.7*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
         <Border Background="#0F172A" CornerRadius="14,0,0,14" Padding="30">
           <StackPanel VerticalAlignment="Center">
-            <Border Width="58" Height="58" Background="#14B8A6" CornerRadius="12" HorizontalAlignment="Left">
+            <Border Width="58" Height="58" Background="{DynamicResource SidebarAccentBrush}" CornerRadius="16" HorizontalAlignment="Left">
               <Path Data="M 8,7 L 20,2 L 32,7 L 32,19 Q 30,29 20,35 Q 10,29 8,19 Z M 14,18 L 19,23 L 27,13" Stroke="#0F172A" StrokeThickness="2.5" StrokeLineJoin="Round" Stretch="Uniform" Width="34" Height="34"/>
             </Border>
             <TextBlock Text="CODGuard LK" Foreground="White" FontSize="30" FontWeight="SemiBold" Margin="0,24,0,14"/>
@@ -71,27 +71,34 @@
       </Grid>
     </ScrollViewer>
     <Grid Visibility="{Binding ShellVisible, Converter={StaticResource Visible}}">
-      <Grid.ColumnDefinitions><ColumnDefinition Width="224"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+      <Grid.ColumnDefinitions><ColumnDefinition Width="252"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
       <Border Background="{DynamicResource SidebarBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,1,0">
         <DockPanel LastChildFill="True">
-          <StackPanel DockPanel.Dock="Top" Margin="20,24,16,20">
+          <StackPanel DockPanel.Dock="Top" Margin="22,24,18,20">
             <StackPanel Orientation="Horizontal">
-              <Border Background="#14B8A6" Width="34" Height="34" CornerRadius="8" Margin="0,0,10,0">
+              <Border Background="{DynamicResource SidebarAccentBrush}" Width="38" Height="38" CornerRadius="11" Margin="0,0,11,0">
                 <Path Data="M 8,7 L 20,2 L 32,7 L 32,19 Q 30,29 20,35 Q 10,29 8,19 Z M 14,18 L 19,23 L 27,13" Stroke="#0F172A" StrokeThickness="2.5" StrokeLineJoin="Round" Stretch="Uniform" Width="22" Height="22"/>
               </Border>
-              <TextBlock Text="CODGuard LK" FontSize="20" Foreground="{DynamicResource TextBrush}" FontWeight="SemiBold" VerticalAlignment="Center"/>
+              <TextBlock Text="CODGuard LK" FontSize="19" Foreground="White" FontWeight="SemiBold" VerticalAlignment="Center"/>
             </StackPanel>
-            <TextBlock Text="{DynamicResource Workspace}" Foreground="{DynamicResource MutedBrush}" Margin="0,24,0,0" FontSize="13"/>
+            <TextBlock Text="{DynamicResource Workspace}" Foreground="#9AB4B7" Margin="2,24,0,0" FontSize="12"/>
           </StackPanel>
-          <StackPanel DockPanel.Dock="Bottom" Margin="20,16,16,20">
-            <TextBlock Text="{DynamicResource Offline}" Foreground="{DynamicResource AccentBrush}" FontSize="12"/>
-            <TextBlock Text="{Binding VersionText}" Foreground="{DynamicResource MutedBrush}" FontSize="12" Margin="0,7,0,0"/>
+          <StackPanel DockPanel.Dock="Bottom" Margin="14,14,14,16">
+            <Border Background="#172C31" BorderBrush="#2A4145" BorderThickness="1" CornerRadius="13" Padding="12,11">
+              <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                  <Ellipse Width="7" Height="7" Fill="{DynamicResource MintBrush}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                  <TextBlock Text="{DynamicResource Offline}" Foreground="#D9E9E7" FontSize="12" FontWeight="SemiBold"/>
+                </StackPanel>
+                <TextBlock Text="{Binding VersionText}" Foreground="#8FA8AB" FontSize="11" Margin="15,6,0,0"/>
+              </StackPanel>
+            </Border>
           </StackPanel>
           <ScrollViewer VerticalScrollBarVisibility="Auto">
             <ItemsControl ItemsSource="{Binding Navigation}" Margin="10,0">
               <ItemsControl.ItemTemplate>
                 <DataTemplate>
-                  <Button Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Key}" HorizontalContentAlignment="Stretch" Foreground="{DynamicResource NavigationTextBrush}" Padding="11,7" Margin="0,0,0,3">
+                  <Button Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}" CommandParameter="{Binding Key}" HorizontalContentAlignment="Stretch" Foreground="{DynamicResource NavigationTextBrush}" Padding="10,7" Margin="0,0,0,4">
                     <Button.Style>
                       <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
                         <Setter Property="Background" Value="Transparent"/>
@@ -100,14 +107,19 @@
                           <DataTrigger Binding="{Binding IsSelected}" Value="True">
                             <Setter Property="Background" Value="{DynamicResource NavigationActiveBrush}"/>
                             <Setter Property="BorderBrush" Value="Transparent"/>
+                            <Setter Property="Foreground" Value="White"/>
                           </DataTrigger>
                         </Style.Triggers>
                       </Style>
                     </Button.Style>
-                    <DockPanel>
-                      <TextBlock DockPanel.Dock="Right" Text="{Binding Status}" Foreground="#94A3B8" FontSize="11" VerticalAlignment="Center" Margin="6,0,0,0"/>
-                      <TextBlock DockPanel.Dock="Left" Text="{Binding Icon}" FontFamily="Segoe MDL2 Assets" FontSize="16" Margin="0,0,12,0" VerticalAlignment="Center" Foreground="{DynamicResource AccentBrush}"/><TextBlock Text="{Binding Title}" Foreground="{DynamicResource NavigationTextBrush}" VerticalAlignment="Center" FontWeight="Medium"/>
-                    </DockPanel>
+                    <Grid>
+                      <Grid.ColumnDefinitions><ColumnDefinition Width="3"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                      <Border Width="3" Height="22" CornerRadius="2" Background="{DynamicResource SidebarAccentBrush}" Visibility="{Binding IsSelected, Converter={StaticResource Visible}}" VerticalAlignment="Center"/>
+                      <DockPanel Grid.Column="1" Margin="11,0,2,0">
+                        <TextBlock DockPanel.Dock="Right" Text="{Binding Status}" Foreground="#94A3B8" FontSize="11" VerticalAlignment="Center" Margin="6,0,0,0"/>
+                        <TextBlock DockPanel.Dock="Left" Text="{Binding Icon}" FontFamily="Segoe MDL2 Assets" FontSize="16" Margin="0,0,12,0" VerticalAlignment="Center" Foreground="{DynamicResource AccentBrush}"/><TextBlock Text="{Binding Title}" VerticalAlignment="Center" FontWeight="Medium"/>
+                      </DockPanel>
+                    </Grid>
                   </Button>
                 </DataTemplate>
               </ItemsControl.ItemTemplate>
@@ -116,7 +128,7 @@
         </DockPanel>
       </Border>
       <DockPanel Grid.Column="1" LastChildFill="True">
-        <Border DockPanel.Dock="Top" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="25,15">
+        <Border DockPanel.Dock="Top" Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1" Padding="28,16">
           <DockPanel>
             <StackPanel DockPanel.Dock="Right" HorizontalAlignment="Right" VerticalAlignment="Center">
               <TextBlock Text="{Binding BusinessName}" FontWeight="SemiBold" HorizontalAlignment="Right"/>
